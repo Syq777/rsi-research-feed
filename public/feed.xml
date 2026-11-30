@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>闭源软件的壁垒，还剩多少？</title>
+      <link>https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</link>
+      <guid isPermaLink="true">https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>MiniMax 报告内部模型在定制工作流中重构闭源软件核心模块，并讨论公开发布的能力边界。作者也承认：实验代码离成熟产品很远，复杂保护仍会导致失败，结果不代表公开模型表现。
+为什么读：看自动化能力如何改变软件保护的假设，同时区分内部压力测试与已交付产品。
+原文发布：2026-11-28 · MiniMax Research
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>MiniMax Research</category>
+    </item>
+    <item>
+      <title>记住教训，为什么还是会犯同样的错</title>
+      <link>https://arxiv.org/abs/2611.35455</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35455</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>FINDER 发现，经验笔记提到某类错误，不等于后续行动会改正它。方法按搜索、核验、作答分解失败，对比成功轨迹并整理有限长度的操作手册；作者在 BrowseComp-Plus 上报告改善。
+为什么读：评估记忆系统时，追踪具体错误是否减少，而不只统计保存了多少条经验。
+原文发布：2026-11-26 · arXiv · cs.AI
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>arXiv · cs.AI</category>
+    </item>
+    <item>
+      <title>改好一个 skill，别把其他任务改坏</title>
+      <link>https://arxiv.org/abs/2611.35621</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35621</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>EvoMoSkill 同时优化共享技能、专门技能和路由，区分失败来自技能内容还是任务分配。每次修改先在相关任务上对照评估、检查验证集，再决定接受，并利用被拒方案的反馈继续优化。
+为什么读：把技能修改当成需要验收的版本迭代，特别检查收益能否保留、代价落在哪些任务上。
+原文发布：2026-11-26 · arXiv · cs.CL
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>arXiv · cs.CL</category>
+    </item>
+    <item>
+      <title>监控器有多可靠，取决于拿什么考它</title>
+      <link>https://arxiv.org/abs/2611.34934</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.34934</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>研究用不同攻击生成方法评估同一个已退出生产使用的监控器，发现漏检率会随方法与优化程度明显变化。作者提醒：模拟攻击只是部署行为的替身，需要另证它为什么具有代表性。
+为什么读：审阅安全分数时，把攻击样本如何产生、优化到了什么程度一起纳入判断。
+原文发布：2026-11-25 · arXiv · cs.LG
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>arXiv · cs.LG</category>
+    </item>
+    <item>
+      <title>科研 Agent 的本事，也藏在工具之间</title>
+      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Mass Spec Skills 把质谱工具、化学数据库和 Gemini 推理串成工作流，输出候选分子结构及证据供化学家复核。对未发现的分子，它主要帮助缩小分子式与结构范围。
+为什么读：看领域知识怎样变成可调用的技能，以及哪些判断仍需要专家和实验确认。
+原文发布：2026-11-25 · Google DeepMind
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>Google DeepMind</category>
+    </item>
+    <item>
+      <title>训练智能体，先让长任务能接着跑</title>
+      <link>https://arxiv.org/abs/2611.22115</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.22115</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Xing 4 技术报告介绍昇腾上的大规模训练，以及 TeleGym 如何衔接任务执行、评测、轨迹和策略更新。异步执行与部分轨迹机制，让不同长度的任务在策略更新时仍能延续。
+为什么读：理解 Agent 强化学习背后的执行基础设施。报告首发是 11 月 17 日，并非周末报道当天。
+原文发布：2026-11-17 · 星辰 AGI 实验室 · 技术报告
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>星辰 AGI 实验室 · 技术报告</category>
+    </item>
+    <item>
+      <title>六周研究之后，怎样确认两个物理结果</title>
+      <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/claude-black-hole-physics</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic 回顾智能体并行研究黑洞问题的过程：不同求解路径相互核对，部分结果经 Lean 形式验证，物理学家检查主要结论。成果针对理论模型，不能直接解释为解决了真实宇宙的量子引力问题。
+为什么读：观察长期自动科研如何组织交叉检查，而不只看“解决开放问题”的标题。
+原文发布：2026-11-17 · Anthropic Research
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>Anthropic Research</category>
+    </item>
+    <item>
+      <title>强化学习缺什么题？看看这些开源环境</title>
+      <link>https://www.primeintellect.ai/blog/rl-residency-retrospective</link>
+      <guid isPermaLink="true">https://www.primeintellect.ai/blog/rl-residency-retrospective</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Prime Intellect 回顾驻留项目，列出迷宫、代码库设计、运输经营等评测和训练环境。其中 PretrainGym 用固定算力下的数据筛选效果提供反馈，并专门处理奖励作弊。
+为什么读：需要设计训练任务时，可沿文章找到具体环境和代码，而不只停留在模型分数上。
+原文发布：2026-11-19 · Prime Intellect
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>Prime Intellect</category>
+    </item>
+    <item>
+      <title>主动工作的智能体，也得学会少打扰人</title>
+      <link>https://www.langchain.com/blog/what-weve-learned-building-proactive-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/what-weve-learned-building-proactive-agents</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>LangChain 用内部销售和工程智能体说明如何从过往资料、即时反馈和后续结果积累记忆，并处理过期与重复。团队把人的审核时间、通知是否有用也纳入产品设计。
+为什么读：评估一个定时 Agent 时，把用户花了多少注意力也算进成本。
+原文发布：2026-11-17 · LangChain
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>LangChain</category>
+    </item>
+    <item>
+      <title>多想一会儿，能否越过训练时的上限？</title>
+      <link>https://www.forethought.org/research/two-kinds-of-test-time-scaling</link>
+      <guid isPermaLink="true">https://www.forethought.org/research/two-kinds-of-test-time-scaling</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>James Tillman 区分两种推理扩展：在训练见过的计算范围内换取表现，以及超出这个范围仍持续获益。他提出观察外推的上限和斜率；对前沿模型的判断仍受训练细节不公开限制。
+为什么读：读“更长思考、更大智能体团队”的成绩时，多追问收益在哪个计算区间成立。
+原文发布：2026-11-09 · Forethought · James Tillman
+本期：RSI 十条｜记住教训以后，行动变了吗？
+关键词：技能迭代、经验反馈、科研工具、能力边界</description>
+      <category>Forethought · James Tillman</category>
+    </item>
+    <item>
       <title>训练数据生意变了：开始买任务和验证器</title>
       <link>https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/</link>
       <guid isPermaLink="true">https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/</guid>

@@ -240,6 +240,14 @@
     "summary": "arXiv:2603.29632v3 Announce Type: replace-cross Abstract: As AI agents evolve, the community is rapidly shifting from single Large Language Models (LLMs) to Multi-Agent Systems (MAS) to overcome cognitive bottlenecks in automated research. However, the optimal multi-agent coordination framework for these autonomous agents remains largely unexplored. In this paper, we present a systematic empirica…"
   },
   {
+    "title": "MiniMax Research：重新思考软件保护的新范式",
+    "url": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+    "date": "2026-11-28T00:00:00Z",
+    "source": "MiniMax Research",
+    "source_id": "minimax",
+    "summary": "MiniMax 报告内部模型在定制工作流中重构闭源软件核心模块，并讨论公开发布的能力边界。作者也承认：实验代码离成熟产品很远，复杂保护仍会导致失败，结果不代表公开模型表现。"
+  },
+  {
     "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
     "url": "https://arxiv.org/abs/2611.34400",
     "date": "2026-11-27T05:00:00Z",
@@ -416,6 +424,22 @@
     "summary": "Clay 的 AI 负责人回顾了从工具循环到编码智能体的改造。他说，把失败记录交给模型分析再自动改进，目前仍不可靠；团队还在手工写许多 Skills，并补上真实业务评测。"
   },
   {
+    "title": "EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents",
+    "url": "https://arxiv.org/abs/2611.35621",
+    "date": "2026-11-26T00:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "EvoMoSkill 同时优化共享技能、专门技能和路由，区分失败来自技能内容还是任务分配。每次修改先在相关任务上对照评估、检查验证集，再决定接受，并利用被拒方案的反馈继续优化。"
+  },
+  {
+    "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+    "url": "https://arxiv.org/abs/2611.35455",
+    "date": "2026-11-26T00:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "FINDER 发现，经验笔记提到某类错误，不等于后续行动会改正它。方法按搜索、核验、作答分解失败，对比成功轨迹并整理有限长度的操作手册；作者在 BrowseComp-Plus 上报告改善。"
+  },
+  {
     "title": "A recursive self-improvement framework for electron microscopy analysis",
     "url": "https://arxiv.org/abs/2611.32325",
     "date": "2026-11-25T05:00:00Z",
@@ -518,6 +542,22 @@
     "source": "Anthropic Engineering",
     "source_id": "anthropic-engineering",
     "summary": "Anthropic 迁移 API 时发现，测试通过仍会漏掉大量生产差异。团队把新旧系统逐步对照，再让智能体在沙箱里修复、用真实流量复核，并把人的纠正写入记忆。"
+  },
+  {
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "date": "2026-11-25T00:00:00Z",
+    "source": "Google DeepMind",
+    "source_id": "deepmind",
+    "summary": "Mass Spec Skills 把质谱工具、化学数据库和 Gemini 推理串成工作流，输出候选分子结构及证据供化学家复核。对未发现的分子，它主要帮助缩小分子式与结构范围。"
+  },
+  {
+    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+    "url": "https://arxiv.org/abs/2611.34934",
+    "date": "2026-11-25T00:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "研究用不同攻击生成方法评估同一个已退出生产使用的监控器，发现漏检率会随方法与优化程度明显变化。作者提醒：模拟攻击只是部署行为的替身，需要另证它为什么具有代表性。"
   },
   {
     "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
@@ -712,6 +752,22 @@
     "summary": "LangChain 用内部销售和工程智能体说明如何从过往资料、即时反馈和后续结果积累记忆，并处理过期与重复。团队把人的审核时间、通知是否有用也纳入产品设计。"
   },
   {
+    "title": "Claude solves two open problems in the physics of black holes",
+    "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+    "date": "2026-11-17T00:00:00Z",
+    "source": "Anthropic Research",
+    "source_id": "anthropic-research",
+    "summary": "Anthropic 回顾智能体并行研究黑洞问题的过程：不同求解路径相互核对，部分结果经 Lean 形式验证，物理学家检查主要结论。成果针对理论模型，不能直接解释为解决了真实宇宙的量子引力问题。"
+  },
+  {
+    "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+    "url": "https://arxiv.org/abs/2611.22115",
+    "date": "2026-11-17T00:00:00Z",
+    "source": "星辰 AGI 实验室 · 技术报告",
+    "source_id": "xingchen-agi",
+    "summary": "Xing 4 技术报告介绍昇腾上的大规模训练，以及 TeleGym 如何衔接任务执行、评测、轨迹和策略更新。异步执行与部分轨迹机制，让不同长度的任务在策略更新时仍能延续。"
+  },
+  {
     "title": "JFinBench: 最新の金融資格試験を用いた日本語金融ベンチマークの公開",
     "url": "https://sakana.ai/jfinbench/",
     "date": "2026-11-16T15:00:00Z",
@@ -774,6 +830,14 @@
     "source": "Lila Sciences",
     "source_id": "lila-sciences",
     "summary": "LILA 团队把开放式发现拆成四个问题：产生新想法、判断潜力、学习有助于发现的表征，以及管理持续探索中的研究方向。这是研究议程与阶段性成果的整理。"
+  },
+  {
+    "title": "Two Kinds of Test-Time Scaling",
+    "url": "https://www.forethought.org/research/two-kinds-of-test-time-scaling",
+    "date": "2026-11-09T00:00:00Z",
+    "source": "Forethought · James Tillman",
+    "source_id": "forethought",
+    "summary": "James Tillman 区分两种推理扩展：在训练见过的计算范围内换取表现，以及超出这个范围仍持续获益。他提出观察外推的上限和斜率；对前沿模型的判断仍受训练细节不公开限制。"
   },
   {
     "title": "The components of agent memory",

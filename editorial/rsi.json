@@ -322,7 +322,7 @@
     "headline": "强化学习缺什么题？看看这些开源环境",
     "summary": "Prime Intellect 回顾驻留项目，列出迷宫、代码库设计、运输经营等评测和训练环境。其中 PretrainGym 用固定算力下的数据筛选效果提供反馈，并专门处理奖励作弊。",
     "why_read": "需要设计训练任务时，可沿文章找到具体环境和代码，而不只停留在模型分数上。",
-    "reviewed_at": "2026-11-28"
+    "reviewed_at": "2026-11-30"
   },
   {
     "title": "End-to-End 4-Bit Training",
@@ -382,7 +382,7 @@
     "summary": "LangChain 用内部销售和工程智能体说明如何从过往资料、即时反馈和后续结果积累记忆，并处理过期与重复。团队把人的审核时间、通知是否有用也纳入产品设计。",
     "why_read": "评估一个定时 Agent 时，把用户花了多少注意力也算进成本。",
     "event_id": "langchain-proactive-agents-2026-11",
-    "reviewed_at": "2026-11-27"
+    "reviewed_at": "2026-11-30"
   },
   {
     "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
@@ -563,5 +563,125 @@
     "summary": "LILA 团队把开放式发现拆成四个问题：产生新想法、判断潜力、学习有助于发现的表征，以及管理持续探索中的研究方向。这是研究议程与阶段性成果的整理。",
     "why_read": "想清楚自动科研除了提高已有题目的分数，还需要怎样挑选问题、保存暂时用不上的想法。",
     "reviewed_at": "2026-11-28"
+  },
+  {
+    "title": "MiniMax Research：重新思考软件保护的新范式",
+    "url": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+    "date": "2026-11-28",
+    "source": "MiniMax Research",
+    "source_id": "minimax",
+    "kind": "assessment",
+    "domain": "industry",
+    "score": 4.8,
+    "event_id": "minimax-reverse-engineering-2026-11",
+    "headline": "闭源软件的壁垒，还剩多少？",
+    "summary": "MiniMax 报告内部模型在定制工作流中重构闭源软件核心模块，并讨论公开发布的能力边界。作者也承认：实验代码离成熟产品很远，复杂保护仍会导致失败，结果不代表公开模型表现。",
+    "why_read": "看自动化能力如何改变软件保护的假设，同时区分内部压力测试与已交付产品。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "date": "2026-11-25",
+    "source": "Google DeepMind",
+    "source_id": "deepmind",
+    "kind": "engineering",
+    "domain": "science",
+    "score": 4.6,
+    "event_id": "deepmind-mass-spec-skills-2026-11",
+    "headline": "科研 Agent 的本事，也藏在工具之间",
+    "summary": "Mass Spec Skills 把质谱工具、化学数据库和 Gemini 推理串成工作流，输出候选分子结构及证据供化学家复核。对未发现的分子，它主要帮助缩小分子式与结构范围。",
+    "why_read": "看领域知识怎样变成可调用的技能，以及哪些判断仍需要专家和实验确认。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "Two Kinds of Test-Time Scaling",
+    "url": "https://www.forethought.org/research/two-kinds-of-test-time-scaling",
+    "date": "2026-11-09",
+    "source": "Forethought · James Tillman",
+    "source_id": "forethought",
+    "kind": "perspective",
+    "domain": "perspectives",
+    "score": 4.7,
+    "event_id": "forethought-compute-extrapolation-2026-11",
+    "headline": "多想一会儿，能否越过训练时的上限？",
+    "summary": "James Tillman 区分两种推理扩展：在训练见过的计算范围内换取表现，以及超出这个范围仍持续获益。他提出观察外推的上限和斜率；对前沿模型的判断仍受训练细节不公开限制。",
+    "why_read": "读“更长思考、更大智能体团队”的成绩时，多追问收益在哪个计算区间成立。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "Claude solves two open problems in the physics of black holes",
+    "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+    "date": "2026-11-17",
+    "source": "Anthropic Research",
+    "source_id": "anthropic-research",
+    "kind": "research",
+    "domain": "science",
+    "score": 4.5,
+    "event_id": "anthropic-black-hole-physics-2026-11",
+    "headline": "六周研究之后，怎样确认两个物理结果",
+    "summary": "Anthropic 回顾智能体并行研究黑洞问题的过程：不同求解路径相互核对，部分结果经 Lean 形式验证，物理学家检查主要结论。成果针对理论模型，不能直接解释为解决了真实宇宙的量子引力问题。",
+    "why_read": "观察长期自动科研如何组织交叉检查，而不只看“解决开放问题”的标题。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+    "url": "https://arxiv.org/abs/2611.22115",
+    "date": "2026-11-17",
+    "source": "星辰 AGI 实验室 · 技术报告",
+    "source_id": "xingchen-agi",
+    "kind": "paper",
+    "domain": "engineering",
+    "score": 4.5,
+    "event_id": "xing4-telegym-2026-11",
+    "headline": "训练智能体，先让长任务能接着跑",
+    "summary": "Xing 4 技术报告介绍昇腾上的大规模训练，以及 TeleGym 如何衔接任务执行、评测、轨迹和策略更新。异步执行与部分轨迹机制，让不同长度的任务在策略更新时仍能延续。",
+    "why_read": "理解 Agent 强化学习背后的执行基础设施。报告首发是 11 月 17 日，并非周末报道当天。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+    "url": "https://arxiv.org/abs/2611.34934",
+    "date": "2026-11-25",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "kind": "paper",
+    "domain": "safety",
+    "score": 4.6,
+    "event_id": "monitor-attack-policy-selection-2026-11",
+    "headline": "监控器有多可靠，取决于拿什么考它",
+    "summary": "研究用不同攻击生成方法评估同一个已退出生产使用的监控器，发现漏检率会随方法与优化程度明显变化。作者提醒：模拟攻击只是部署行为的替身，需要另证它为什么具有代表性。",
+    "why_read": "审阅安全分数时，把攻击样本如何产生、优化到了什么程度一起纳入判断。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+    "url": "https://arxiv.org/abs/2611.35455",
+    "date": "2026-11-26",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "kind": "paper",
+    "domain": "methods",
+    "score": 4.8,
+    "event_id": "finder-deep-research-ttl-2026-11",
+    "headline": "记住教训，为什么还是会犯同样的错",
+    "summary": "FINDER 发现，经验笔记提到某类错误，不等于后续行动会改正它。方法按搜索、核验、作答分解失败，对比成功轨迹并整理有限长度的操作手册；作者在 BrowseComp-Plus 上报告改善。",
+    "why_read": "评估记忆系统时，追踪具体错误是否减少，而不只统计保存了多少条经验。",
+    "reviewed_at": "2026-11-30"
+  },
+  {
+    "title": "EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents",
+    "url": "https://arxiv.org/abs/2611.35621",
+    "date": "2026-11-26",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "kind": "paper",
+    "domain": "methods",
+    "score": 4.7,
+    "event_id": "evomoskill-2026-11",
+    "headline": "改好一个 skill，别把其他任务改坏",
+    "summary": "EvoMoSkill 同时优化共享技能、专门技能和路由，区分失败来自技能内容还是任务分配。每次修改先在相关任务上对照评估、检查验证集，再决定接受，并利用被拒方案的反馈继续优化。",
+    "why_read": "把技能修改当成需要验收的版本迭代，特别检查收益能否保留、代价落在哪些任务上。",
+    "reviewed_at": "2026-11-30"
   }
 ]
