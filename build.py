@@ -402,6 +402,9 @@ def build(root, topic, offline, site_url, out, fetch=download, renderer=None):
         raise ValueError("site URL must be an absolute HTTP(S) directory URL")
     site_url = site_url.rstrip("/") + "/"
     cfg = {**cfg, "site_url": site_url, "source_registry": (root / 'sources' / f'{topic}.json').exists()}
+    from reading_notes import latest_report, render_notes
+    reading_report = latest_report(root, topic)
+    cfg['reading_notes'] = reading_report is not None
     catalog = read_json(root / cfg["catalog"]) if cfg.get("catalog") else []
     if not isinstance(catalog, list) or any(not isinstance(row, dict) for row in catalog):
         raise ValueError("catalog must be an array of objects")
@@ -444,6 +447,8 @@ def build(root, topic, offline, site_url, out, fetch=download, renderer=None):
             if (root / 'sources' / f'{topic}.json').exists():
                 from source_report import render_sources
                 render_sources(root, topic, stage)
+            if reading_report is not None:
+                render_notes(reading_report, stage)
             if not (stage / "index.html").is_file():
                 raise ValueError("renderer did not produce index.html")
             publish(stage, out, archive, items)

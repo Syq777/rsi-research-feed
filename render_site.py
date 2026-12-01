@@ -470,6 +470,8 @@ def render_brief(config, edition, editions, out, prefix=''):
     weekly_names = '、'.join(DOMAINS.get(d, d) for d in weekly.get('focus_domains', []))
     weekly_html = f'<p class="edition-note">本周多看一点：{_text(weekly_names)}。{_text(weekly.get("reason", ""))}</p>' if weekly_names else ''
     source_table_link = f'<a href="{prefix}sources.html">信息源 Top 20 与访问表</a>' if config.get('source_registry') else ''
+    if config.get('reading_notes'):
+        source_table_link = f'<a href="{prefix}themes.html">主题与阅读评论</a>' + source_table_link
     coverage_html = ''
     if coverage:
         coverage_html = f'<p class="edition-note">本期比较了 {coverage["candidates_compared"]} 篇候选，其中 {coverage.get("candidates_read", 0)} 篇读过原文或摘要；其余为列表初筛。来源表登记 {coverage["sources_total"]} 项，本轮尝试读取 {coverage["sources_attempted"]} 项，其中 {coverage["sources_readable"]} 项取得公开页面或 RSS；失败与受限项另列。<a href="{prefix}sources.html">查看信息源与访问实测</a></p>'

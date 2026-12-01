@@ -6,6 +6,10 @@
 
 [来源 Top 20 与访问实测](https://syq777.github.io/rsi-research-feed/sources.html) · [完整表格 CSV](https://syq777.github.io/rsi-research-feed/sources.csv)
 
+[主题与阅读评论](https://syq777.github.io/rsi-research-feed/themes.html) · [四期 40 条完整批注](research/2026-12-01-thematic-review.md) · [信息源分类与每日思考、每周写作方法](docs/reading-workflow.md)
+
+2026-12-01 完成首批跨期整理：覆盖 11 月 26、27、28、30 日四期全部 40 条，归入五个持续问题。每条保留来源与原概要，补充 AI 辅助编辑评论、证据限制及待验证问题。它是已有阅读的回顾，不作为新增日报或完整周报；评论供用户采纳和修订。
+
 先轮询完整动态来源池，再选十条。六个领域各有 Top 20，合并后 112 个重点入口；完整目录去重 270 项，其中 185 个动态公开入口每天尝试。没有具体公开地址的 9 项单列，经典文章、书籍和工具不冒充日更来源。每个源记录重要性、本轮抓取结果、登录/付费限制；HTTP 可达不等于读到文章全文。
 
 每日先运行 `python3 poll_sources.py --date YYYY-MM-DD`，保存来源检查及候选入选/落选理由到 research/reviews，通常比较至少 30 个候选，实际不足需说明。每期另有自然名字与 3–5 个关键词：digest.py 使用 `--name '本期名字' --keywords 词一 词二 词三`。轮询未覆盖全池或仅凭列表入围时，程序拒绝生成新一期。
@@ -17,8 +21,12 @@
 | editorial/ | 原文资料、中文标题、概要、阅读理由、类型及核对日期 |
 | editions/ | 带明确日期的每日精选快照 |
 | research/ | 有出处的研究笔记及未覆盖限制 |
+| research/syntheses/ | 跨期主题、观点主体、逐条批注和待验证问题的结构化数据 |
+| docs/reading-workflow.md | 来源分类、主题分类与日周写作方法 |
 | state/ | 原始抓取和人工条目的候选索引 |
 | public/ | 精选首页、issues/ 往期、archive.html 候选目录、精选 RSS 和抓取状态 |
+
+`python3 reading_notes.py` 从最新的跨期整理 JSON 生成 Markdown 和 `public/themes.html`；常规构建也会渲染该批次网页。日报底部“主题与阅读评论”可进入。整理日期与日报日期分别展示，原始精选与 RSS 不因增加批注而重发。
 
 ## 每日运行
 
