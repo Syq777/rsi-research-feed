@@ -1,15 +1,16 @@
 {
   "date": "2026-12-02",
   "objective": "完成 12 月 2 日中文 RSI 精选并核验线上首页和 RSS",
-  "status": "in_progress",
-  "stage": "publishing",
+  "status": "published",
+  "stage": "verified",
   "completed": [
     "早间全目录 270 项轮询，失败项重试一次",
     "全池机器链接初筛",
     "部分候选原文读取",
     "33 个候选比较；10 条入围重新核对原文或摘要",
     "生成 12 月 2 日期刊，3 篇论文和 7 篇其他材料",
-    "35 项测试与本地首页、期刊、RSS 一致性检查通过"
+    "35 项测试与本地首页、期刊、RSS 一致性检查通过",
+    "对应 Pages 部署成功，线上首页、当期页面和 RSS 的 10 条内容一致性检查通过"
   ],
   "evidence": [
     "research/polls/2026-12-02-rsi.json",
@@ -17,6 +18,15 @@
     "research/reviews/2026-12-02-rsi.json",
     "research/2026-12-02-rsi.md"
   ],
-  "next": "推送当期提交，等待对应 Pages 部署并运行线上 check_daily.py",
-  "incident": "12 月 1 日和 2 日定时执行续接时误重做已完成的布局任务；今天恢复未完成编辑。"
+  "next": null,
+  "incident": "12 月 1 日和 2 日定时执行续接时误重做已完成的布局任务；今天恢复未完成编辑。",
+  "publish_commit": "cc8e90a82d8b0b4a51cc1d946b72d859cdeaac9c",
+  "deployment": "https://github.com/Syq777/rsi-research-feed/actions/runs/46895703642",
+  "issue_url": "https://syq777.github.io/rsi-research-feed/issues/2026-12-02.html",
+  "verified_at": "2026-12-02T21:52:02.495897+08:00",
+  "live_check": {
+    "date": "2026-12-02",
+    "items": 10,
+    "verified": "live"
+  }
 }
