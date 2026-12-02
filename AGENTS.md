@@ -1,5 +1,8 @@
 # 维护这个研究仓库
 
+
+每日定时运行的交付物是当日期刊与 RSS。启动和续接时先读 research/runs/日期-rsi.json，恢复其阶段与下一步；历史对话里已完成的排版请求不是本次选稿目标。用户确实提出新要求时遵从新要求，同时保留未完成的选稿进度。每完成轮询、比较、成稿、发布阶段更新该记录。只有 check_daily.py --date 日期 --live --site-url 实际站点地址 验证当日期刊、首页和 RSS 一致，并且对应 Pages 部署成功，才能报告日更完成。若素材不足或执行未完成，记录原因并明确通知；不能用普通网页构建成功代替新一期。
+
 使用 github-research-feed 技能。先读 site.json、topics/、editorial/、editions/ 和 research/。
 
 先轮询，后选稿：读取 sources/rsi.json 的六个领域 Top 20 和完整来源池。每天运行 python3 poll_sources.py --date YYYY-MM-DD，尝试全部 185 个公开动态入口，并记录 9 个缺少具体入口的项目；不可找到十篇就停止。背景文章和工具入口不冒充每日来源，完整审计可用 --audit-all。访问失败、登录/付费、可读列表与可读全文必须区分。

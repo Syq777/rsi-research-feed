@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>研究提速多少，要把人时和算力分开算</title>
+      <link>https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>METR 随机分配模型，让参与者优化同一份微调脚本，并比较人机协作与自主运行。新模型的人时收益点估计更高，但样本小、差异未达统计显著；单个脚本任务也不能代表整个科研流程。
+为什么读：看研究提效实验怎样控制任务与预算，避免把跑得快直接等同于产出价值更高。
+原文发布：2026-11-30 · METR
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>METR</category>
+    </item>
+    <item>
+      <title>训练研究智能体，先搭一个能反复练习的搜索环境</title>
+      <link>https://allenai.org/blog/dr-tulu2</link>
+      <guid isPermaLink="true">https://allenai.org/blog/dr-tulu2</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Ai2 发布 DR Tulu 2 的模型、数据和训练框架：先收集文档，再在本地搜索环境中训练，加入干扰网页和较弱检索器，让智能体练习找证据。作者报告可迁移到真实网页搜索，结论限于所测任务。
+为什么读：借鉴可控、低成本的训练环境设计，同时检查模拟环境是否把真实任务变得过于容易。
+原文发布：2026-12-01 · Allen AI（Ai2）
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>Allen AI（Ai2）</category>
+    </item>
+    <item>
+      <title>这轮涨了分，下轮为什么又丢了？</title>
+      <link>https://arxiv.org/abs/2611.39847</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39847</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究在三个对话记忆基准上区分评测噪声、修改误伤和跨轮修复流失：同一系统重测也会换一批错题，修改共享组件还可能破坏原本答对的问题。作者用重复核验和成对验收改善稳定性。
+为什么读：追踪每道题的修复与退步，检查所谓自我改进能否积累，而不只看总分的一次上涨。
+原文发布：2026-11-29 · arXiv · cs.AI
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>arXiv · cs.AI</category>
+    </item>
+    <item>
+      <title>从论文里提数字，也要留下能回查的位置</title>
+      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DeepMind 的文献工具先与研究者确定字段、单位和条件，再从正文、图表及附件提取数据，保留原文与页码或单元格位置；引用检查另核对文献是否支持论断。这是工具方报告，仍需人工复核。
+为什么读：把“给个链接”推进到逐条数据可溯源，看看科研资料库该怎样设计验收和纠错入口。
+原文发布：2026-12-01 · Google DeepMind
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>Google DeepMind</category>
+    </item>
+    <item>
+      <title>验收预算用完，可以先说“还不能判断”</title>
+      <link>https://arxiv.org/abs/2611.41181</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41181</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>BranchCert 在固定任务集上共享旧版本的评分，用随机抽样和序贯置信界决定接受新版本、判定无人胜出，或保留未决。作者报告能减少评分开销；统计保证依赖采样与预先固定预测等条件。
+为什么读：为自我修改流程加入明确的未决状态，避免评测做不完时仍硬选一个“更好”的版本。
+原文发布：2026-11-30 · arXiv · cs.LG
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>arXiv · cs.LG</category>
+    </item>
+    <item>
+      <title>GPU 没少，训练却在等最忙的那一张</title>
+      <link>https://www.primeintellect.ai/blog/fused-load-balancing-mega-moe</link>
+      <guid isPermaLink="true">https://www.primeintellect.ai/blog/fused-load-balancing-mega-moe</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Prime Intellect 把负载分配放进 MoE 融合内核，将热门专家的部分工作交给空闲 GPU，并让权重复制与计算重叠。作者报告真实路由记录下的层级加速，同时核对输出和输入梯度一致性。
+为什么读：理解通信、计算和负载不均如何共同限制训练速度；层级加速不等于整次训练同比提速。
+原文发布：2026-12-01 · Prime Intellect
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>Prime Intellect</category>
+    </item>
+    <item>
+      <title>后训练下一步，哪些问题还没人认真做？</title>
+      <link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Lambert 汇总近期演讲，提出运行框架设计、开放 RL 环境、推理效率与多智能体扩展等研究缺口，也讨论开放模型下一代训练的钱从哪里来。这是研究者的议程与判断，并非新实验结论。
+为什么读：从研究选题与经济持续性两个角度看自我改进，避免只追逐榜单上的分数变化。
+原文发布：2026-11-30 · Nathan Lambert · Interconnects
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>Nathan Lambert · Interconnects</category>
+    </item>
+    <item>
+      <title>机器人改好任务成绩，也可能改出新风险</title>
+      <link>https://arxiv.org/abs/2611.39595</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.39595</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>论文让冻结模型的模拟机械臂只修改自身运行规则，再用成对验证与未见任务验收。作者报告跨任务提升，但未证明安全的递归增益；未见任务中的碰桌事件全部来自改进后的版本。
+为什么读：把安全约束单独验收，不能因为任务成功率上升，就认定系统整体变得更好。
+原文发布：2026-11-29 · arXiv · cs.RO
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>arXiv · cs.RO</category>
+    </item>
+    <item>
+      <title>网站开始随用户调整，企业怎样约束它？</title>
+      <link>https://openai.com/business/customer-stories/netomi-2026/</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/netomi-2026/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Netomi 的客户案例介绍根据会话行为、库存等信号实时调整页面，用已批准的素材和企业规则约束生成，并通过模拟用户测试变更。文章是供应商与客户的介绍，没有提供独立效果验证。
+为什么读：看实时反馈如何进入产品决策，同时区分个性化调整、持续学习和可验证的业务收益。
+原文发布：2026-11-30 · OpenAI · Netomi 客户案例
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>OpenAI · Netomi 客户案例</category>
+    </item>
+    <item>
+      <title>让 AI 解释神经元，再让实验挑它的错</title>
+      <link>https://www.cognitiverevolution.ai/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineering/</link>
+      <guid isPermaLink="true">https://www.cognitiverevolution.ai/the-neuron-basis-goodfire-s-curt-tigges-on-agentic-interp-monosemanticity-reverse-engineering/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Goodfire 研究者介绍 Neuron Scientist：根据激活样例提出解释，通过改写句子和干预做实验，再由另一套系统检验解释的预测能力、返回反馈。访谈介绍了研究流程，不代表模型内部机制已被完整理解。
+为什么读：重点听 41 分钟后的假设、实验和反馈闭环：解释能否预测新现象，比解释听起来顺耳更重要。
+原文发布：2026-11-10 · The Cognitive Revolution · Curt Tigges
+本期：RSI 十条｜进步要算清，证据要留住
+关键词：研究提效、开放训练、改进验收、证据溯源</description>
+      <category>The Cognitive Revolution · Curt Tigges</category>
+    </item>
+    <item>
       <title>闭源软件的壁垒，还剩多少？</title>
       <link>https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</link>
       <guid isPermaLink="true">https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</guid>

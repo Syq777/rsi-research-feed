@@ -3,25 +3,25 @@
     "id": "arxiv-ai",
     "name": "arXiv · cs.AI",
     "status": "ok",
-    "detail": "匹配 41 条，过滤 831 条，无效 0 条"
+    "detail": "匹配 16 条，过滤 565 条，无效 0 条"
   },
   {
     "id": "arxiv-lg",
     "name": "arXiv · cs.LG",
     "status": "ok",
-    "detail": "匹配 18 条，过滤 842 条，无效 0 条"
+    "detail": "匹配 6 条，过滤 503 条，无效 0 条"
   },
   {
     "id": "arxiv-cl",
     "name": "arXiv · cs.CL",
     "status": "ok",
-    "detail": "匹配 7 条，过滤 337 条，无效 0 条"
+    "detail": "匹配 4 条，过滤 235 条，无效 0 条"
   },
   {
     "id": "sakana",
     "name": "Sakana AI",
     "status": "ok",
-    "detail": "匹配 5 条，过滤 5 条，无效 0 条"
+    "detail": "匹配 4 条，过滤 6 条，无效 0 条"
   },
   {
     "id": "metr",
