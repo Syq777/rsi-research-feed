@@ -33,12 +33,12 @@
     "id": "interconnects",
     "name": "Interconnects",
     "status": "ok",
-    "detail": "匹配 6 条，过滤 14 条，无效 0 条"
+    "detail": "匹配 7 条，过滤 13 条，无效 0 条"
   },
   {
     "id": "openai-news",
     "name": "OpenAI News",
     "status": "ok",
-    "detail": "匹配 7 条，过滤 1427 条，无效 0 条"
+    "detail": "匹配 7 条，过滤 1429 条，无效 0 条"
   }
 ]
