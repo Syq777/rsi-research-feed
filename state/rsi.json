@@ -168,6 +168,30 @@
     "summary": "arXiv:2409.18142v2 Announce Type: replace Abstract: The rapid evolution of Multimodal Large Language Models (MLLMs) has brought substantial advancements in artificial intelligence, significantly enhancing the capability to understand and generate multimodal content. As MLLMs advance toward omni-modal perception, reflective self-improvement, unified synthesis, and autonomous agency, evaluation has…"
   },
   {
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+    "date": "2026-12-02T00:00:00Z",
+    "source": "LangChain Labs",
+    "source_id": "langchain",
+    "summary": "LangChain 用文档助手的运行记录建立训练集和留出评测，比较 SFT、GRPO 与只训练最终答案的 DPO，最后将 DPO 版本上线。自测显示回答更可靠、成本低于原线上模型，但响应更慢。"
+  },
+  {
+    "title": "Ora: building the Agent Experience layer of the internet",
+    "url": "https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet",
+    "date": "2026-12-02T00:00:00Z",
+    "source": "Bessemer Venture Partners · Ora",
+    "source_id": "bessemer",
+    "summary": "Bessemer 介绍其投资的 Ora：识别智能体的访问意图，提供适合搜索或交易的交互入口，并记录任务在哪一步失败。文章勾勒网站基础设施的新方向；效率数字来自投资方介绍，没有独立验证。"
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://allenai.org/blog/molmoweb2",
+    "date": "2026-12-02T00:00:00Z",
+    "source": "Allen AI（Ai2）",
+    "source_id": "ai2",
+    "summary": "Ai2 开放 MolmoWeb 2 的权重、数据与训练代码：先学演示，再在真实网站上接受强化学习，用异步浏览减少等待，并一次评完整段操作。其自测中任务成功率提高，拒绝有害请求的能力也单独验收。"
+  },
+  {
     "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
     "url": "https://arxiv.org/abs/2611.41901",
     "date": "2026-12-01T05:00:00Z",
@@ -560,6 +584,14 @@
     "summary": "arXiv:2505.23686v5 Announce Type: replace Abstract: Learning to collaborate with previously unseen partners is a fundamental generalization challenge, known as Ad Hoc Teamwork (AHT). Existing methods often adopt a two-stage pipeline: first, a fixed population of teammates is generated, and second, an AHT agent is trained to collaborate with them. As a consequence, training teammates are generated…"
   },
   {
+    "title": "Preventing AI research sabotage will be very hard",
+    "url": "https://www.redwoodresearch.org/blog/preventing-ai-research-sabotage-will-be",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "Redwood Research · Keshav Shenoy",
+    "source_id": "redwood",
+    "summary": "Redwood 研究者讨论 AI 安全研究被误导或故意破坏的风险，并回顾让审计者检查人为设计的实验破坏的测试。完整日志和重跑权限仍没让审计可靠；样本小、置信区间宽，不能据此认定真实模型普遍在破坏研究。"
+  },
+  {
     "title": "Fusing Distributed Load Balancing Inside Mega MoE Kernel",
     "url": "https://www.primeintellect.ai/blog/fused-load-balancing-mega-moe",
     "date": "2026-12-01T00:00:00Z",
@@ -568,12 +600,44 @@
     "summary": "Prime Intellect 把负载分配放进 MoE 融合内核，将热门专家的部分工作交给空闲 GPU，并让权重复制与计算重叠。作者报告真实路由记录下的层级加速，同时核对输出和输入梯度一致性。"
   },
   {
+    "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+    "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "Latent Space · Google DeepMind 访谈",
+    "source_id": "latent-space",
+    "summary": "DeepMind 的 Melvin Johnson 和 Omar Sanseviero 谈后训练：代码正确之外，还要评价是否适合合并；产品运行框架的改动、内部使用反馈，也会回到训练过程。内容是团队访谈，未提供可独立复核的完整实验。"
+  },
+  {
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
     "date": "2026-12-01T00:00:00Z",
     "source": "Google DeepMind",
     "source_id": "deepmind",
     "summary": "DeepMind 的文献工具先与研究者确定字段、单位和条件，再从正文、图表及附件提取数据，保留原文与页码或单元格位置；引用检查另核对文献是否支持论断。这是工具方报告，仍需人工复核。"
+  },
+  {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "Freehand 只给模型 shell、自己的记忆和资源计量，让它决定工作方式。摘要报告在多领域、三类前沿模型上优于多种预设框架，但较弱模型仍受益于原有框架；这不是所有模型都适用的结论。"
+  },
+  {
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "url": "https://arxiv.org/abs/2612.02431",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "EvalOpt 固定基础模型权重，从人类偏好中挑出分歧样例，迭代评测程序，并保留在验证集上表现最好的版本。作者报告它在 19 个领域更贴近人类判断，盲评也更偏好其引导产生的输出。"
+  },
+  {
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "url": "https://arxiv.org/abs/2612.01881",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "EnterpriseSim 用 PostgreSQL 构建跨部门任务，加入超时、并发修改等干扰，直接检查数据库状态并支持确定性回放。摘要指出完成用户请求不等于安全写入；单智能体提交校验也不能代替多写入者之间的锁。"
   },
   {
     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
@@ -822,6 +886,14 @@
     "source": "Nathan Lambert · Interconnects",
     "source_id": "interconnects",
     "summary": "Lambert 汇总近期演讲，提出运行框架设计、开放 RL 环境、推理效率与多智能体扩展等研究缺口，也讨论开放模型下一代训练的钱从哪里来。这是研究者的议程与判断，并非新实验结论。"
+  },
+  {
+    "title": "Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026",
+    "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+    "date": "2026-11-30T00:00:00Z",
+    "source": "英国 AI Security Institute",
+    "source_id": "uk-aisi",
+    "summary": "英国 AISI 在 11 月 29 日信函中汇总 AI 研发自动化与监控的证据，11 月 30 日公开。它认为研发提速值得严肃对待，但完全无人参与的 RSI 仍高度不确定；多项数据来自企业自报或经删减的第三方评估。"
   },
   {
     "title": "Netomi unlocks the agentic web for the enterprise",
@@ -1182,6 +1254,14 @@
     "source": "Ai2",
     "source_id": "ai2",
     "summary": "Ai2 访谈了 17 位科学家，整理出验证、隐私、客观性、责任和透明度五类要求。他们希望能检查智能体遗漏了哪些证据、用了什么方法，以及是否访问了不该访问的资料。"
+  },
+  {
+    "title": "The Agent Lake",
+    "url": "https://www.langchain.com/blog/the-agent-lake",
+    "date": "2026-11-24T00:00:00Z",
+    "source": "LangChain · Sam Crowder",
+    "source_id": "langchain",
+    "summary": "LangChain 介绍把运行轨迹与用户反馈、合并的 PR 等结果关联存储，再用评测和检索归类失败、提出修改或筛出训练数据。它强调一段对话与一个结果未必一一对应；产品效果主要来自内部测量。"
   },
   {
     "title": "Responding to objections to recursive self-improvement",

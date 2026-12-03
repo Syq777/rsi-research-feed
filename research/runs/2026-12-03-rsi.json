@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "objective": "发布 12 月 3 日中文 RSI 精选与 RSS，并通过线上 check_daily.py",
+  "status": "in_progress",
+  "stage": "ready_to_publish",
+  "completed": [
+    "检查已有期刊，今日尚无期刊",
+    "阅读 AGENTS 与技能，运行七天及四周均衡统计",
+    "全部 194 个日常来源已轮询，161 可读、19 需浏览器、4 受限、9 无入口、1 部分付费",
+    "全池链接完成机器标题初筛，尚不等于精读",
+    "13 个重点受限入口经正常网页补查，仍空壳/付费的保留限制",
+    "10 条拟入围原文/摘要/访谈文字稿已核验：LangChain 微调与 Agent Lake、MolmoWeb2、Redwood 科研审计、AISI 信函、Ora、Gemini 访谈、Freehand、EvalOpt、EnterpriseSim",
+    "32 个去重候选已比较，10 条入围已写中文概要与阅读理由",
+    "生成 12 月 3 日期刊：3 篇论文、7 篇非论文",
+    "35 项测试通过，7 个 RSS 入口刷新成功，本地当期/首页/RSS 10 条一致性检查通过"
+  ],
+  "evidence": [
+    "research/polls/2026-12-03-rsi.json",
+    "research/reviews/2026-12-03-rsi.json",
+    "research/2026-12-03-rsi.md"
+  ],
+  "next": "提交推送 main，等待对应 Pages 部署，再运行线上 check_daily",
+  "constraints": "不是重做界面；不要在上下文续接后重做旧排版任务。今天最多十条、论文最多四成，至少比较30个候选，入围读原文。"
+}

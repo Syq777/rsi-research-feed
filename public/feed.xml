@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>把真实问答拿来训练，先别忘了延迟</title>
+      <link>https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LangChain 用文档助手的运行记录建立训练集和留出评测，比较 SFT、GRPO 与只训练最终答案的 DPO，最后将 DPO 版本上线。自测显示回答更可靠、成本低于原线上模型，但响应更慢。
+为什么读：沿着真实问题、固定环境、离线评测到线上分流走一遍，看看质量、成本与延迟怎样一起验收。
+原文发布：2026-12-02 · LangChain Labs
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>LangChain Labs</category>
+    </item>
+    <item>
+      <title>网页智能体怎样从自己的操作中继续学</title>
+      <link>https://allenai.org/blog/molmoweb2</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmoweb2</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Ai2 开放 MolmoWeb 2 的权重、数据与训练代码：先学演示，再在真实网站上接受强化学习，用异步浏览减少等待，并一次评完整段操作。其自测中任务成功率提高，拒绝有害请求的能力也单独验收。
+为什么读：借鉴真实环境训练的调度与反馈设计；注意网站变化和判分方式会影响不同系统的横向比较。
+原文发布：2026-12-02 · Allen AI（Ai2）
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>Allen AI（Ai2）</category>
+    </item>
+    <item>
+      <title>运行框架少替模型作决定，会更好吗？</title>
+      <link>https://arxiv.org/abs/2612.02442</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02442</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Freehand 只给模型 shell、自己的记忆和资源计量，让它决定工作方式。摘要报告在多领域、三类前沿模型上优于多种预设框架，但较弱模型仍受益于原有框架；这不是所有模型都适用的结论。
+为什么读：把框架预设当作需要验证的假设，比较它是在帮助当前模型，还是限制了它的任务选择。
+原文发布：2026-12-01 · arXiv · cs.AI
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>arXiv · cs.AI</category>
+    </item>
+    <item>
+      <title>拿到完整实验日志，也未必查得出问题</title>
+      <link>https://www.redwoodresearch.org/blog/preventing-ai-research-sabotage-will-be</link>
+      <guid isPermaLink="true">https://www.redwoodresearch.org/blog/preventing-ai-research-sabotage-will-be</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Redwood 研究者讨论 AI 安全研究被误导或故意破坏的风险，并回顾让审计者检查人为设计的实验破坏的测试。完整日志和重跑权限仍没让审计可靠；样本小、置信区间宽，不能据此认定真实模型普遍在破坏研究。
+为什么读：区分“结果看起来合理”和“研究过程可信”，了解审计、训练反馈及交叉验证各自的缺口。
+原文发布：2026-12-01 · Redwood Research · Keshav Shenoy
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>Redwood Research · Keshav Shenoy</category>
+    </item>
+    <item>
+      <title>研发已经在加速，监督能否跟上？</title>
+      <link>https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</link>
+      <guid isPermaLink="true">https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>英国 AISI 在 11 月 29 日信函中汇总 AI 研发自动化与监控的证据，11 月 30 日公开。它认为研发提速值得严肃对待，但完全无人参与的 RSI 仍高度不确定；多项数据来自企业自报或经删减的第三方评估。
+为什么读：把政府评估中的已观察事实、推断和证据限制分开读，避免把研发提效直接当成递归突破。
+原文发布：2026-11-30 · 英国 AI Security Institute
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>英国 AI Security Institute</category>
+    </item>
+    <item>
+      <title>要让答案变好，判分的人也得学</title>
+      <link>https://arxiv.org/abs/2612.02431</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02431</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>EvalOpt 固定基础模型权重，从人类偏好中挑出分歧样例，迭代评测程序，并保留在验证集上表现最好的版本。作者报告它在 19 个领域更贴近人类判断，盲评也更偏好其引导产生的输出。
+为什么读：将评测器本身纳入改进与独立验收，避免生成器反复迎合一个有偏差的评分规则。
+原文发布：2026-12-01 · arXiv · cs.AI
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>arXiv · cs.AI</category>
+    </item>
+    <item>
+      <title>代码跑通之后，工程师愿不愿意合并？</title>
+      <link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
+      <guid isPermaLink="true">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DeepMind 的 Melvin Johnson 和 Omar Sanseviero 谈后训练：代码正确之外，还要评价是否适合合并；产品运行框架的改动、内部使用反馈，也会回到训练过程。内容是团队访谈，未提供可独立复核的完整实验。
+为什么读：重点听 9:38 的工程验收和 18:27 后的产品反馈，理解“用户愿意用”怎样进入训练目标。
+原文发布：2026-12-01 · Latent Space · Google DeepMind 访谈
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>Latent Space · Google DeepMind 访谈</category>
+    </item>
+    <item>
+      <title>工单处理完了，数据库可能已经错了</title>
+      <link>https://arxiv.org/abs/2612.01881</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.01881</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>EnterpriseSim 用 PostgreSQL 构建跨部门任务，加入超时、并发修改等干扰，直接检查数据库状态并支持确定性回放。摘要指出完成用户请求不等于安全写入；单智能体提交校验也不能代替多写入者之间的锁。
+为什么读：把退款重试、并发覆盖等真实故障纳入评测，验收系统状态，而不只听智能体说任务已完成。
+原文发布：2026-12-01 · arXiv · cs.AI
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>arXiv · cs.AI</category>
+    </item>
+    <item>
+      <title>除了训练智能体，网站本身也在改</title>
+      <link>https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet</link>
+      <guid isPermaLink="true">https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bessemer 介绍其投资的 Ora：识别智能体的访问意图，提供适合搜索或交易的交互入口，并记录任务在哪一步失败。文章勾勒网站基础设施的新方向；效率数字来自投资方介绍，没有独立验证。
+为什么读：从网站经营者一侧看智能体落地，分清模型能力提升与交互环境改造分别贡献了什么。
+原文发布：2026-12-02 · Bessemer Venture Partners · Ora
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>Bessemer Venture Partners · Ora</category>
+    </item>
+    <item>
+      <title>存下运行记录，还要接上实际结果</title>
+      <link>https://www.langchain.com/blog/the-agent-lake</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/the-agent-lake</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LangChain 介绍把运行轨迹与用户反馈、合并的 PR 等结果关联存储，再用评测和检索归类失败、提出修改或筛出训练数据。它强调一段对话与一个结果未必一一对应；产品效果主要来自内部测量。
+为什么读：检查自己的日志是否只记过程、没记结果：缺少结果归因，就难判断一次修改究竟有没有用。
+原文发布：2026-11-24 · LangChain · Sam Crowder
+本期：RSI 十条｜从真实运行里学点什么
+关键词：运行轨迹、后训练、网页智能体、科研审计</description>
+      <category>LangChain · Sam Crowder</category>
+    </item>
+    <item>
       <title>研究提速多少，要把人时和算力分开算</title>
       <link>https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/</link>
       <guid isPermaLink="true">https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/</guid>
