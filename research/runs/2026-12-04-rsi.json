@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
   "objective": "发布当日 RSI 精选与 RSS，完成线上验证",
-  "status": "in_progress",
-  "stage": "ready_to_publish",
+  "status": "published",
+  "stage": "verified",
   "completed": [
     "读取规则及往期，今日尚无期刊",
     "194项日常池全部检查，162可读、18需浏览器、4受限、9无入口、1部分付费",
@@ -11,12 +11,27 @@
     "32个候选比较完成，10条入围原文/摘要/文字稿已核验并写中文概要",
     "13个重点受限入口已正常网页补查，保留未覆盖限制",
     "生成12月4日期刊：3篇论文、2期访谈、5篇其他材料",
-    "35项测试通过，7个RSS入口刷新成功，本地当期、首页、RSS十条一致性检查通过"
+    "35项测试通过，7个RSS入口刷新成功，本地当期、首页、RSS十条一致性检查通过",
+    "对应提交的 Pages build/deploy 均成功；线上当期、首页和RSS十条一致性检查通过"
   ],
   "evidence": [
     "research/polls/2026-12-04-rsi.json",
     "research/reviews/2026-12-04-rsi.json",
     "research/2026-12-04-rsi.md"
   ],
-  "next": "提交推送当日期刊，等待 Pages 成功并核验线上首页、当期页面与 RSS"
+  "next": null,
+  "publish_commit": "460ad3dfcef14e506f4f048f71c8b89eadc9b4f6",
+  "deployment": "https://github.com/Syq777/rsi-research-feed/actions/runs/47238365499",
+  "issue_url": "https://syq777.github.io/rsi-research-feed/issues/2026-12-04.html",
+  "verified_at": "2026-12-04T08:48:35.160588+08:00",
+  "live_check": {
+    "date": "2026-12-04",
+    "items": 10,
+    "verified": "live"
+  },
+  "deployment_jobs": {
+    "build": "success",
+    "deploy": "success"
+  },
+  "deployment_note": "推送后未看到对应自动运行，手动触发现有工作流；build 和 deploy 均成功，线上验收通过。最终工作流汇总状态曾滞后于两个任务，未推断原因。"
 }
