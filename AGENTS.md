@@ -20,3 +20,5 @@
 用 python3 digest.py --date YYYY-MM-DD --lead '本期导读' 生成带明确日期的 editions/rsi/YYYY-MM-DD.json，再运行测试和 python3 update.py --site-url https://syq777.github.io/rsi-research-feed/。未形成新一期则保留旧一期日期。不得把自动抓取时间当作精选更新时间。
 
 发布已获用户授权。修改前在干净工作树 git pull --ff-only；只提交本轮编辑及生成物，推送 main 并跟到 Pages 部署完成，核验首页及 feed.xml。保留研究记录和原始来源，不把候选数量当作读者价值。
+
+阅读字体按用户明确选择使用隶书，目前为临海隶书；“排版克制”指收敛字号、字重和装饰，不授权改成系统黑体、无衬线体或楷体。保持左侧期次、右侧正文与完整概要。
