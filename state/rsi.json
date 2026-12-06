@@ -1,5 +1,13 @@
 [
   {
+    "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+    "date": "2026-12-05T08:00:00Z",
+    "source": "METR",
+    "source_id": "metr",
+    "summary": ""
+  },
+  {
     "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
     "url": "https://arxiv.org/abs/2612.06259",
     "date": "2026-12-04T05:00:00Z",
