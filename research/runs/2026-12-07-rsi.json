@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "status": "in_progress",
-  "stage": "publishing",
+  "status": "complete",
+  "stage": "published",
   "objective": "编辑发布12月7日RSI精选与RSS",
   "completed": [
     "已读规则、来源与历史；近7天4期40条，自动科研4条，历史不足4周。12月6日仅改字体，未发布新一期，不回填日期。",
@@ -9,7 +9,9 @@
     "候选比较完成：41 篇，入围 10 篇，论文 2 篇；已核实首发日期与七天去重。",
     "建立 W50 周重点：自动科研；中文概要与阅读理由已写入 editorial。",
     "当日 10 条快照已生成；35 项测试通过。",
-    "联网归档构建成功；本地 check_daily 验证 12 月 7 日期刊、首页与 RSS 一致；diff whitespace 检查通过。"
+    "联网归档构建成功；本地 check_daily 验证 12 月 7 日期刊、首页与 RSS 一致；diff whitespace 检查通过。",
+    "已推送 main；选稿提交 cc3ca49936ccb10bb4a9bfb2703b9e9f97b731c6 对应 Actions 47724410916 的 build 与 deploy 均成功。",
+    "check_daily.py --date 2026-12-07 --live --site-url https://syq777.github.io/rsi-research-feed/ 通过：10 条，首页、当日期刊和 RSS 一致。"
   ],
   "evidence": [
     "research/polls/2026-12-07-rsi.json",
@@ -17,5 +19,18 @@
     "weeks/2026-W50-rsi.json",
     "research/2026-12-07-rsi.md"
   ],
-  "next": "提交本轮选稿和生成物，推送 main 并核实对应 Pages 部署及在线 check_daily。"
+  "next": "下次日更继续按完整来源池轮询；不重复生成 12 月 7 日期刊。",
+  "finished_at": "2026-12-07T00:45:23.527685+00:00",
+  "publication": {
+    "content_commit": "cc3ca49936ccb10bb4a9bfb2703b9e9f97b731c6",
+    "workflow_run": "https://github.com/Syq777/rsi-research-feed/actions/runs/47724410916",
+    "build": "success",
+    "deploy": "success",
+    "live_check": {
+      "date": "2026-12-07",
+      "items": 10,
+      "verified": "live"
+    },
+    "edition_url": "https://syq777.github.io/rsi-research-feed/issues/2026-12-07.html"
+  }
 }
