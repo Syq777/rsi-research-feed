@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>亚马逊把九项研发难题交给自动实验室</title>
+      <link>https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems</link>
+      <guid isPermaLink="true">https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Lila 公布与亚马逊的新合作：由亚马逊研究人员确定问题与目标，平台设计并运行物理实验，再用成功和失败的结果选择下一轮实验。首批九个项目包括数据中心冷却液、生物质燃料催化剂和无塑料包装涂层；目前公布的是合作计划，尚无这些项目的验证成果。
+为什么读：看自动科研如何接入企业的实际研发目标，并为后续追踪实验结果留下具体问题。
+原文发布：2026-12-01 · Lila Sciences
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>Lila Sciences</category>
+    </item>
+    <item>
+      <title>机器人学不好，先让 Agent 找出示范数据哪里有问题</title>
+      <link>https://arxiv.org/abs/2612.06252</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06252</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>编码 Agent 反复生成示范、训练策略、分析失败并修改生成代码，发现停顿过长、策略含混等数据缺陷。作者在九个基准的 25 项任务上测试；其中 11 项单任务的平均成功率从 34.5% 升至 98.0%，这一数字不能外推到全部任务或真实机器人。
+为什么读：把自我改进落到可定位的数据问题上，比较“改训练材料”和“换更强模型”各自能解决什么。
+原文发布：2026-12-03 · arXiv · Robotics
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>arXiv · Robotics</category>
+    </item>
+    <item>
+      <title>证明写出来了，别人接着用得上吗？</title>
+      <link>https://arxiv.org/abs/2612.04372</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.04372</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究比较 AI 写出的 192 个主要定理、51 个人类项目和 Mathlib，衡量证明是否拆成可复用的定义与引理。在命题长度相近时，样本中的 AI 证明约长 20 倍；“压缩债务”越高，后续复用越少。这是特定数学库的观察结果，并非 AI 科研的普遍结论。
+为什么读：为自动科研补一个产量之外的指标：成果能否被后续工作理解、维护和继续利用。
+原文发布：2026-11-23 · arXiv · Artificial Intelligence
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>arXiv · Artificial Intelligence</category>
+    </item>
+    <item>
+      <title>写代码便宜了，交付为什么还是难？</title>
+      <link>https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</link>
+      <guid isPermaLink="true">https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Ode 的工程负责人谈小团队如何厘清客户需求、筛选项目和约定阶段目标。约 50 分钟处讨论按结果收费的难处：效果要等系统落地才能测量，客户采用情况和中途改变的目标都会影响收益归属。案例与判断来自受访团队。
+为什么读：听工程交付者拆解验收与激励问题，判断模型能力提高后，组织里还剩哪些工作必须有人负责。
+原文发布：2026-12-04 · Latent Space · Ode
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>Latent Space · Ode</category>
+    </item>
+    <item>
+      <title>安全审查要沿着业务流程跨仓库追下去</title>
+      <link>https://openai.com/business/customer-stories/intuit/</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>NightFalcon 用代码关系图、业务规则和权限约束追踪跨服务漏洞，再让独立 Agent 质疑较严重发现的证据，最后交由工程师验证和修复。Intuit 自报 87% 的发现被确认为漏洞并修复；这不是漏洞检出率，也不是独立对照实验。
+为什么读：看清“能复现的问题”如何变成可处理的报告，以及业务上下文为什么不能只靠代码扫描补齐。
+原文发布：2026-12-03 · OpenAI · Intuit
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>OpenAI · Intuit</category>
+    </item>
+    <item>
+      <title>代码不断变，测试也得跟着维护</title>
+      <link>https://openai.com/business/customer-stories/momentic/</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/momentic/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Momentic 将测试执行、失败归因和测试修复拆给不同 Agent：先区分真实缺陷、预期界面变化和外部故障，再更新测试；Mo 还会复现问题，并将关键问题转成回归用例。这是厂商客户案例，性能数字来自其自行设计的评测。
+为什么读：参考失败分类和复现证据的设计，避免“自动修测试”把真正的产品回归一起掩盖。
+原文发布：2026-12-02 · OpenAI · Momentic
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>OpenAI · Momentic</category>
+    </item>
+    <item>
+      <title>用于研发下一代的模型，该先让外界检验吗？</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid isPermaLink="true">https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Dwarkesh 提议：模型公开部署至少 90 天后，才能用于研发其后继模型。他担心内部与外部能力差距扩大，使社会难以检查研发系统的行为。文章讨论迭代部署、权力集中与竞争激励；这是作者的政策主张，并非已生效规则。
+为什么读：把争论具体到“谁能检验研发中的模型”，同时追问公开部署自身的风险如何处理。
+原文发布：2026-12-02 · Dwarkesh Patel
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>Dwarkesh Patel</category>
+    </item>
+    <item>
+      <title>成本容易算，“做得更好”却未必容易评</title>
+      <link>https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Nathan Lambert 与 Florian Brand 从开放模型聊到数据与自我改进。约 27 分钟起，他们区分容易度量的成本改善和难以统一判定的工作质量，讨论前沿评测、专家反馈、数据清理与企业采用的瓶颈。结论是嘉宾观点，不是新的实证测量。
+为什么读：用这组区分检查 RSI 的收益声明：优化的是计算成本、基准分数，还是实际任务质量？
+原文发布：2026-12-02 · Interconnects · Nathan Lambert
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>Interconnects · Nathan Lambert</category>
+    </item>
+    <item>
+      <title>到真实实验台前，模型会怎样犯错？</title>
+      <link>https://evidentmachines.com/frontier-ee-bench/</link>
+      <guid isPermaLink="true">https://evidentmachines.com/frontier-ee-bench/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>FrontierEE 让五个模型操作真实仪器完成十项电子工程任务，每个模型与任务组合运行三次，最佳通过率为 36.7%。失败包括同时改变多个变量、忽略器件尚未冷却、误读测量含义；接线等物理操作仍由人执行，结果由确定性检查判定。
+为什么读：把“会做实验”拆成控制变量、追踪物理状态和保存证据，也留意样本较小带来的排名不确定性。
+原文发布：2026-11-17 · Evident Machines
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>Evident Machines</category>
+    </item>
+    <item>
+      <title>从旧任务里学会少走弯路</title>
+      <link>https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>TokenEconomizer 从仓库内的历史会话提炼短规则、减少无用工具描述，并干预反复失败的尝试。官方解说报告：在六个仓库的 277 个 SWE-Bench 任务上，多个 Agent 组合平均成本降低 18.4%–30.9%，成功率总体保持稳定，费用包含控制器自身调用。
+为什么读：看无需修改模型权重的经验积累怎样生效，特别是旧规则何时加入、何时因新证据失效。
+原文发布：2026-11-16 · Microsoft Research
+本期：RSI 十条｜做完之后，怎样知道做对了？
+关键词：实验反馈、测试维护、知识复用、研发开放</description>
+      <category>Microsoft Research</category>
+    </item>
+    <item>
       <title>只盯训练损失，会漏掉哪些进步？</title>
       <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
       <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>

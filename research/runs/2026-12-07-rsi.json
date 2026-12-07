@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "status": "in_progress",
+  "stage": "publishing",
+  "objective": "编辑发布12月7日RSI精选与RSS",
+  "completed": [
+    "已读规则、来源与历史；近7天4期40条，自动科研4条，历史不足4周。12月6日仅改字体，未发布新一期，不回填日期。",
+    "全池轮询完成：185 个入口已尝试，9 项无配置。",
+    "候选比较完成：41 篇，入围 10 篇，论文 2 篇；已核实首发日期与七天去重。",
+    "建立 W50 周重点：自动科研；中文概要与阅读理由已写入 editorial。",
+    "当日 10 条快照已生成；35 项测试通过。",
+    "联网归档构建成功；本地 check_daily 验证 12 月 7 日期刊、首页与 RSS 一致；diff whitespace 检查通过。"
+  ],
+  "evidence": [
+    "research/polls/2026-12-07-rsi.json",
+    "research/reviews/2026-12-07-rsi.json",
+    "weeks/2026-W50-rsi.json",
+    "research/2026-12-07-rsi.md"
+  ],
+  "next": "提交本轮选稿和生成物，推送 main 并核实对应 Pages 部署及在线 check_daily。"
+}
