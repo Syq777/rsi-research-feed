@@ -1,5 +1,141 @@
 [
   {
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "url": "https://arxiv.org/abs/2612.07980",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.07980v1 Announce Type: cross Abstract: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away fr…"
+  },
+  {
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "url": "https://arxiv.org/abs/2612.07857",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.07857v1 Announce Type: cross Abstract: Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task complet…"
+  },
+  {
+    "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+    "url": "https://arxiv.org/abs/2612.07676",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.07676v1 Announce Type: cross Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply. Removing external scaffolds yiel…"
+  },
+  {
+    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+    "url": "https://arxiv.org/abs/2612.07455",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.07455v1 Announce Type: cross Abstract: Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The ha…"
+  },
+  {
+    "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+    "url": "https://arxiv.org/abs/2612.07398",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.07398v1 Announce Type: new Abstract: As agent skills become widely adopted, the prevailing practice is to retrieve relevant skills for each task and orchestrate them on the fly. When an agent repeatedly solves tasks of the same type, however, recompilng skills for every instance incurs extra LLM calls and latency, and discards the memory accumulated in earlier executions. Prior work co…"
+  },
+  {
+    "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+    "url": "https://arxiv.org/abs/2612.07372",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.07372v1 Announce Type: new Abstract: Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends…"
+  },
+  {
+    "title": "SpoTTA: Precise Event Spotting Through Practical Test-Time Adaptation",
+    "url": "https://arxiv.org/abs/2612.07256",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.07256v1 Announce Type: cross Abstract: The task of precise event spotting consists in locating the exact frames at which events occur in a long, untrimmed video. Across a realistic dataset of historical football footage, visual shifts caused by new camera viewpoints, environmental conditions, athlete genders and broadcast technology can hinder spotting performance. Moreover, when event…"
+  },
+  {
+    "title": "Asynchronous Agentic Poisoning",
+    "url": "https://arxiv.org/abs/2612.06851",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.06851v1 Announce Type: new Abstract: LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it…"
+  },
+  {
+    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+    "url": "https://arxiv.org/abs/2612.06756",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.06756v1 Announce Type: new Abstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses. However, evolving the harness alone can create a growing mismatch between the model and its execution interface. Recursi…"
+  },
+  {
+    "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+    "url": "https://arxiv.org/abs/2612.06385",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the ori…"
+  },
+  {
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "url": "https://arxiv.org/abs/2612.06334",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or…"
+  },
+  {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "url": "https://arxiv.org/abs/2612.05986",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.05986v2 Announce Type: replace-cross Abstract: The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native…"
+  },
+  {
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "url": "https://arxiv.org/abs/2612.05701",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.05701v2 Announce Type: replace-cross Abstract: We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, ex…"
+  },
+  {
+    "title": "How to Create a Benchmark: Best Practices in the Agentic Era",
+    "url": "https://arxiv.org/abs/2612.05127",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.05127v2 Announce Type: replace Abstract: Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent…"
+  },
+  {
+    "title": "Intelligence as a Resource",
+    "url": "https://arxiv.org/abs/2612.04545",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.04545v2 Announce Type: replace Abstract: Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors can…"
+  },
+  {
+    "title": "ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution",
+    "url": "https://arxiv.org/abs/2610.17718",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2610.17718v3 Announce Type: replace Abstract: Electrocardiogram (ECG) models need supervision that targets evolving weaknesses and remains faithful to waveform evidence. We introduce Electrocardiogram Recursive Self-Improvement (ECG-RSI), a framework combining verified waveform synthesis with feedback-guided intervention search. Signal remeasurement verifies waveform edits; construction err…"
+  },
+  {
+    "title": "Procedural Memory Distillation: Online Reflection for Self-Improving Language Models",
+    "url": "https://arxiv.org/abs/2607.01480",
+    "date": "2026-12-07T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2607.01480v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR), along with recent selfdistillation variants such as SDPO, evaluates each rollout against a verifier and updates the policy from that episode-level signal. However, the richer procedural information in the rollout is rarely retained or reused. Across episodes and epochs, the model repeatedly…"
+  },
+  {
     "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
     "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
     "date": "2026-12-05T08:00:00Z",
@@ -24,28 +160,12 @@
     "summary": "arXiv:2612.06134v1 Announce Type: new Abstract: Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii)…"
   },
   {
-    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-    "url": "https://arxiv.org/abs/2612.05986",
-    "date": "2026-12-04T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.05986v1 Announce Type: cross Abstract: The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovi…"
-  },
-  {
     "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
     "url": "https://arxiv.org/abs/2612.05815",
     "date": "2026-12-04T05:00:00Z",
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.05815v1 Announce Type: cross Abstract: In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min res…"
-  },
-  {
-    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-    "url": "https://arxiv.org/abs/2612.05701",
-    "date": "2026-12-04T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.05701v1 Announce Type: cross Abstract: We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable…"
   },
   {
     "title": "Search Pathology Diagnosis for Automated Discovery",
@@ -80,14 +200,6 @@
     "summary": "arXiv:2612.05398v1 Announce Type: cross Abstract: NavBrain-VLN is a vision-language navigation system for continuous indoor environments. It combines Self-Evolving Learning during training with optional Collaborative Inference at decision time. The training process starts from difficulty-guided supervised learning, uses policy execution to identify and correct errors, and applies route-aware onli…"
   },
   {
-    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
-    "url": "https://arxiv.org/abs/2612.05127",
-    "date": "2026-12-04T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.05127v1 Announce Type: new Abstract: Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent ben…"
-  },
-  {
     "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
     "url": "https://arxiv.org/abs/2612.04936",
     "date": "2026-12-04T05:00:00Z",
@@ -110,14 +222,6 @@
     "source": "arXiv · cs.LG",
     "source_id": "arxiv-lg",
     "summary": "arXiv:2612.04596v1 Announce Type: new Abstract: Continual learning becomes a single mathematical problem when a learning system is treated as a causal process that must keep its future-relevant relations usable while incorporating new interaction. We introduce Generalized Residual Closure (GRC), whose primitive is a contract-relative residual between a predicted joint continuation and the continu…"
-  },
-  {
-    "title": "Intelligence as a Resource",
-    "url": "https://arxiv.org/abs/2612.04545",
-    "date": "2026-12-04T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.04545v1 Announce Type: new Abstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents. While such metaphors ca…"
   },
   {
     "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
