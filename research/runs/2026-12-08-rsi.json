@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "status": "in_progress",
-  "stage": "publishing",
+  "status": "complete",
+  "stage": "complete",
   "objective": "编辑发布12月8日RSI精选与RSS",
   "completed": [
     "已读规则与配置；保留旧日未跟踪文件。",
@@ -9,7 +9,10 @@
     "比较完成：36 条，入围 10 条；两篇论文、一篇访谈、七篇原始文章。",
     "核对首发日期、近七天去重；W50 保留自动科研重点，写完概要与阅读理由。",
     "当日期刊生成：10 条，论文 2 条；35 项测试通过。",
-    "在线采集构建成功，7 个 RSS 端点均成功；本地当期、首页和 RSS 一致性检查通过。"
+    "在线采集构建成功，7 个 RSS 端点均成功；本地当期、首页和 RSS 一致性检查通过。",
+    "内容提交 28a5fcd89a4fd7954ba76c41f81e1dc016ae33da 的 Pages build/deploy 均成功。",
+    "check_daily.py --date 2026-12-08 --live 已通过：线上当期、首页、RSS 均为本期十条。",
+    "线上字体仍为临海隶书；CSS 和 WOFF2 实测 HTTP 200，未改动阅读字体。"
   ],
   "evidence": [
     "research/polls/2026-12-08-rsi.json",
@@ -17,10 +20,23 @@
     "weeks/2026-W50-rsi.json",
     "research/2026-12-08-rsi.md"
   ],
-  "next": "推送本期提交并等待其 Pages 部署成功，然后运行 check_daily.py --date 2026-12-08 --live。",
+  "next": "下次执行按新日期重新全池轮询；保留近七天去重与 W50 周均衡。",
   "validation": {
     "tests": 35,
     "local_check": "passed",
-    "diff_check": "passed"
+    "diff_check": "passed",
+    "font_resources": "CSS and WOFF2 HTTP 200; live CSS uses 临海体; browser preview unavailable"
+  },
+  "publication": {
+    "commit": "28a5fcd89a4fd7954ba76c41f81e1dc016ae33da",
+    "workflow_run": 47955949180,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/47955949180",
+    "build": "success",
+    "deploy": "success",
+    "site": "https://syq777.github.io/rsi-research-feed/",
+    "issue": "https://syq777.github.io/rsi-research-feed/issues/2026-12-08.html",
+    "rss": "https://syq777.github.io/rsi-research-feed/feed.xml",
+    "live_check": "passed",
+    "verified_at": "2026-12-08T00:43:20.679486+00:00"
   }
 }
