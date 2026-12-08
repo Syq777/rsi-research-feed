@@ -1,5 +1,389 @@
 [
   {
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "url": "https://arxiv.org/abs/2612.11567",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.11567v1 Announce Type: new Abstract: Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We…"
+  },
+  {
+    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+    "url": "https://arxiv.org/abs/2612.11416",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.11416v1 Announce Type: cross Abstract: Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over sup…"
+  },
+  {
+    "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
+    "url": "https://arxiv.org/abs/2612.11310",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.11310v1 Announce Type: new Abstract: We introduce Decompile to Learn, a framework for skill-level recursive self-improvement in agentic 3D modeling. Through long-horizon decompilation, a coding agent constructs an executable 3D program from an image, video, or existing 3D model, recording its edits, the feedback it receives, and the criteria it uses to verify the result. A distillation…"
+  },
+  {
+    "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+    "url": "https://arxiv.org/abs/2612.11277",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.11277v1 Announce Type: new Abstract: Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective recommendations, exposing a fundamental gap between preference cognition and decision competence. We argue that self-improving ag…"
+  },
+  {
+    "title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing",
+    "url": "https://arxiv.org/abs/2612.11029",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.11029v1 Announce Type: cross Abstract: Sequential recommenders can improve recursively by generating synthetic sequences and retraining on them. To prevent errors from accumulating, Recursive Self-Improving Recommendation (RSIR) checks whether each generated sequence still predicts the user's real interactions. Even when individual sequences pass this test, popular items can account fo…"
+  },
+  {
+    "title": "Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts",
+    "url": "https://arxiv.org/abs/2612.10980",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10980v1 Announce Type: cross Abstract: Repeating a prompt can improve a language model's predictions, at the cost of a longer input at inference. We test whether a frozen model's predictions under prompt repetition provide better fine-tuning targets for a student that receives a single copy. Echo Distillation uses the same checkpoint as a frozen teacher and as the starting point for a…"
+  },
+  {
+    "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+    "url": "https://arxiv.org/abs/2612.10949",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10949v1 Announce Type: new Abstract: Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations. Existing methods, however, usually evolve source code directly, requiring every design chan…"
+  },
+  {
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "url": "https://arxiv.org/abs/2612.10884",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10884v1 Announce Type: cross Abstract: We present a large-scale study of agentic memory on $\\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: $\\textbf{continual learning}$ across streams…"
+  },
+  {
+    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+    "url": "https://arxiv.org/abs/2612.10785",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10785v1 Announce Type: new Abstract: Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains…"
+  },
+  {
+    "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+    "url": "https://arxiv.org/abs/2612.10515",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10515v1 Announce Type: new Abstract: In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an active discovery engine. The key idea is to leverage real-world clinical outcomes as verifiable rewards in reinforcement learning, enabling a large language model (LLM) to efficien…"
+  },
+  {
+    "title": "Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure",
+    "url": "https://arxiv.org/abs/2612.10445",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10445v1 Announce Type: new Abstract: Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures run…"
+  },
+  {
+    "title": "Sample-Efficient Self-Training and Self-Play for Large Language Models",
+    "url": "https://arxiv.org/abs/2612.10086",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.10086v1 Announce Type: new Abstract: As large language models exhaust high-quality human text, post-training increasingly depends on self-training, self-play, and reinforcement learning with verifiable rewards. Yet scaling these methods exposes a central paradox: synthetic reasoning traces are cheap to generate, while useful learning signal is scarce. Most training compute goes to deco…"
+  },
+  {
+    "title": "Mixed Canonical League Play for Skat: A Network-Agnostic Policy Framework with a Search Player as Teacher, Examiner, and Benchmark",
+    "url": "https://arxiv.org/abs/2612.10070",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.10070v1 Announce Type: new Abstract: We train a neural Skat card-play policy in C++ with proximal policy optimization. In this mixed implementation, a small network handles only card play, while the existing Fox player supplies auction, game selection, and skat putting. Behavioral cloning on 27 million decisions from recorded Fox games provides supervised initialization. League trainin…"
+  },
+  {
+    "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+    "url": "https://arxiv.org/abs/2612.09905",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09905v1 Announce Type: new Abstract: Autonomous research systems such as AI Scientist-v3 and EvoScientist, alongside general-purpose coding agents, now carry open scientific questions from literature review to finished manuscripts. Yet existing systems lock agents into fixed stage pipelines or single trajectories judged only on final papers. Modifying one component therefore requires a…"
+  },
+  {
+    "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
+    "url": "https://arxiv.org/abs/2612.09625",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09625v1 Announce Type: new Abstract: Generating correct and efficient Ascend C kernels remains challenging for large language models (LLMs). While existing approaches rely on execution feedback for iterative refinement, they rarely capture or reuse the experience accumulated during kernel development. To address these limitations, we propose an experience-driven post-training framework…"
+  },
+  {
+    "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.09570",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09570v1 Announce Type: cross Abstract: Autonomous self-play offers a scalable path beyond human-curated data for LLM recursive self-improvement (RSI), yet existing methods reward proposers solely for matching an intermediate solver pass rate (~50%). We show that this difficulty-only objective suffers from directional blindness: under binary policy-gradient updates, pass rate controls o…"
+  },
+  {
+    "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
+    "url": "https://arxiv.org/abs/2612.09490",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09490v1 Announce Type: new Abstract: Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments. Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware. He…"
+  },
+  {
+    "title": "Self-Improving Agentic Data Generation",
+    "url": "https://arxiv.org/abs/2612.09394",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09394v1 Announce Type: cross Abstract: We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates a growing set of annotated visual examples tailored to improve the performance of a student model on a specific vision task. Our key insight is that a small…"
+  },
+  {
+    "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+    "url": "https://arxiv.org/abs/2612.09314",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09314v1 Announce Type: cross Abstract: AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intell…"
+  },
+  {
+    "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
+    "url": "https://arxiv.org/abs/2612.09309",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09309v1 Announce Type: new Abstract: The Platonic Representation Hypothesis posits that as neural networks become more capable, their internal representations converge toward a shared model of the world that generated their data, regardless of architectures, objectives, or modalities. Chess is a natural testbed: positions have ground truth value, and public models differ widely in trai…"
+  },
+  {
+    "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.09196",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09196v1 Announce Type: cross Abstract: AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-player dynamics are subdued: most hands converge to only two players…"
+  },
+  {
+    "title": "What Matters in sEMG-to-Pose Decoding? An empirical Study via a Human-governed Recursive Self-Improvement Harness",
+    "url": "https://arxiv.org/abs/2612.08903",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.08903v1 Announce Type: cross Abstract: Decoding 3D hand pose from wrist surface electromyography (sEMG) complements vision- and glove-based tracking in unconstrained environments for dexterous robotics and mixed reality, yet stateless regression over independent 5-second windows without initial pose anchors remains challenging across unseen users and gestures. To map this design space,…"
+  },
+  {
+    "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+    "url": "https://arxiv.org/abs/2612.08766",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.08766v1 Announce Type: cross Abstract: Social robots encounter diverse people, environments, and interaction contexts that cannot be fully anticipated at design time. Consequently, both the failures that emerge and the social capabilities needed to address them are often revealed only through real-world interactions. Yet, most deployed social robotic systems remain static, relying on d…"
+  },
+  {
+    "title": "SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies",
+    "url": "https://arxiv.org/abs/2612.08756",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.08756v1 Announce Type: cross Abstract: Inference-time steering adapts pretrained generalist robot policies to deployment tasks by evaluating and refining candidate actions before execution. However, existing methods typically adapt independently to each deployment and incur the adaptation cost again when similar deployment conditions arise. We introduce SteeringRSI, an agentic self-imp…"
+  },
+  {
+    "title": "Ad-Hoc Teamwork from Human Demonstrations",
+    "url": "https://arxiv.org/abs/2612.08646",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.08646v1 Announce Type: new Abstract: Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used by the whole team, but can fail otherwise. Evaluating agents in this setting is difficult because human demonstration datasets are usually unlabeled: trajectories do not identify which player, group, or convention produced them. As…"
+  },
+  {
+    "title": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.08539",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.08539v1 Announce Type: new Abstract: Games provide controllable microcosms of the real world, where reconstruction requires recovering visual appearance and the complex dynamics governing action-driven evolution. We introduce GameRecon-Bench, a benchmark comprising 32 games implemented using browser-based technologies, Three.js, and Godot, where multimodal agents use a unified action-o…"
+  },
+  {
+    "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+    "url": "https://arxiv.org/abs/2612.08441",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.08441v1 Announce Type: new Abstract: As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation. Yet many existing systems remain workflow-centric, with predefined stages and roles, and follow a single lineage or rely on hand-designed exploration mechanisms. We present NOVA, a self-evolving, agent-centric swarm…"
+  },
+  {
+    "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents",
+    "url": "https://arxiv.org/abs/2612.08379",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.08379v1 Announce Type: new Abstract: An embodied agent can repair its current plan, revise how it acts, or revise how it proposes future repairs. We introduce EmbRSI-Bench, a paired benchmark for transfer and skill retention in recursive self-improvement (RSI), and a process evaluation that traces the cost, timing, and use of revisions. We develop shared Precondition-and-Goal Repair (P…"
+  },
+  {
+    "title": "RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers",
+    "url": "https://arxiv.org/abs/2612.05815",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.05815v2 Announce Type: replace-cross Abstract: In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5…"
+  },
+  {
+    "title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
+    "url": "https://arxiv.org/abs/2612.03069",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.03069v2 Announce Type: replace Abstract: Recent advances in self-correction (SC) and self-improvement (SI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose Self-Correction to Self-Evolution (SC2SE), an agentic test-time learning framework…"
+  },
+  {
+    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+    "url": "https://arxiv.org/abs/2612.02741",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.02741v2 Announce Type: replace Abstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose design draws on how people solve problems. People often look at a problem in several ways (logically,…"
+  },
+  {
+    "title": "Benchmarks' First Exam: 13 Levels of AI Benchmarks",
+    "url": "https://arxiv.org/abs/2612.02337",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.02337v2 Announce Type: replace Abstract: New benchmark papers promise to measure research, self-improvement and discovery, yet no study has placed the stream of new benchmarks on one scale. We place every record that Benchmark Radar collected from July to November 2026 on Benchmarks' First Exam (BFE 1.0), a thirteen-level scale (L0 to L12) ordered by the difficulty of the ability a pas…"
+  },
+  {
+    "title": "RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization",
+    "url": "https://arxiv.org/abs/2612.01483",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.01483v2 Announce Type: replace Abstract: Distribution Matching Distillation (DMD) can distill a multi-step diffusion model into a deterministic few-step generator, but introducing black-box rewards into DMD poses a key challenge: black-box rewards provide only scalar evaluations of final samples and do not directly specify the target distribution or marginal velocity field required by…"
+  },
+  {
+    "title": "Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon",
+    "url": "https://arxiv.org/abs/2611.40944",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2611.40944v2 Announce Type: replace Abstract: Self-improvement loops for LLM agents---propose an edit, evaluate, keep if better---have only been shown with cloud frontier models as optimizer and LLM-judge, human, or RL-executor graders. We present LDV-RSI, the first self-improvement loop operating entirely on consumer Apple Silicon: a local open-weight proposer (8B) mutates a compaction pro…"
+  },
+  {
+    "title": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
+    "url": "https://arxiv.org/abs/2611.36868",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2611.36868v2 Announce Type: replace-cross Abstract: We study how a robot policy can keep improving over many rounds of practice with simulator success feedback, without costly new demonstrations. Existing self-training methods can improve policies from such feedback, but repeated practice alone does not guarantee continued progress. Each retained policy generates the next round's experience…"
+  },
+  {
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "url": "https://arxiv.org/abs/2611.36706",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2611.36706v2 Announce Type: replace-cross Abstract: Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy i…"
+  },
+  {
+    "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+    "url": "https://arxiv.org/abs/2611.34400",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2611.34400v2 Announce Type: replace Abstract: Large language model (LLM) agents are shifting from stateless chatbots to autonomous systems that operate continuously in dynamic environments. In continual service, agents must solve immediate requests while learning from past interactions to improve future performance. However, existing streaming benchmarks rely largely on short or independent…"
+  },
+  {
+    "title": "DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration",
+    "url": "https://arxiv.org/abs/2611.15521",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2611.15521v2 Announce Type: replace-cross Abstract: Emerging personal AI agents raise fundamental scalability and privacy concerns for centralized multi-agent systems (MASs), which rely on a global orchestrator with broad access to agents, resources, and communication. In decentralized environments, global visibility is unavailable. Agents need to proactively discover non-local resources (e…"
+  },
+  {
+    "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+    "url": "https://arxiv.org/abs/2611.03868",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2611.03868v2 Announce Type: replace Abstract: With the rise of Group Agent such as Claude Tag, agents increasingly serve as digital workers for long-term team collaboration. These agents operate over shared contexts that continuously accumulate through multi-user interactions. However, existing agent memory systems are mainly designed for individual users and struggle to capture group-level…"
+  },
+  {
+    "title": "SimEvolve: Self-Evolving Simultaneous Speech Translation Capabilities from Offline Data Without Explicit Latency Optimization",
+    "url": "https://arxiv.org/abs/2610.35042",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2610.35042v2 Announce Type: replace Abstract: Simultaneous speech translation aims to translate ongoing speech with low latency while preserving translation quality. Recent studies formulate large language model-based simultaneous translation as a multi-turn dialogue task, achieving strong efficiency and quality. However, existing approaches typically rely on synthesized read/write trajecto…"
+  },
+  {
+    "title": "SEAR: Self-Evolving Agentic Robotics",
+    "url": "https://arxiv.org/abs/2610.18792",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2610.18792v2 Announce Type: replace-cross Abstract: Frontier language-model agents can now improve robots on their own: they write control code, test it, and keep what works as skills and memories for the next task. We introduce SEAR (Self-Evolving Agentic Robotics), a framework and benchmark built around two questions. Is the agent really learning, or just trying more often? And does what…"
+  },
+  {
+    "title": "When Is Enough Enough in Self-Evolving LLM Systems?",
+    "url": "https://arxiv.org/abs/2610.04756",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2610.04756v2 Announce Type: replace Abstract: Self-evolving large language model (LLM) systems repeatedly propose, evaluate, and incorporate updates to prompts, skills, or other persistent artifacts. Despite their growing effectiveness, these systems typically operate under a predetermined iteration or compute budget, without a principled criterion to determine when further evolution is no…"
+  },
+  {
+    "title": "Teaching LLMs to Generate Challenging MILP Instances via Solver Feedback",
+    "url": "https://arxiv.org/abs/2609.37356",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.37356v2 Announce Type: replace Abstract: Generating optimization instances that are both feasible and computationally challenging is crucial for benchmarking solvers and training learning-based optimization algorithms. Existing non-LLM generators rely on seed instances or parameter tuning, resulting in high test-time computational cost, while existing LLM generators lack explicit hardn…"
+  },
+  {
+    "title": "Evolutionary Intelligence for Scientific Discovery: From Evolutionary Computation to Cumulative Discovery Systems",
+    "url": "https://arxiv.org/abs/2607.09025",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2607.09025v2 Announce Type: replace-cross Abstract: Artificial intelligence (AI) is shifting scientific discovery from task-specific workflows towards autonomous systems that organize exploration with experimental and human feedback in open-ended candidate spaces. Evolutionary computation (EC) provides a computational basis for feedback-driven discovery because population-based search can m…"
+  },
+  {
+    "title": "GeoMin: Data-Efficient Semi-Supervised RLVR via Geometric Distribution Modeling",
+    "url": "https://arxiv.org/abs/2606.04516",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2606.04516v2 Announce Type: replace-cross Abstract: Reinforcement learning with verifiable rewards (RLVR) significantly advances LLM reasoning, yet it faces a dilemma: standard supervised scaling is throttled by high annotation costs, while unsupervised alternatives suffer from severe model collapse. Recent semi-supervised RLVR methods address this by using a small labeled set to guide unla…"
+  },
+  {
+    "title": "Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement",
+    "url": "https://arxiv.org/abs/2604.14989",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2604.14989v3 Announce Type: replace Abstract: Recent advances in large language models (LLMs) have sparked growing interest in automatic RTL optimization for better performance, power, and area (PPA). However, existing methods are still far from realistic RTL optimization. Their evaluation settings are often unrealistic: they are tested on manually degraded, small-scale RTL designs and rely…"
+  },
+  {
+    "title": "Evolutionary Context Search for Skill Acquisition",
+    "url": "https://arxiv.org/abs/2602.16113",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2602.16113v2 Announce Type: replace-cross Abstract: Large Language Models struggle to reliably acquire new knowledge post-deployment---even when relevant text resources exist, models fail to transform them into actionable knowledge without retraining. Retrieval-Augmented Generation attempts to bridge this gap by surfacing relevant documents at inference time, yet similarity-based retrieval…"
+  },
+  {
+    "title": "Coherence Mechanisms for Provable Self-Improvement",
+    "url": "https://arxiv.org/abs/2511.08440",
+    "date": "2026-12-08T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2511.08440v2 Announce Type: replace Abstract: Self-improvement is a critical capability for large language models and other intelligent systems, enabling them to refine their behavior and internal consistency without external supervision. Despite its importance, prior approaches largely rely on empirical heuristics and lack formal guarantees. In this paper, we propose a principled framework…"
+  },
+  {
     "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
     "url": "https://arxiv.org/abs/2612.07980",
     "date": "2026-12-07T05:00:00Z",
@@ -182,14 +566,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.06134v1 Announce Type: new Abstract: Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii)…"
-  },
-  {
-    "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
-    "url": "https://arxiv.org/abs/2612.05815",
-    "date": "2026-12-04T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.05815v1 Announce Type: cross Abstract: In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min res…"
   },
   {
     "title": "Search Pathology Diagnosis for Automated Discovery",
@@ -408,28 +784,12 @@
     "summary": "arXiv:2612.03165v1 Announce Type: cross Abstract: Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific engineering, while teleoperation incurs substantial oper…"
   },
   {
-    "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
-    "url": "https://arxiv.org/abs/2612.03069",
-    "date": "2026-12-03T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.03069v1 Announce Type: new Abstract: Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning fra…"
-  },
-  {
     "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
     "url": "https://arxiv.org/abs/2612.02770",
     "date": "2026-12-03T05:00:00Z",
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is rev…"
-  },
-  {
-    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-    "url": "https://arxiv.org/abs/2612.02741",
-    "date": "2026-12-03T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.02741v1 Announce Type: new Abstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose design draws on how people solve problems. People often look at a problem in several ways (logically, cre…"
   },
   {
     "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
@@ -592,14 +952,6 @@
     "summary": "研究把智能体分成提出修改的编辑者和接受修改的目标，让初始版与自改版编辑者修改相同目标。在五个模型、三个基准上，自修改提高了验证任务成绩，但新编辑者未稳定写出更好的修改，只是每次修改生成的 token 更少。"
   },
   {
-    "title": "Benchmarks' First Exam: 13 Levels of AI Benchmarks",
-    "url": "https://arxiv.org/abs/2612.02337",
-    "date": "2026-12-02T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.02337v1 Announce Type: new Abstract: New benchmark papers promise to measure research, self-improvement and discovery, yet no study has placed the stream of new benchmarks on one scale. We place every record that Benchmark Radar collected from July to November 2026 on Benchmarks' First Exam (BFE 1.0), a thirteen-level scale (L0 to L12) ordered by the difficulty of the ability a passing…"
-  },
-  {
     "title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
     "url": "https://arxiv.org/abs/2612.01870",
     "date": "2026-12-02T05:00:00Z",
@@ -614,14 +966,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.01739v1 Announce Type: cross Abstract: Instrument segmentation models, central to computer-assisted surgery, are trained on pixel-level masks drawn by experts. Self-training alleviates this burden by pseudo-labeling video with a teacher trained on these masks and training a student on the enlarged dataset. Such pipelines are typically judged against the teacher, a comparison that grant…"
-  },
-  {
-    "title": "RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization",
-    "url": "https://arxiv.org/abs/2612.01483",
-    "date": "2026-12-02T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.01483v1 Announce Type: new Abstract: Distribution Matching Distillation (DMD) can distill a multi-step diffusion model into a deterministic few-step generator, but introducing black-box rewards into DMD poses a key challenge: black-box rewards provide only scalar evaluations of final samples and do not directly specify the target distribution or marginal velocity field required by DMD.…"
   },
   {
     "title": "Student Decisions Also Matter in On-Policy Distillation",
@@ -870,14 +1214,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2611.40962v1 Announce Type: new Abstract: Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organiz…"
-  },
-  {
-    "title": "Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon",
-    "url": "https://arxiv.org/abs/2611.40944",
-    "date": "2026-12-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2611.40944v1 Announce Type: new Abstract: Self-improvement loops for LLM agents--propose an edit, evaluate, keep if better--have only been shown with cloud frontier models as optimizer and LLM-judge, human, or RL-executor graders. We present LDV-RSI, the first self-improvement loop operating entirely on consumer Apple Silicon: a local open-weight proposer (8B) mutates a compaction prompt, a…"
   },
   {
     "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
@@ -1328,14 +1664,6 @@
     "summary": "arXiv:2611.37090v1 Announce Type: cross Abstract: Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points…"
   },
   {
-    "title": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
-    "url": "https://arxiv.org/abs/2611.36868",
-    "date": "2026-11-30T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2611.36868v1 Announce Type: cross Abstract: We study how a robot policy can keep improving over many rounds of practice with simulator success feedback, without costly new demonstrations. Existing self-training methods can improve policies from such feedback, but repeated practice alone does not guarantee continued progress. Each retained policy generates the next round's experience, while…"
-  },
-  {
     "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
     "url": "https://arxiv.org/abs/2611.36802",
     "date": "2026-11-30T05:00:00Z",
@@ -1358,14 +1686,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2611.36734v1 Announce Type: cross Abstract: Recent post-training methods have explored ways to improve the audio understanding of large audio language models, but they typically rely on real audio corpora or external models such as audio synthesizers, teachers, and judges. The ability of unified audio models to generate both text and audio raises a natural question: can these models generat…"
-  },
-  {
-    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-    "url": "https://arxiv.org/abs/2611.36706",
-    "date": "2026-11-30T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2611.36706v1 Announce Type: cross Abstract: Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves,…"
   },
   {
     "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
@@ -1574,14 +1894,6 @@
     "source": "The Cognitive Revolution · Fabian Hedin",
     "source_id": "cognitive-revolution",
     "summary": "Lovable 的 CTO 谈持续检查依赖、复用测试验收补丁，以及将数据库访问规则的验证结果交回智能体修改。自动维护仍在推进中；访谈是产品方经验分享，Lovable 也是该节目的赞助商。"
-  },
-  {
-    "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
-    "url": "https://arxiv.org/abs/2611.34400",
-    "date": "2026-11-27T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2611.34400v1 Announce Type: new Abstract: Large language model (LLM) agents are evolving from passive chatbots into autonomous systems that operate continuously in dynamic environments. Such agents need not only solve current tasks but also learn from past interactions to improve future performance. However, existing streaming benchmarks often rely on short task sequences or largely indepen…"
   },
   {
     "title": "When Skills Fail to Compose: Compatibility and Retention in Language Models",
