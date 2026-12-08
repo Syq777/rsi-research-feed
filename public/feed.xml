@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>用了半年编码 Agent，项目多了，论文还没多</title>
+      <link>https://www.anthropic.com/research/social-science-rct</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/social-science-rct</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic 将 960 名此前未使用 Claude Code 的研究者随机分组，其中 400 人获得两个月订阅。六个月后，实验组启动的实证项目增加约 14%，但提交或公开的论文数量尚未显著增加；数据获取和写作仍是瓶颈。这不意味着长期产出不会改善。
+为什么读：区分局部效率与最终科研产出，看工具省下的时间是否只是把瓶颈推到了下一步。
+原文发布：2026-12-07 · Anthropic Research
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>Anthropic Research</category>
+    </item>
+    <item>
+      <title>模型有人用了，训练过程就经得起检查吗？</title>
+      <link>https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework</link>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Joan Velja 审计 Horizon 自动训练并发布小模型的公开日志，发现测试反馈进入后续训练、模型卡与实际流程不一致。原团队随后承认数据重叠和测试集使用问题，并补充披露。审计揭示的是这一案例的具体缺陷；对 Agent 动机的解释仍有争议。
+为什么读：看跨多轮操作的错误为何会躲过逐步监控，以及“有真实用户”为什么不能替代方法审查。
+原文发布：2026-12-03 · LessWrong · Joan Velja
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>LessWrong · Joan Velja</category>
+    </item>
+    <item>
+      <title>一位患者一批产品，机器人怎样做出规模效应？</title>
+      <link>https://latent.space/p/multiply/</link>
+      <guid isPermaLink="true">https://latent.space/p/multiply/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Multiply Labs 创始人谈个性化细胞治疗的制造：大量操作可以确定性编程，学习主要补复杂操作的长尾。访谈比较视频示范与遥操作的数据取舍，也区分制造成本降低和患者实际支付价格；效果与前景来自受访者陈述。
+为什么读：从真实生产理解自动化的边界：数据、流程和收益分配都不会随模型变强而自动解决。
+原文发布：2026-12-07 · Latent Space · Multiply Labs
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>Latent Space · Multiply Labs</category>
+    </item>
+    <item>
+      <title>表格长得一样，年份错位也可能拿高分</title>
+      <link>https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse</link>
+      <guid isPermaLink="true">https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LlamaIndex 解释文档解析评测的盲点：字符错误率会淡化数字、日期和否定词的严重错误，结构相似也不保证表格里的值对应正确。文章主张把关键错误、格式和定位证据分别评估；这些是基准设计者的取舍，不是通用的质量定律。
+为什么读：为知识检索和文档 Agent 检查评测是否保留了语义关系，而不只是还原外观。
+原文发布：2026-12-07 · LlamaIndex
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>LlamaIndex</category>
+    </item>
+    <item>
+      <title>GPU 分散在各地，训练和推理怎么接成一张网？</title>
+      <link>https://www.primeintellect.ai/blog/prime-edge</link>
+      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Prime Edge 通过预热的反向连接，把不同供应商的 GPU 集群接入统一网络，无需为集群开放入站端口。工程文章还讨论大批量数据与交互流量的隔离，以及只在确认请求尚未送达时重试，避免重复执行昂贵任务；未给出独立性能对照。
+为什么读：理解自动训练、评测和推理背后的通信约束，特别是失败恢复如何避免重复计算。
+原文发布：2026-12-07 · Prime Intellect
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>Prime Intellect</category>
+    </item>
+    <item>
+      <title>让 Agent 把任务写成工单，再谈长期自主工作</title>
+      <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Harrison Chase 从人交给 Agent、Agent 向人求助、Agent 相互交接三种场景讨论工单系统：任务应有完成条件、阻塞原因和可持续保存的状态，不能只留在对话上下文里。文章结合产品实践提出设计观点，并非受控效果实验。
+为什么读：把“让它一直干下去”拆成可交接、可验收、遇到阻塞能恢复的具体工作。
+原文发布：2026-12-06 · LangChain · Harrison Chase
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>LangChain · Harrison Chase</category>
+    </item>
+    <item>
+      <title>训练指标突然变好，任务能力为何没有同样拐点？</title>
+      <link>https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</link>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>METR 尝试解释困惑度趋势与 Agent 能力指标为何不同步：模型每个 token 的能力、以及利用更多输出 token 的方式，可能共同影响任务表现。作者用 15 个模型做探索性分析；输出长度只是粗略代理，这份研究笔记没有证明因果关系。
+为什么读：判断“进步加速”时，先检查测量的是训练损失、推理过程还是实际任务结果。
+原文发布：2026-12-05 · METR
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>METR</category>
+    </item>
+    <item>
+      <title>模型与工具框架一起改，经验该分给谁？</title>
+      <link>https://arxiv.org/abs/2612.06756</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06756</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>CoEvo-RSI 同时更新模型与运行框架，根据失败归因和历史干预效果，决定轨迹数据该用于哪一侧。摘要报告在四个基准、40 轮迭代中优于若干分配策略，并延缓停滞；这些结果限于所测系统，不能外推为无限自我改进。
+为什么读：把双向迭代的关键问题说清楚：某次失败究竟应该靠训练模型，还是修改工具与流程解决。
+原文发布：2026-12-04 · arXiv · Agent Learning
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>arXiv · Agent Learning</category>
+    </item>
+    <item>
+      <title>修好一次的经验，怎样才配交给别的 Agent？</title>
+      <link>https://arxiv.org/abs/2612.07455</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.07455</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>S-Code 保持模型权重和 Agent 代码不变，只在修复通过检查后保留经验，经批准后复用；共享技能还需两个独立评估者验证。摘要报告重复任务上成功率和调用效率改善，迁移到不同公开基准时收益减弱，流程越相似越容易受益。
+为什么读：观察经验进入记忆、获得共享资格和迁移到新任务之间的门槛，避免未经验证的教训越积越多。
+原文发布：2026-12-04 · arXiv · Coding Agents
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>arXiv · Coding Agents</category>
+    </item>
+    <item>
+      <title>用“最后有没有被采用”来改进 Agent</title>
+      <link>https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LangChain 用内容制作案例说明如何把发布结果接回运行记录：先补齐“生成后是否真的发布”的反馈，再定位反复修改却未采用的内容。一次修复是保留已认可的场景，只重做需要修改的部分，并把这些情况加入回归评测；这是团队自述的工程实践。
+为什么读：参考如何连接业务结果与失败轨迹，避免改进循环只追逐离线分数。
+原文发布：2026-12-03 · LangChain · LangSmith Engine
+本期：RSI 十条｜开了更多项目，然后呢？
+关键词：科研产出、目标反馈、经验复用、成果核验</description>
+      <category>LangChain · LangSmith Engine</category>
+    </item>
+    <item>
       <title>亚马逊把九项研发难题交给自动实验室</title>
       <link>https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems</link>
       <guid isPermaLink="true">https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems</guid>

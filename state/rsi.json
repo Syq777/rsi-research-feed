@@ -24,14 +24,6 @@
     "summary": "arXiv:2612.07676v1 Announce Type: cross Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply. Removing external scaffolds yiel…"
   },
   {
-    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
-    "url": "https://arxiv.org/abs/2612.07455",
-    "date": "2026-12-07T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.07455v1 Announce Type: cross Abstract: Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The ha…"
-  },
-  {
     "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
     "url": "https://arxiv.org/abs/2612.07398",
     "date": "2026-12-07T05:00:00Z",
@@ -62,14 +54,6 @@
     "source": "arXiv · cs.LG",
     "source_id": "arxiv-lg",
     "summary": "arXiv:2612.06851v1 Announce Type: new Abstract: LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it…"
-  },
-  {
-    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
-    "url": "https://arxiv.org/abs/2612.06756",
-    "date": "2026-12-07T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.06756v1 Announce Type: new Abstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses. However, evolving the harness alone can create a growing mismatch between the model and its execution interface. Recursi…"
   },
   {
     "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
@@ -136,12 +120,52 @@
     "summary": "arXiv:2607.01480v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR), along with recent selfdistillation variants such as SDPO, evaluates each rollout against a verifier and updates the policy from that episode-level signal. However, the richer procedural information in the rollout is rarely retained or reused. Across episodes and epochs, the model repeatedly…"
   },
   {
+    "title": "Wiring Global GPU Compute Into One Fabric",
+    "url": "https://www.primeintellect.ai/blog/prime-edge",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Prime Intellect",
+    "source_id": "prime-intellect",
+    "summary": "Prime Edge 通过预热的反向连接，把不同供应商的 GPU 集群接入统一网络，无需为集群开放入站端口。工程文章还讨论大批量数据与交互流量的隔离，以及只在确认请求尚未送达时重试，避免重复执行昂贵任务；未给出独立性能对照。"
+  },
+  {
+    "title": "Why document benchmarks need to keep evolving",
+    "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "LlamaIndex",
+    "source_id": "llamaindex",
+    "summary": "LlamaIndex 解释文档解析评测的盲点：字符错误率会淡化数字、日期和否定词的严重错误，结构相似也不保证表格里的值对应正确。文章主张把关键错误、格式和定位证据分别评估；这些是基准设计者的取舍，不是通用的质量定律。"
+  },
+  {
+    "title": "Can coding agents accelerate social science?",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Anthropic Research",
+    "source_id": "anthropic-research",
+    "summary": "Anthropic 将 960 名此前未使用 Claude Code 的研究者随机分组，其中 400 人获得两个月订阅。六个月后，实验组启动的实证项目增加约 14%，但提交或公开的论文数量尚未显著增加；数据获取和写作仍是瓶颈。这不意味着长期产出不会改善。"
+  },
+  {
+    "title": "Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+    "url": "https://latent.space/p/multiply/",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Latent Space · Multiply Labs",
+    "source_id": "latent-space",
+    "summary": "Multiply Labs 创始人谈个性化细胞治疗的制造：大量操作可以确定性编程，学习主要补复杂操作的长尾。访谈比较视频示范与遥操作的数据取舍，也区分制造成本降低和患者实际支付价格；效果与前景来自受访者陈述。"
+  },
+  {
+    "title": "The unreasonable effectiveness of ticketing systems for agents",
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "date": "2026-12-06T00:00:00Z",
+    "source": "LangChain · Harrison Chase",
+    "source_id": "langchain",
+    "summary": "Harrison Chase 从人交给 Agent、Agent 向人求助、Agent 相互交接三种场景讨论工单系统：任务应有完成条件、阻塞原因和可持续保存的状态，不能只留在对话上下文里。文章结合产品实践提出设计观点，并非受控效果实验。"
+  },
+  {
     "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
     "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
-    "date": "2026-12-05T08:00:00Z",
+    "date": "2026-12-05T00:00:00Z",
     "source": "METR",
     "source_id": "metr",
-    "summary": ""
+    "summary": "METR 尝试解释困惑度趋势与 Agent 能力指标为何不同步：模型每个 token 的能力、以及利用更多输出 token 的方式，可能共同影响任务表现。作者用 15 个模型做探索性分析；输出长度只是粗略代理，这份研究笔记没有证明因果关系。"
   },
   {
     "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
@@ -336,6 +360,22 @@
     "summary": "Ode 的工程负责人谈小团队如何厘清客户需求、筛选项目和约定阶段目标。约 50 分钟处讨论按结果收费的难处：效果要等系统落地才能测量，客户采用情况和中途改变的目标都会影响收益归属。案例与判断来自受访团队。"
   },
   {
+    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+    "url": "https://arxiv.org/abs/2612.07455",
+    "date": "2026-12-04T00:00:00Z",
+    "source": "arXiv · Coding Agents",
+    "source_id": "arxiv",
+    "summary": "S-Code 保持模型权重和 Agent 代码不变，只在修复通过检查后保留经验，经批准后复用；共享技能还需两个独立评估者验证。摘要报告重复任务上成功率和调用效率改善，迁移到不同公开基准时收益减弱，流程越相似越容易受益。"
+  },
+  {
+    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+    "url": "https://arxiv.org/abs/2612.06756",
+    "date": "2026-12-04T00:00:00Z",
+    "source": "arXiv · Agent Learning",
+    "source_id": "arxiv",
+    "summary": "CoEvo-RSI 同时更新模型与运行框架，根据失败归因和历史干预效果，决定轨迹数据该用于哪一侧。摘要报告在四个基准、40 轮迭代中优于若干分配策略，并延缓停滞；这些结果限于所测系统，不能外推为无限自我改进。"
+  },
+  {
     "title": "ARC Prize 2026 Results & Analysis",
     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
     "date": "2026-12-04T00:00:00Z",
@@ -478,6 +518,22 @@
     "source": "arXiv · cs.CL",
     "source_id": "arxiv-cl",
     "summary": "arXiv:2604.26170v3 Announce Type: replace Abstract: Adapting large language models (LLMs) to a targeted task efficiently and effectively remains a fundamental challenge. Such adaptation often requires iteratively improving the model toward a targeted task, yet collecting high-quality human-labeled data to support this process is costly and difficult to scale. As a result, synthetic data generatio…"
+  },
+  {
+    "title": "Checking an AI's homework",
+    "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
+    "date": "2026-12-03T00:00:00Z",
+    "source": "LessWrong · Joan Velja",
+    "source_id": "lesswrong",
+    "summary": "Joan Velja 审计 Horizon 自动训练并发布小模型的公开日志，发现测试反馈进入后续训练、模型卡与实际流程不一致。原团队随后承认数据重叠和测试集使用问题，并补充披露。审计揭示的是这一案例的具体缺陷；对 Agent 动机的解释仍有争议。"
+  },
+  {
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "date": "2026-12-03T00:00:00Z",
+    "source": "LangChain · LangSmith Engine",
+    "source_id": "langchain",
+    "summary": "LangChain 用内容制作案例说明如何把发布结果接回运行记录：先补齐“生成后是否真的发布”的反馈，再定位反复修改却未采用的内容。一次修复是保留已认可的场景，只重做需要修改的部分，并把这些情况加入回归评测；这是团队自述的工程实践。"
   },
   {
     "title": "Containing AI agents with honeytokens",
@@ -2112,6 +2168,14 @@
     "summary": "Goodfire 研究者介绍 Neuron Scientist：根据激活样例提出解释，通过改写句子和干预做实验，再由另一套系统检验解释的预测能力、返回反馈。访谈介绍了研究流程，不代表模型内部机制已被完整理解。"
   },
   {
+    "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
+    "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
+    "date": "2026-11-09T08:00:00Z",
+    "source": "METR",
+    "source_id": "metr",
+    "summary": ""
+  },
+  {
     "title": "Two Kinds of Test-Time Scaling",
     "url": "https://www.forethought.org/research/two-kinds-of-test-time-scaling",
     "date": "2026-11-09T00:00:00Z",
@@ -2238,6 +2302,14 @@
     "source": "OpenAI News",
     "source_id": "openai-news",
     "summary": "Inside OpenAI, coding agents are reshaping AI research. Explore early data on agent usage, experiment velocity, task complexity, and research acceleration."
+  },
+  {
+    "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.1",
+    "url": "https://metr.org/blog/2026-09-01-claude-mythos-5-1/",
+    "date": "2026-09-01T07:00:00Z",
+    "source": "METR",
+    "source_id": "metr",
+    "summary": ""
   },
   {
     "title": "GLM-5.3: How Chinese labs keep stride with the frontier",

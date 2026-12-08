@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "status": "in_progress",
+  "stage": "publishing",
+  "objective": "编辑发布12月8日RSI精选与RSS",
+  "completed": [
+    "已读规则与配置；保留旧日未跟踪文件。",
+    "全池轮询完成：194 项，185 个入口尝试、9 项未配置；156 个入口可读。",
+    "比较完成：36 条，入围 10 条；两篇论文、一篇访谈、七篇原始文章。",
+    "核对首发日期、近七天去重；W50 保留自动科研重点，写完概要与阅读理由。",
+    "当日期刊生成：10 条，论文 2 条；35 项测试通过。",
+    "在线采集构建成功，7 个 RSS 端点均成功；本地当期、首页和 RSS 一致性检查通过。"
+  ],
+  "evidence": [
+    "research/polls/2026-12-08-rsi.json",
+    "research/reviews/2026-12-08-rsi.json",
+    "weeks/2026-W50-rsi.json",
+    "research/2026-12-08-rsi.md"
+  ],
+  "next": "推送本期提交并等待其 Pages 部署成功，然后运行 check_daily.py --date 2026-12-08 --live。",
+  "validation": {
+    "tests": 35,
+    "local_check": "passed",
+    "diff_check": "passed"
+  }
+}
