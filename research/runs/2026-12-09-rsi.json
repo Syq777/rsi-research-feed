@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "status": "in_progress",
-  "stage": "publishing",
+  "status": "complete",
+  "stage": "complete",
   "objective": "编辑发布12月9日RSI精选与RSS",
   "completed": [
     "已读仓库规则、周重点与近七天覆盖，保留旧日未跟踪文件。",
@@ -9,7 +9,9 @@
     "候选比较 34 条，入围10条；3篇论文摘要、7篇公开正文（含1个课程介绍）。",
     "中文概要与推荐理由、W50周重点及研究笔记完成。",
     "生成12月9日十条；35项测试通过。",
-    "构建完成，7个RSS端点成功；本地当期、首页与RSS一致，diff检查通过。"
+    "构建完成，7个RSS端点成功；本地当期、首页与RSS一致，diff检查通过。",
+    "内容提交226f9fae0f0806c4bb876795e5fa818840f57a90对应Pages build/deploy均成功。",
+    "check_daily.py --date 2026-12-09 --live通过，线上期刊、首页与RSS均为本期十条。"
   ],
   "evidence": [
     "research/polls/2026-12-09-rsi.json",
@@ -17,10 +19,22 @@
     "research/2026-12-09-rsi.md",
     "weeks/2026-W50-rsi.json"
   ],
-  "next": "推送当期提交，跟踪对应Pages部署；部署后运行当日live检查。",
+  "next": "下次按新日期全池轮询，沿用七天去重和W50按周比较；不重复编本期。",
   "validation": {
     "tests": 35,
     "local_check": "passed",
     "diff_check": "passed"
+  },
+  "publication": {
+    "commit": "226f9fae0f0806c4bb876795e5fa818840f57a90",
+    "workflow_run": 48197970536,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/48197970536",
+    "build": "success",
+    "deploy": "success",
+    "site": "https://syq777.github.io/rsi-research-feed/",
+    "issue": "https://syq777.github.io/rsi-research-feed/issues/2026-12-09.html",
+    "rss": "https://syq777.github.io/rsi-research-feed/feed.xml",
+    "live_check": "passed",
+    "verified_at": "2026-12-09T00:40:58.685343+00:00"
   }
 }
