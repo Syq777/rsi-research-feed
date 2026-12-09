@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "status": "in_progress",
+  "stage": "publishing",
+  "objective": "编辑发布12月9日RSI精选与RSS",
+  "completed": [
+    "已读仓库规则、周重点与近七天覆盖，保留旧日未跟踪文件。",
+    "全池轮询完成：194项，185个动态入口、9个未配置；161可读。",
+    "候选比较 34 条，入围10条；3篇论文摘要、7篇公开正文（含1个课程介绍）。",
+    "中文概要与推荐理由、W50周重点及研究笔记完成。",
+    "生成12月9日十条；35项测试通过。",
+    "构建完成，7个RSS端点成功；本地当期、首页与RSS一致，diff检查通过。"
+  ],
+  "evidence": [
+    "research/polls/2026-12-09-rsi.json",
+    "research/reviews/2026-12-09-rsi.json",
+    "research/2026-12-09-rsi.md",
+    "weeks/2026-W50-rsi.json"
+  ],
+  "next": "推送当期提交，跟踪对应Pages部署；部署后运行当日live检查。",
+  "validation": {
+    "tests": 35,
+    "local_check": "passed",
+    "diff_check": "passed"
+  }
+}
