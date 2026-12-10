@@ -1,0 +1,238 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSI 十条｜从一次实验，到长期工作 · 2026-12-10</title><meta name="description" content="从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。"><link rel="alternate" type="application/rss+xml" href="../feed.xml" title="RSI 十条"><link rel="stylesheet" href="../assets/fonts/linhai-lishu/font.css"><style>
+:root{color-scheme:light;--page:#fff;--ink:#30343b;--muted:#687078;--line:#eceef0;--accent:#34558a;--reading:"临海体","LiSu","STLiti","Libian SC",serif;--small:.875rem;--body:1.0625rem;--heading:1.1875rem}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--page);color:var(--ink);font:400 var(--body)/1.65 var(--reading);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{color:var(--accent)}button,input{font:inherit;color:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}::selection{background:#e4e8ee}
+.wrap{width:min(1240px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-10rem;left:1rem;padding:.7rem;background:white;z-index:10}.skip:focus{top:1rem}.top{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;border-bottom:1px solid var(--line)}.brand{font-size:var(--body);font-weight:400;text-decoration:none}.top nav{display:flex;gap:22px;align-items:center}.top nav a{font-size:var(--small);min-height:40px;display:flex;align-items:center;color:var(--muted);text-decoration:none}.top nav a:hover{color:var(--accent)}
+.issue-layout{display:grid;grid-template-columns:184px minmax(0,1fr);gap:32px;align-items:start}.issue-sidebar{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin;padding:20px 4px 12px 0}.issue-nav-title{margin:0 0 10px;font-size:var(--small);font-weight:400;color:var(--muted)}.issue-nav-title span{margin-inline-start:8px}.issue-switcher>summary{display:none;cursor:pointer;min-height:44px;padding:9px 0;font-weight:400}.issue-switcher nav{position:relative}.issue-list{position:relative;list-style:none;margin:0;padding:0;display:grid;gap:4px}.issue-link{display:block;padding:8px 10px;border-inline-start:2px solid transparent;border-radius:0 3px 3px 0;text-decoration:none;overflow-wrap:anywhere}.issue-link:hover{background:#f7f8f9;color:var(--ink)}.issue-link[aria-current=page]{background:#f3f5f7;border-color:var(--accent)}.enhanced .issue-link[aria-current=page]{background:transparent;border-color:transparent}.issue-selection{position:absolute;inset:0 0 auto 0;height:var(--selection-height,0px);transform:translateY(var(--selection-y,0px));border-inline-start:2px solid var(--accent);border-radius:0 3px 3px 0;background:#f3f5f7;pointer-events:none}.issue-link[data-pending]{border-color:var(--accent);background:#f3f5f7}.issue-link-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:var(--small);font-variant-numeric:tabular-nums}.current-label{color:var(--accent);font-weight:400}.issue-link-title{display:block;margin-top:3px;font-size:.9375rem;line-height:1.6;text-wrap:pretty;overflow-wrap:anywhere}.switcher-date{font-size:var(--small);font-weight:400;color:var(--muted);margin-inline-start:12px}
+.issue-content{min-width:0}.mast{padding:16px 0 8px}.eyebrow{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}h1{font-size:1.5rem;font-weight:400;line-height:1.4;margin:0;overflow-wrap:anywhere;text-wrap:balance}.issue-overview{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;margin-top:5px}.intro{margin:0;color:var(--muted);font-size:var(--small)}.issue-meta{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:var(--small);color:var(--muted);font-variant-numeric:tabular-nums}
+.lead{margin:0 0 10px;color:var(--muted)}.lead h2{display:inline;font-size:var(--small);font-weight:400;margin:0 8px 0 0}.lead h2:after{content:"·";margin-inline-start:8px}.lead p{display:inline;margin:0;font-size:var(--small);line-height:1.65}.filters{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0}.filters button{padding:3px 0;min-height:32px;background:transparent;border:0;border-bottom:1px solid transparent;border-radius:0;color:var(--muted);font-size:var(--small)}.filters button[aria-pressed=true]{border-bottom-color:var(--ink);color:var(--ink)}.filters button:hover{color:var(--accent)}.reading-toolbar{display:flex;align-items:center;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;padding-bottom:6px;border-bottom:1px solid var(--line)}.reading-toolbar .issue-meta{margin:0}.js-only{display:none}.enhanced .js-only{display:flex}
+ol.reading-list{padding:0;margin:0;list-style:none;counter-reset:reading}.reading{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--line);counter-increment:reading}.reading:before{content:counter(reading,decimal-leading-zero);padding-top:2px;color:var(--muted);font-size:var(--small);font-variant-numeric:tabular-nums}.reading article{min-width:0}.reading-meta{display:flex;align-items:center;gap:3px 9px;flex-wrap:wrap;font-size:var(--small);color:var(--muted)}.kind{font-weight:400}.reading-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;margin-bottom:4px}.reading h2{font-size:var(--heading);font-weight:400;line-height:1.5;margin:0;overflow-wrap:anywhere;text-wrap:pretty}.reading h2 a{text-decoration:none}.reading h2 a:hover{text-decoration:underline}.reading-body{display:block}.summary{font-size:var(--body);line-height:1.65;margin:0}.why{margin:2px 0 0;color:var(--muted);font-size:1rem;line-height:1.6}.why strong{font-weight:400;margin-inline-end:6px}.why strong:after{content:"·";margin-inline-start:6px}.ext{display:none}.original{margin-top:2px;max-width:100%;color:var(--muted);font-size:var(--small);overflow-wrap:anywhere}.original summary{cursor:pointer;min-height:22px;list-style:none}.original summary::-webkit-details-marker{display:none}.original-label{white-space:nowrap}.original-label:after{content:"";display:inline-block;width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);margin-inline-start:6px}.original[open] .original-label:after{transform:translateY(1px) rotate(225deg)}.original .detail-body{contain:inline-size}.original p{margin:3px 0 5px}.original:hover .original-label{text-decoration:underline}
+.past{margin-top:18px}.past summary{font-size:var(--small);font-weight:400;cursor:pointer;padding-block:8px;min-height:40px}.edition-note{color:var(--muted);font-size:var(--small);margin-top:12px}.subscribe-box{margin-top:14px;padding-top:16px;border-top:1px solid var(--line)}.subscribe-box label{display:block;font-size:var(--small);margin-bottom:6px}.copy-row{display:flex;gap:10px;align-items:stretch}.copy-row input{min-width:0;flex:1;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:3px;font-size:1rem}.copy-row button{background:#f3f5f7;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:8px 16px;min-height:40px;font-size:var(--small)}.copy-row button:hover{background:#e9edf2}.copy-status{min-height:1.6em;margin:6px 0;font-size:var(--small)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.empty{padding:24px 0}footer{padding:20px 0;margin-top:20px;color:var(--muted);font-size:var(--small)}footer p{margin:8px 0}footer nav{display:flex;gap:18px;flex-wrap:wrap}
+@media(prefers-reduced-motion:no-preference){.issue-selection{transition:transform 220ms cubic-bezier(.2,0,0,1),height 220ms cubic-bezier(.2,0,0,1)}.issue-content{transition:opacity 180ms ease-out,transform 220ms ease-out}.issue-content.is-exiting{opacity:0;transform:translateY(-2px);transition-duration:100ms}.issue-content.is-entering{opacity:0;transform:translateY(6px)}.issue-link{transition:background-color 140ms ease-out,border-color 140ms ease-out}.filters button,.copy-row button{transition:background-color 140ms ease-out,border-color 140ms ease-out,color 140ms ease-out,scale 120ms ease-out}.filters button:active,.copy-row button:active{scale:.96}.reading h2 a{transition:color 120ms ease-out}.original-label:after{transition:transform 180ms ease-out}}
+@media(max-width:820px){.issue-layout{grid-template-columns:minmax(0,1fr);gap:0}.issue-sidebar{position:static;max-height:none;overflow:visible;padding:6px 0 0}.issue-nav-title{display:none}.issue-switcher{border-bottom:1px solid var(--line)}.issue-switcher>summary{display:list-item}.issue-switcher[open]{padding-bottom:10px}.issue-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.mast{padding-top:14px}.issue-overview{display:block}.issue-meta{margin-top:6px}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}.top{min-height:48px;gap:10px;flex-wrap:wrap}.top nav{gap:12px}.top nav a{min-height:40px}.issue-list{grid-template-columns:minmax(0,1fr)}h1{font-size:1.375rem}.mast{padding:12px 0 8px}.issue-meta{margin-top:3px}.filters{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:thin;gap:16px}.filters button{flex:none;min-height:40px}.reading{grid-template-columns:18px minmax(0,1fr);gap:7px;padding:12px 0}.reading h2{font-size:var(--heading)}.why{font-size:1rem}.original{flex-basis:100%}.original summary{min-height:28px}.copy-row{flex-wrap:wrap}.copy-row input{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body><a class="skip" href="#issue-content">跳到本期内容</a><header class="wrap top"><a class="brand" href="../index.html">RSI 十条</a><nav aria-label="主导航"><a href="#issues">每期主题</a><a class="subscribe" href="#subscribe">订阅 RSS</a></nav></header>
+<p id="navigation-status" class="sr-only" role="status"></p><div class="wrap issue-layout"><aside class="issue-sidebar" id="issues" aria-label="每期主题"><h2 class="issue-nav-title">每期主题<span>12 期</span></h2><details class="issue-switcher" id="issue-switcher" open><summary>每期主题<span class="switcher-date">2026.12.10</span></summary><nav aria-label="选择一期阅读"><ol class="issue-list"><li><a class="issue-link" href="../issues/2026-12-10.html" aria-current="page"><span class="issue-link-meta"><time datetime="2026-12-10">2026.12.10</time><span class="current-label">正在读</span></span><span class="issue-link-title">从一次实验，<wbr>到长期工作</span></a></li><li><a class="issue-link" href="../issues/2026-12-09.html"><span class="issue-link-meta"><time datetime="2026-12-09">2026.12.09</time></span><span class="issue-link-title">多派几个 Agent，<wbr>就能更好吗？</span></a></li><li><a class="issue-link" href="../issues/2026-12-08.html"><span class="issue-link-meta"><time datetime="2026-12-08">2026.12.08</time></span><span class="issue-link-title">开了更多项目，<wbr>然后呢？</span></a></li><li><a class="issue-link" href="../issues/2026-12-07.html"><span class="issue-link-meta"><time datetime="2026-12-07">2026.12.07</time></span><span class="issue-link-title">做完之后，<wbr>怎样知道做对了？</span></a></li><li><a class="issue-link" href="../issues/2026-12-05.html"><span class="issue-link-meta"><time datetime="2026-12-05">2026.12.05</time></span><span class="issue-link-title">改得更好，<wbr>就更会改进吗？</span></a></li><li><a class="issue-link" href="../issues/2026-12-04.html"><span class="issue-link-meta"><time datetime="2026-12-04">2026.12.04</time></span><span class="issue-link-title">下一次实验，<wbr>该怎么做？</span></a></li><li><a class="issue-link" href="../issues/2026-12-03.html"><span class="issue-link-meta"><time datetime="2026-12-03">2026.12.03</time></span><span class="issue-link-title">从真实运行里学点什么</span></a></li><li><a class="issue-link" href="../issues/2026-12-02.html"><span class="issue-link-meta"><time datetime="2026-12-02">2026.12.02</time></span><span class="issue-link-title">进步要算清，<wbr>证据要留住</span></a></li><li><a class="issue-link" href="../issues/2026-11-30.html"><span class="issue-link-meta"><time datetime="2026-11-30">2026.11.30</time></span><span class="issue-link-title">记住教训以后，<wbr>行动变了吗？</span></a></li><li><a class="issue-link" href="../issues/2026-11-28.html"><span class="issue-link-meta"><time datetime="2026-11-28">2026.11.28</time></span><span class="issue-link-title">改进之前，<wbr>先学会验收</span></a></li><li><a class="issue-link" href="../issues/2026-11-27.html"><span class="issue-link-meta"><time datetime="2026-11-27">2026.11.27</time></span><span class="issue-link-title">让下一次少走弯路</span></a></li><li><a class="issue-link" href="../issues/2026-11-26.html"><span class="issue-link-meta"><time datetime="2026-11-26">2026.11.26</time></span><span class="issue-link-title">模型进步了，<wbr>工作变好了吗？</span></a></li></ol></nav></details></aside><main class="issue-content" id="issue-content" tabindex="-1"><section class="mast" aria-labelledby="title"><p class="eyebrow">关于 AI 自我改进的每日阅读</p><h1 id="title">RSI 十条｜从一次实验，到长期工作</h1><div class="issue-overview"><p class="intro">自动科研 · 长期记忆 · 审稿制度 · 团队治理 · 搜索</p></div></section>
+<section class="lead" aria-labelledby="lead-title"><h2 id="lead-title">本期看点</h2><p>模型能跑实验，也要能从结果里改进。今天看八卡训练与物理模拟的进展，再看历史记忆、集群排障和审稿制度如何接住这些工作。两篇产业观察把视线带到搜索和药企文档流程。</p></section><section id="reading" aria-label="本期精选"><div class="reading-toolbar"><div class="filters js-only" role="group" aria-label="按内容类型筛选"><button type="button" data-filter="" aria-pressed="true">全部 10</button><button type="button" data-filter="research" aria-pressed="false">研究观察 2</button><button type="button" data-filter="paper" aria-pressed="false">论文 3</button><button type="button" data-filter="engineering" aria-pressed="false">工程实践 2</button><button type="button" data-filter="assessment" aria-pressed="false">评测解读 1</button><button type="button" data-filter="perspective" aria-pressed="false">观点分析 2</button></div><div class="issue-meta"><span><time datetime="2026-12-10">2026.12.10</time></span><span>10 条 · 约 5 分钟</span></div></div><p id="filter-status" class="sr-only" role="status"></p><ol class="reading-list"><li class="reading" data-kind="research"><article>
+<div class="reading-head"><h2><a href="https://blog.icml.cc/2026/12/09/how-reviewers-used-llms-at-icml-2026/" target="_blank" rel="noopener noreferrer">允许模型帮忙审稿，改变了什么？<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">研究观察</span><span>ICML 2026 程序委员会</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://blog.icml.cc/2026/12/09/how-reviewers-used-llms-at-icml-2026/" target="_blank" rel="noopener noreferrer">How reviewers used LLMs at ICML 2026<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">ICML 在同意宽松政策的论文中随机抽出一成，改用禁用模型的审稿政策。两组评分和录用结果几乎没有差别，宽松组评语略长；事后问卷同时发现两种政策都存在违规使用。这测量的是政策效果，不能据此断言模型审稿与人类等效。</p>
+<p class="why"><strong>为什么读</strong><span>看看真实科研流程怎样做对照，也理解“允许使用”和“实际使用”为什么必须分开衡量。</span></p></div>
+</article></li><li class="reading" data-kind="paper"><article>
+<div class="reading-head"><h2><a href="https://pub.sakana.ai/autosim/" target="_blank" rel="noopener noreferrer">从观测数据出发，写出能检查的模拟器<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">论文</span><span>Sakana AI · AutoSim</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://pub.sakana.ai/autosim/" target="_blank" rel="noopener noreferrer">AutoSim: Agents that write simulators from data<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">AutoSim 搜索完整的数值模拟程序，联动修改方程、边界条件、离散化和参数拟合，用程序外部的留出数据评分，并保存每次修改与分析。作者在 20 个物理数据集上比较长时预测；气候、蚂蚁导航等合作应用仍属探索，不能当成已验证的科学发现。</p>
+<p class="why"><strong>为什么读</strong><span>观察自动科研如何留下可读代码和实验沿革，让领域专家能检查模型究竟学到了什么。</span></p></div>
+</article></li><li class="reading" data-kind="research"><article>
+<div class="reading-head"><h2><a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener noreferrer">Agent 越忙，规则也越积越多<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">研究观察</span><span>Anthropic</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener noreferrer">The political economy of multi-agent governance<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">Anthropic 复盘团队耗尽共享 API、重复劳动和错误信息扩散，并在模拟实验中测试治理办法。明确职责与资源使用规则往往比收费、同伴惩罚有效；但 Agent 又容易把一次决定固化成规则，降低规则数量也未稳定改善工作结果。</p>
+<p class="why"><strong>为什么读</strong><span>为长期运行的 Agent 检查三件事：谁负责、预算如何分配，以及过期规则有没有退出机制。</span></p></div>
+</article></li><li class="reading" data-kind="paper"><article>
+<div class="reading-head"><h2><a href="https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf" target="_blank" rel="noopener noreferrer">给 Agent 八张卡，它能接手模型训练吗？<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">论文</span><span>Meta 等 · Mini-Frontier-Lab</span><span title="原文发布日期"><time datetime="2026-12-06">2026.12.06</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf" target="_blank" rel="noopener noreferrer">Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">Mini-Frontier-Lab 提供 29 项训练与推理研究任务，每项给八张 GPU 和有限时间，并把五个训练阶段串成完整流程。八个模型中，最高单次达标率为 3.4%；门槛来自获得额外资源与专家提示的参考方案，并非同预算的人类对照，更不是所有科研任务的成功率。</p>
+<p class="why"><strong>为什么读</strong><span>判断自动研究进展时，同时看任务跨度、资源预算和参考门槛，别只看一个醒目的百分比。</span></p></div>
+</article></li><li class="reading" data-kind="engineering"><article>
+<div class="reading-head"><h2><a href="https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/" target="_blank" rel="noopener noreferrer">训练慢了，先找出哪台机器不一样<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">工程实践</span><span>NVIDIA Technical Blog</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/" target="_blank" rel="noopener noreferrer">Solve NCCL Communication Issues Faster with Runtime Diagnostics<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">NVIDIA 介绍 NCCL 的启动前主动诊断和运行中配置检查，并用网卡被占用、单节点配置漂移两个例子演示定位过程。2.32 增加带宽及多项一致性检查；诊断只报告异常，不会自动终止训练或替你修复。</p>
+<p class="why"><strong>为什么读</strong><span>给自动实验补上基础设施诊断，避免把通信故障误认为算法效果差，白白重跑训练。</span></p></div>
+</article></li><li class="reading" data-kind="assessment"><article>
+<div class="reading-head"><h2><a href="https://huggingface.co/blog/recall-eval" target="_blank" rel="noopener noreferrer">记忆没搜出来，换个重排器也未必有用<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">评测解读</span><span>Hugging Face · David Corvoysier</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://huggingface.co/blog/recall-eval" target="_blank" rel="noopener noreferrer">Can Your Agent&#x27;s Memory Find the Answer? Introducing recall-eval<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">recall-eval 用三种语言的 676 个问题测试历史对话检索。在四组编码记录中，单消息 BM25 的前 30 条结果有 19%–33% 的问题根本没有答案，重排无法挽回。作者展示了混合检索与补全对话上下文的改进，也明确说明自家 funes 针对这套数据调过参。</p>
+<p class="why"><strong>为什么读</strong><span>排查记忆系统时先分清召回失败和排序失败，并把返回文本长度与命中率一起看。</span></p></div>
+</article></li><li class="reading" data-kind="perspective"><article>
+<div class="reading-head"><h2><a href="https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/" target="_blank" rel="noopener noreferrer">给 Agent 做搜索，卖的是什么？<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">观点分析</span><span>Menlo Ventures</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/" target="_blank" rel="noopener noreferrer">Search Is Different in the AI Era: Our Investment in Exa<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">Menlo 在投资 Exa 的文章中提出：Agent 更需要可直接处理的正文、完整结果集，以及可调节的新鲜度和延迟，而不只是链接排名。文中的商业增长与性能比较来自投资方和公司，不能当成独立搜索评测；需求拆解本身提供了一个产业观察角度。</p>
+<p class="why"><strong>为什么读</strong><span>从数据获取这个环节理解 Agent 成本与质量，检查检索产品到底解决哪一种缺口。</span></p></div>
+</article></li><li class="reading" data-kind="paper"><article>
+<div class="reading-head"><h2><a href="https://arxiv.org/abs/2612.12957" target="_blank" rel="noopener noreferrer">量化方案可以围着具体机器来找<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">论文</span><span>arXiv · QScientist</span><span title="原文发布日期"><time datetime="2026-12-08">2026.12.08</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://arxiv.org/abs/2612.12957" target="_blank" rel="noopener noreferrer">Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">QScientist 让 Agent 同时搜索量化策略和 GPU 内核，而非要求一套方案适配所有部署。摘要报告四小时探索后，在匹配下游精度的条件下，两个指定硬件与基线组合分别获得 1.26 倍和 1.23 倍性能；结果为作者自报，本条仅核对原始摘要。</p>
+<p class="why"><strong>为什么读</strong><span>看部署约束如何进入自动优化目标，也区分局部推理提速与模型整体能力的自我改进。</span></p></div>
+</article></li><li class="reading" data-kind="engineering"><article>
+<div class="reading-head"><h2><a href="https://www.langchain.com/blog/building-persistent-agents" target="_blank" rel="noopener noreferrer">让用户改过的话，影响下一次工作<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">工程实践</span><span>LangChain</span><span title="原文发布日期"><time datetime="2026-12-08">2026.12.08</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://www.langchain.com/blog/building-persistent-agents" target="_blank" rel="noopener noreferrer">Building Persistent Agents<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">LangChain 用持续运行的销售与研究 Agent 解释反馈、定时唤醒、记忆和权限如何配合：比较草稿与人工修改，保存偏好，再定期清理记忆。文章还讨论跨用户权限与崩溃恢复；包含自家产品介绍，案例效果未经独立对照。</p>
+<p class="why"><strong>为什么读</strong><span>把“会长期工作”拆成可实现的环节，尤其检查反馈有没有保存、过时记忆有没有清理。</span></p></div>
+</article></li><li class="reading" data-kind="perspective"><article>
+<div class="reading-head"><h2><a href="https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients" target="_blank" rel="noopener noreferrer">实验室之外，还有大量文档工作要做<span class="ext" aria-hidden="true">↗</span></a></h2>
+<details class="original"><summary class="reading-meta"><span class="kind">观点分析</span><span>Sequoia Capital</span><span title="原文发布日期"><time datetime="2026-12-09">2026.12.09</time></span><span class="original-label">原题</span></summary><div class="detail-body"><p><a href="https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients" target="_blank" rel="noopener noreferrer">Partnering with Valkai: Closing the Gap Between Discovery and Patients<span class="ext" aria-hidden="true">↗</span></a></p></div></details></div>
+<div class="reading-body"><p class="summary">红杉介绍 Valkai 如何把药企的内部知识和操作规程接到 Agent 上，处理申报文件、质量审查与安全叙述，并强调每项陈述可追溯。文中缩短上市时间的说法来自投资方，未提供独立对照；它展示的是科研成果走向应用时的流程需求。</p>
+<p class="why"><strong>为什么读</strong><span>把自动科研的视野延伸到发现之后，识别数据溯源、专业审核和交付格式这些实际约束。</span></p></div>
+</article></li></ol></section>
+<details class="past"><summary>这 10 条怎么选出来的</summary><div class="detail-body"><p class="edition-note">先轮询完整来源池，再比较候选；找到十篇不会结束检索。每天参考过去七天读过的领域、形式和来源，适当补充缺少的视角；每周结合近四周的覆盖与新进展调整重点，不固定每天的分类名额。论文最多四成，质量优先，不凑数。</p><p class="edition-note">本周多看一点：自动科研。选稿前近七天五期50条：科研9、方法9、产业6、安全10、观点7、工程9；其中论文12、工程12、访谈6，arXiv各入口合计12。W50继续关注完整科研过程，今天比较八卡模型训练、可检查的物理模拟与真实审稿政策；同时补充搜索和药企文档流程两种产业视角。三篇论文保留硬上限，未为每天凑访谈名额使用未读文字稿；全池照常轮询。历史不足四周。</p><p class="edition-note">本期比较了 31 篇候选，其中 12 篇读过原文或摘要；其余为列表初筛。来源表登记 194 项，本轮尝试读取 185 项，其中 163 项取得公开页面或 RSS；失败与受限项另列。<a href="../sources.html">查看信息源与访问实测</a></p></div></details>
+<section class="subscribe-box" id="subscribe" aria-label="订阅每日精选"><label for="rss-url">把这个地址加入你的 RSS 阅读器</label><div class="copy-row"><input id="rss-url" readonly value="https://syq777.github.io/rsi-research-feed/feed.xml"><button id="copy-rss" type="button">复制地址</button></div><p class="copy-status" id="copy-status" role="status"></p></section></main></div>
+<footer class="wrap"><nav aria-label="更多资料"><a href="../themes.html">主题与阅读评论</a><a href="../sources.html">信息源 Top 20 与访问表</a><a href="../archive.html#catalog">原始目录</a><a href="../archive.html">全部候选资料</a><a href="../feed.xml">打开 RSS</a></nav><p>精选日期与原文发布日期分别标注；没有新一期时，保留最近一期。</p></footer><script>
+(() => {
+  'use strict';
+  const issueSwitcher = document.getElementById('issue-switcher');
+  const compact = window.matchMedia('(max-width: 820px)');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const disclosures = new WeakMap();
+  function settleDisclosure(details, open) {
+    disclosures.get(details)?.animation.cancel();
+    disclosures.delete(details);
+    details.style.height = ''; details.style.overflow = '';
+    details.open = open;
+  }
+  const issueNav = issueSwitcher.querySelector('nav');
+  const selection = document.createElement('span');
+  selection.className = 'issue-selection';
+  selection.setAttribute('aria-hidden', 'true');
+  issueNav.prepend(selection);
+  function moveSelection() {
+    const active = issueNav.querySelector('[aria-current="page"]');
+    if (!active) return;
+    const rect = active.getBoundingClientRect();
+    const origin = issueNav.getBoundingClientRect();
+    selection.style.setProperty('--selection-y', (rect.top - origin.top) + 'px');
+    selection.style.setProperty('--selection-height', rect.height + 'px');
+  }
+  const adaptIssues = () => {
+    settleDisclosure(issueSwitcher, !compact.matches);
+    moveSelection();
+  };
+  adaptIssues();
+  compact.addEventListener('change', adaptIssues);
+  new ResizeObserver(moveSelection).observe(issueNav);
+  issueSwitcher.addEventListener('toggle', moveSelection);
+  document.querySelector('a[href="#issues"]').addEventListener('click', () => {
+    settleDisclosure(issueSwitcher, true);
+  });
+
+  // Keep root and nested issue links correct after changing the URL in place.
+  function resolveLinks(root, base) {
+    root.querySelectorAll('a[href], link[rel="alternate"][href]').forEach(link => {
+      const href = link.getAttribute('href');
+      if (href && !href.startsWith('#')) link.href = new URL(href, base).href;
+    });
+  }
+  resolveLinks(document, location.href);
+  let renderedURL = location.href, requestID = 0, controller;
+  const status = document.getElementById('navigation-status');
+  const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+  async function navigateIssue(url, push = true) {
+    const id = ++requestID;
+    controller?.abort();
+    const old = document.getElementById('issue-content');
+    old.classList.remove('is-exiting', 'is-entering');
+    document.querySelectorAll('.issue-link[data-pending]').forEach(link => delete link.dataset.pending);
+    if (url === renderedURL && location.href === renderedURL) {
+      old.removeAttribute('aria-busy'); status.textContent = ''; return;
+    }
+    const request = controller = new AbortController();
+    const timeout = setTimeout(() => request.abort(), 12000);
+    old.setAttribute('aria-busy', 'true');
+    const pending = [...document.querySelectorAll('.issue-link')].find(link => link.href === url);
+    if (pending) pending.dataset.pending = 'true';
+    status.textContent = '正在载入这一期';
+    try {
+      const response = await fetch(url, {signal: request.signal});
+      if (!response.ok) throw new Error('Issue unavailable');
+      const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const content = doc.getElementById('issue-content');
+      const list = doc.querySelector('.issue-list');
+      if (!content || !list) throw new Error('Incomplete issue');
+      resolveLinks(doc, url);
+      if (id !== requestID) return;
+      if (!reducedMotion.matches) {
+        old.classList.add('is-exiting');
+        await delay(115);
+      }
+      if (id !== requestID) return;
+      const next = document.importNode(content, true);
+      if (!reducedMotion.matches) next.classList.add('is-entering');
+      old.replaceWith(next);
+      document.querySelector('.issue-list').replaceWith(document.importNode(list, true));
+      moveSelection();
+      document.querySelector('.switcher-date').textContent = doc.querySelector('.switcher-date').textContent;
+      document.title = doc.title;
+      if (push) history.pushState({issueReader: true}, '', url);
+      renderedURL = url;
+      if (compact.matches) settleDisclosure(issueSwitcher, false);
+      next.focus({preventScroll: true});
+      window.scrollTo({top: 0, behavior: 'instant'});
+      // Commit the starting state before transitioning to fully visible content.
+      next.getBoundingClientRect();
+      requestAnimationFrame(() => next.classList.remove('is-entering'));
+      status.textContent = '已切换到 ' + doc.querySelector('h1').textContent;
+    } catch (error) {
+      if (id === requestID) location.assign(url);
+    } finally {
+      clearTimeout(timeout);
+      if (id === requestID) {
+        document.getElementById('issue-content').removeAttribute('aria-busy');
+        document.querySelectorAll('.issue-link[data-pending]').forEach(link => delete link.dataset.pending);
+      }
+    }
+  }
+
+  function toggleDisclosure(details) {
+    const previous = disclosures.get(details);
+    const opening = previous ? !previous.opening : !details.open;
+    const start = details.getBoundingClientRect().height;
+    previous?.animation.cancel();
+    if (reducedMotion.matches || typeof details.animate !== 'function') {
+      settleDisclosure(details, opening); return;
+    }
+    details.open = true;
+    details.style.height = '';
+    const end = opening ? details.getBoundingClientRect().height : details.querySelector('summary').getBoundingClientRect().height;
+    details.style.height = start + 'px'; details.style.overflow = 'hidden';
+    const animation = details.animate([{height: start + 'px'}, {height: end + 'px'}], {
+      duration: 200, easing: 'cubic-bezier(.2,0,0,1)', fill: 'forwards'
+    });
+    const state = {animation, opening};
+    disclosures.set(details, state);
+    animation.onfinish = () => {
+      if (disclosures.get(details) !== state) return;
+      settleDisclosure(details, opening);
+    };
+  }
+
+  let filterAnimation;
+  document.addEventListener('click', async event => {
+    const summary = event.target.closest('.original > summary, .past > summary, .issue-switcher > summary');
+    if (summary) { event.preventDefault(); toggleDisclosure(summary.parentElement); return; }
+    const link = event.target.closest('.issue-link');
+    if (link && event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
+        && new URL(link.href).origin === location.origin) {
+      event.preventDefault();
+      navigateIssue(link.getAttribute('aria-current') === 'page' ? renderedURL : link.href);
+      return;
+    }
+    const filter = event.target.closest('[data-filter]');
+    if (filter) {
+      if (filter.getAttribute('aria-pressed') === 'true') return;
+      filterAnimation?.cancel();
+      let count = 0;
+      document.querySelectorAll('.reading').forEach(row => {
+        row.hidden = Boolean(filter.dataset.filter && row.dataset.kind !== filter.dataset.filter);
+        if (!row.hidden) count++;
+      });
+      document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button === filter)));
+      document.getElementById('filter-status').textContent = `显示 ${count} 条精选`;
+      const list = document.querySelector('.reading-list');
+      if (!reducedMotion.matches && typeof list.animate === 'function') {
+        filterAnimation = list.animate([{opacity: .4, transform: 'translateY(4px)'}, {opacity: 1, transform: 'translateY(0)'}], {duration: 180, easing: 'cubic-bezier(.2,0,0,1)'});
+      }
+    }
+    if (event.target.closest('#copy-rss')) {
+      const input = document.getElementById('rss-url');
+      const message = document.getElementById('copy-status');
+      try { await navigator.clipboard.writeText(input.value); message.textContent = '订阅地址已复制'; }
+      catch { input.focus(); input.select(); message.textContent = '请复制选中的地址'; }
+    }
+  });
+  window.addEventListener('popstate', () => navigateIssue(location.href, false));
+  document.documentElement.classList.add('enhanced');
+
+})();
+</script></body></html>

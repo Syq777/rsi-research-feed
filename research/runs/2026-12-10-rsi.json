@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "status": "in_progress",
+  "stage": "publishing",
+  "objective": "编辑发布12月10日RSI精选与RSS",
+  "completed": [
+    "读取仓库规则及近七天覆盖，保留旧日未跟踪文件。",
+    "完成194项来源检查，185个公开入口及9个未配置入口均有记录。",
+    "比较31条候选，选10条：3篇论文、7篇非论文。",
+    "写入中文标题、概要、阅读理由与周计划；保留临海隶书。",
+    "生成12月10日10条期刊；35项测试通过；网页构建成功，7个RSS入口均成功。",
+    "check_daily.py 本地验证当期、首页及RSS一致；差异空白检查通过。"
+  ],
+  "evidence": [
+    "research/polls/2026-12-10-rsi.json",
+    "research/reviews/2026-12-10-rsi.json",
+    "research/2026-12-10-rsi.md"
+  ],
+  "next": "提交并推送，等待对应Pages部署，再核对线上当期、首页与RSS",
+  "validation": {
+    "tests": "35 passed",
+    "local_daily_check": "2026-12-10, 10 items",
+    "poll_status": {
+      "readable": 163,
+      "needs_browser": 17,
+      "blocked": 4,
+      "unconfigured": 9,
+      "partial_paid": 1
+    }
+  }
+}
