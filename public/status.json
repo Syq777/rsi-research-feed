@@ -9,13 +9,13 @@
     "id": "arxiv-lg",
     "name": "arXiv · cs.LG",
     "status": "ok",
-    "detail": "匹配 3 条，过滤 360 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-cl",
     "name": "arXiv · cs.CL",
     "status": "ok",
-    "detail": "匹配 2 条，过滤 153 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "sakana",
@@ -27,7 +27,7 @@
     "id": "metr",
     "name": "METR",
     "status": "ok",
-    "detail": "匹配 52 条，过滤 59 条，无效 0 条"
+    "detail": "匹配 52 条，过滤 60 条，无效 0 条"
   },
   {
     "id": "interconnects",
@@ -39,6 +39,6 @@
     "id": "openai-news",
     "name": "OpenAI News",
     "status": "ok",
-    "detail": "匹配 7 条，过滤 1450 条，无效 0 条"
+    "detail": "匹配 7 条，过滤 1452 条，无效 0 条"
   }
 ]
