@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "status": "in_progress",
-  "stage": "publishing",
+  "status": "complete",
+  "stage": "complete",
   "objective": "重新全池检查并发布12月14日精选及RSS",
   "completed": [
     "读取AGENTS及12日未发布运行记录，保留草稿；不将本地生成当作已发布。",
@@ -11,7 +11,9 @@
     "中文概要、理由与真实首发日期已核对；W51方法/观点重点已保存。",
     "35项单元测试通过，字体和布局未变。",
     "已生成12月14日期刊十条、关键词与导读；本地首页、期刊和RSS一致性检查通过。",
-    "35项测试通过，7个RSS端点本次刷新成功；sources表含270条注册来源，未将12日草稿显示为往期。"
+    "35项测试通过，7个RSS端点本次刷新成功；sources表含270条注册来源，未将12日草稿显示为往期。",
+    "提交020b69e对应Actions与Pages成功；check_daily --date 2026-12-14 --live已通过，首页、期刊、RSS均含同一十条。",
+    "未改字体和布局；保留旧日未跟踪文件，不补造11至13日期刊。"
   ],
   "evidence": [
     "research/runs/2026-12-12-rsi.json",
@@ -25,5 +27,18 @@
     "public/issues/2026-12-14.html",
     "public/feed.xml"
   ],
-  "next": "提交推送，跟进对应Pages成功后运行check_daily --live"
+  "next": "下次按Asia/Shanghai实际日期重新全池轮询；保留缺失日真实状态",
+  "completed_at": "2026-12-14T15:19:38.580944+00:00",
+  "publication": {
+    "commit": "020b69ed7ebb1396735904e76b93176b9501d61d",
+    "workflow_run_id": 49319707802,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/49319707802",
+    "conclusion": "success",
+    "site_url": "https://syq777.github.io/rsi-research-feed/",
+    "live_check": {
+      "date": "2026-12-14",
+      "items": 10,
+      "verified": "live"
+    }
+  }
 }
