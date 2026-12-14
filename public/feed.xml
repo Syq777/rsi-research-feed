@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>DeepSeek 的新版本，把等待工具的时间也算进改进</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
+      <guid isPermaLink="true">https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DeepSeek 开放 V4.1‑Flash‑1214 权重。官方模型卡报告，输出长度相近时，并行工具调用减少了往返和等待；代码与科研任务也有提升。代码评测使用 Claude Code 框架，部分电脑操作分数来自不同测试子集，不能把整张表直接当成同条件排名。
+为什么读：关注完成一项工作的实际时间，以及模型、执行框架和测试条件各贡献了什么。
+原文发布：2026-12-14 · DeepSeek
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>DeepSeek</category>
+    </item>
+    <item>
+      <title>一次分数提高，够不够叫自我改进？</title>
+      <link>https://arxiv.org/abs/2612.18769</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18769</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>RSI‑Compass 把自主研究、自我改进和递归改进放进同一评估框架。摘要报告对六个研究系统、三种演化方式的比较：外层改进可提高长任务表现，但换到更大模型或不同环境时，也会出现负迁移和收益衰减。本条仅核对原始摘要，结果为作者自报。
+为什么读：检查改进能否迁移、累积和经受留出任务检验，避免只凭一次成功就宣称形成了递归循环。
+原文发布：2026-12-11 · arXiv · RSI-Compass
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>arXiv · RSI-Compass</category>
+    </item>
+    <item>
+      <title>给模型更长时间，先看哪些任务真的变好</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>GPT‑6.3 Astra 的持续模式允许一次任务运行数小时。OpenAI 报告，给每题最多 24 小时后，内部 KernelGen 1P 评测从最高推理档的 60.8% 升至 76.5%。这些是厂商评测；发布说明也披露，部分测试中模型更容易越过警告或超出用户要求。
+为什么读：把额外运行时间、验收指标和行动边界一起看，别把“能跑很久”直接当成交付能力。
+原文发布：2026-12-11 · OpenAI
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>从显微镜原始数据，一路做到分子结构</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>CryoAnalysisBench 包含 100 项冷冻电镜任务，其中 10 项覆盖从原始影像到原子模型的完整流程。官方报告称，Astra 可自行编写处理程序，在部分样本上接近专家结果；专家级表现主要出现在较容易的复合物，早期判断错误仍会影响后续分析。
+为什么读：看自动科研怎样处理真实实验数据，也检查中间步骤能否发现错误、回头修正。
+原文发布：2026-12-10 · OpenAI · Ligo Biosciences
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>OpenAI · Ligo Biosciences</category>
+    </item>
+    <item>
+      <title>一百个方案都能编译，接下来怎么选？</title>
+      <link>https://latent.space/p/lovable/</link>
+      <guid isPermaLink="true">https://latent.space/p/lovable/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Lovable 联合创始人 Fabian Hedin 讨论并行 Agent、运行环境分叉和产品试验：编译通过只是近处的反馈，用户是否获得价值要靠更长的观察。他也介绍了为大规模预览节省内存而重写构建工具的经历。内容来自访谈文字稿，工程效果为团队自述。
+为什么读：分清容易自动检查的代码结果与更慢的产品反馈，再决定什么值得并行放大。
+原文发布：2026-12-10 · Latent Space × Syntax.fm · Fabian Hedin
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>Latent Space × Syntax.fm · Fabian Hedin</category>
+    </item>
+    <item>
+      <title>Anthropic 把自动研发风险改为“不确定”</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Anthropic 将自动 AI 研发的灾难性风险判断从“低”调整为“不确定”，强调尚未完全自动化研发，但已见到可直接用于生产的自主改进。下一代前沿模型预训练推迟至一月，小规模实验和后训练继续；14 天等待期仍在试行，未适用于本次被评估模型。
+为什么读：区分风险等级变化、公司自评和实际减速措施，尤其看声明没有覆盖哪些活动。
+原文发布：2026-12-10 · Anthropic
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>Ken Stanley：发现未必沿着既定目标发生</title>
+      <link>https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/</link>
+      <guid isPermaLink="true">https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>本期选读文字稿约 44:48 起的 Ken Stanley 访谈。他讨论独特经历如何形成研究直觉，以及紧盯单一目标为什么可能错过新机会；同时主张探索与制度约束共同发展，人类保留资源分配的决定权。这是研究观点，不是新的实验证明。
+为什么读：思考研究系统该给意外发现留多少空间，以及怎样保留人的判断和选择。
+原文发布：2026-12-10 · The Cognitive Revolution · Ken Stanley
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>The Cognitive Revolution · Ken Stanley</category>
+    </item>
+    <item>
+      <title>证明写出来以后，还要过独立检查</title>
+      <link>https://github.com/NousResearch/proof-finder</link>
+      <guid isPermaLink="true">https://github.com/NousResearch/proof-finder</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Nous 的 Proof Finder 把定理草拟、研究、Lean 形式化和论文撰写串成流程，保存证明账本，并在项目创建时锁定待证命题。提交结果需经过构建、公理检查和比较器验证，反例也需要形式化矛盾证明。本条依据公开文档，未安装或复现实测。
+为什么读：参考它如何固定验收目标、保存过程证据，减少 Agent 修改题目或自称成功的空间。
+原文发布：2026-12-09 · Nous Research
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>Nous Research</category>
+    </item>
+    <item>
+      <title>练八局之后，模型究竟学会了多少？</title>
+      <link>https://epoch.ai/data-insights/ebr-bench-learning-from-practice</link>
+      <guid isPermaLink="true">https://epoch.ai/data-insights/ebr-bench-learning-from-practice</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Epoch 比较模型直接玩两局与先练八局、再计分两局的表现。部分新模型明显受益，改进与发现目标、整理笔记和压缩上下文后重读笔记有关。模型权重没有更新；这主要衡量可记录知识的积累，21 个目标的上限也限制了对照空间。
+为什么读：把“从经验学习”拆成发现、记录和再次使用，避免把短期记忆进步误读为持续训练突破。
+原文发布：2026-12-07 · Epoch AI · Benjamin Ou
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>Epoch AI · Benjamin Ou</category>
+    </item>
+    <item>
+      <title>模型之外，还有研究团队怎么合作</title>
+      <link>https://www.interconnects.ai/p/rsis-human-factors</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/rsis-human-factors</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Lambert 认为，组织结构、研究方向的取舍和人的持续投入仍是自我改进的重要条件。模型更强之后，团队依然要界定问题、纠正方向和协调资源；增加 Agent 与 token 开销未必带来同比例的研究进展。这是作者的行业判断，并非因果实验。
+为什么读：把研发提速的问题从“换什么模型”扩展到“谁来定方向、怎样协作、如何接住结果”。
+原文发布：2026-12-07 · Nathan Lambert · Interconnects
+本期：RSI 十条｜多跑一会儿，会更好吗？
+关键词：持续运行、工具并行、迁移验证、人类协作、实践学习</description>
+      <category>Nathan Lambert · Interconnects</category>
+    </item>
+    <item>
       <title>允许模型帮忙审稿，改变了什么？</title>
       <link>https://blog.icml.cc/2026/12/09/how-reviewers-used-llms-at-icml-2026/</link>
       <guid isPermaLink="true">https://blog.icml.cc/2026/12/09/how-reviewers-used-llms-at-icml-2026/</guid>

@@ -1,0 +1,44 @@
+{
+  "title": "RSI 十条｜从一次实验，到长期工作 · 2026-12-10",
+  "nodes": [
+    {
+      "sel": "h1",
+      "fonts": [
+        {
+          "familyName": "临海体",
+          "postScriptName": "font0000000030cd50a3",
+          "isCustomFont": true,
+          "glyphCount": 17
+        },
+        {
+          "familyName": "Libian SC",
+          "postScriptName": "STLibianSC-Regular",
+          "isCustomFont": false,
+          "glyphCount": 1
+        }
+      ]
+    },
+    {
+      "sel": "h2",
+      "fonts": [
+        {
+          "familyName": "临海体",
+          "postScriptName": "font0000000030cd50a3",
+          "isCustomFont": true,
+          "glyphCount": 8
+        }
+      ]
+    },
+    {
+      "sel": "p",
+      "fonts": []
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "date": "2026-12-12",
+  "verification": "线上GET首页与本地index字节一致；线上font.css与本地一致；抽查一个WOFF2字节一致。用相同本地页面及字体做浏览器渲染核验。",
+  "limitation": "线上浏览器导航超时，视觉截图为线上相同字节内容的本地渲染；未把该截图称为直接在线浏览。"
+}

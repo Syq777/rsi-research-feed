@@ -1,0 +1,1400 @@
+{
+  "date": "2026-12-11",
+  "method": "normal public GET via curl, same access boundaries; retry original transport errors once",
+  "first_attempts": [
+    {
+      "source_id": "s-ad5732584a03",
+      "name": "Hugging Face Daily Papers",
+      "requested_url": "https://huggingface.co/papers",
+      "checked_at": "2026-12-11T01:29:02.633600+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "name": "alphaXiv",
+      "requested_url": "https://www.alphaxiv.org/",
+      "checked_at": "2026-12-11T01:29:02.633686+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "name": "ICLR",
+      "requested_url": "https://iclr.cc/",
+      "checked_at": "2026-12-11T01:29:02.633798+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "name": "ICML",
+      "requested_url": "https://icml.cc/",
+      "checked_at": "2026-12-11T01:29:02.633882+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "name": "ICLR 2026 RSI Workshop",
+      "requested_url": "https://recursive-workshop.github.io/",
+      "checked_at": "2026-12-11T01:29:02.633921+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-4be93a3979d1",
+      "name": "Microsoft Research Blog",
+      "requested_url": "https://www.microsoft.com/en-us/research/blog/",
+      "checked_at": "2026-12-11T01:31:54.426699+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-86e00abd227a",
+      "name": "Allen Institute for AI（Ai2）",
+      "requested_url": "https://allenai.org/blog",
+      "checked_at": "2026-12-11T01:31:54.967364+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "name": "LangChain Blog",
+      "requested_url": "https://blog.langchain.com/",
+      "checked_at": "2026-12-11T01:31:55.087142+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-dd2f6b8d4cf9",
+      "name": "Sakana AI RSI Lab",
+      "requested_url": "https://sakana.ai/rsi-lab/",
+      "checked_at": "2026-12-11T01:31:56.829257+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-354afe0e8a79",
+      "name": "Sakana AI GitHub",
+      "requested_url": "https://github.com/SakanaAI",
+      "checked_at": "2026-12-11T01:31:57.144199+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-f180ba1e0e3e",
+      "name": "Intology",
+      "requested_url": "https://intology.ai/",
+      "checked_at": "2026-12-11T01:31:57.146772+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-e05f46769900",
+      "name": "Autoscience",
+      "requested_url": "https://www.autoscience.ai/",
+      "checked_at": "2026-12-11T01:31:57.198406+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-b49b5e8d9733",
+      "name": "Weco AI",
+      "requested_url": "https://weco.ai/",
+      "checked_at": "2026-12-11T01:31:57.521332+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-168d9005b12c",
+      "name": "Mechanize",
+      "requested_url": "https://www.mechanize.work/",
+      "checked_at": "2026-12-11T01:47:32.003281+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "name": "Thinking Machines Lab · Connectionism",
+      "requested_url": "https://thinkingmachines.ai/blog/",
+      "checked_at": "2026-12-11T01:47:59.024856+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "name": "Periodic Labs",
+      "requested_url": "https://periodic.com/",
+      "checked_at": "2026-12-11T01:48:02.349993+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-dbd3a3c9bf23",
+      "name": "Lila Sciences",
+      "requested_url": "https://www.lila.ai/",
+      "checked_at": "2026-12-11T01:48:03.201155+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-9e51f08fce44",
+      "name": "Cognition / Devin",
+      "requested_url": "https://cognition.com/blog",
+      "checked_at": "2026-12-11T01:48:03.283819+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-9c0885bdb370",
+      "name": "Cursor / Anysphere",
+      "requested_url": "https://cursor.com/blog",
+      "checked_at": "2026-12-11T01:48:03.625858+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "name": "OpenHands / All Hands AI",
+      "requested_url": "https://openhands.dev/",
+      "checked_at": "2026-12-11T01:48:03.783239+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "name": "Factory",
+      "requested_url": "https://factory.com/",
+      "checked_at": "2026-12-11T01:48:04.029015+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "name": "Augment Code",
+      "requested_url": "https://www.augmentcode.com/",
+      "checked_at": "2026-12-11T01:48:06.500404+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "name": "Replit Agent",
+      "requested_url": "https://replit.com/products/agent",
+      "checked_at": "2026-12-11T01:48:33.094043+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "name": "Prime Intellect",
+      "requested_url": "https://www.primeintellect.ai/",
+      "checked_at": "2026-12-11T01:48:33.177280+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "name": "Nous Research",
+      "requested_url": "https://nousresearch.com/",
+      "checked_at": "2026-12-11T01:48:33.518525+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "name": "EleutherAI",
+      "requested_url": "https://github.com/EleutherAI",
+      "checked_at": "2026-12-11T01:48:33.677409+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-00debe4964dc",
+      "name": "Letta / MemGPT",
+      "requested_url": "https://www.letta.com/",
+      "checked_at": "2026-12-11T01:48:33.922854+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "name": "Imbue",
+      "requested_url": "https://imbue.com/",
+      "checked_at": "2026-12-11T01:48:36.393804+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "name": "Adept",
+      "requested_url": "https://www.adept.ai/blog",
+      "checked_at": "2026-12-11T01:48:36.959441+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "name": "DeepSeek",
+      "requested_url": "https://github.com/deepseek-ai",
+      "checked_at": "2026-12-11T01:48:38.097411+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-e072728811bd",
+      "name": "月之暗面 / Moonshot AI / Kimi",
+      "requested_url": "https://github.com/MoonshotAI",
+      "checked_at": "2026-12-11T01:48:38.180647+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-681b242d3bd4",
+      "name": "阿里通义 / Qwen",
+      "requested_url": "https://qwenlm.github.io/blog/",
+      "checked_at": "2026-12-11T01:48:38.680474+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-867297f7506f",
+      "name": "Manus",
+      "requested_url": "https://manus.im/blog",
+      "checked_at": "2026-12-11T01:48:39.432948+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-509faa7f213e",
+      "name": "DeepWisdom / MetaGPT",
+      "requested_url": "https://github.com/FoundationAgents/MetaGPT",
+      "checked_at": "2026-12-11T01:48:39.506489+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-d554ca3fc8b9",
+      "name": "Dify",
+      "requested_url": "https://dify.ai/",
+      "checked_at": "2026-12-11T01:48:40.022510+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-06dffcab1a70",
+      "name": "Jeff Clune",
+      "requested_url": "https://jeffclune.com/",
+      "checked_at": "2026-12-11T01:49:08.574676+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-b65d50a29383",
+      "name": "Jason Weston",
+      "requested_url": "https://www.thespermwhale.com/jaseweston/",
+      "checked_at": "2026-12-11T01:49:09.508550+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-665de4e83343",
+      "name": "Dwarkesh Patel · 个人文章与访谈",
+      "requested_url": "https://www.dwarkesh.com/",
+      "checked_at": "2026-12-11T01:49:17.655294+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-272e4f6b8663",
+      "name": "姚顺雨 / Shunyu Yao",
+      "requested_url": "https://ysymyth.github.io/",
+      "checked_at": "2026-12-11T01:49:18.005952+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-38f97247d22b",
+      "name": "John Schulman",
+      "requested_url": "https://x.com/johnschulman2",
+      "checked_at": "2026-12-11T01:49:18.202539+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-ee55121d3d3e",
+      "name": "Sam Altman",
+      "requested_url": "https://blog.samaltman.com/",
+      "checked_at": "2026-12-11T01:49:18.431801+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-24b6d5364626",
+      "name": "Dario Amodei",
+      "requested_url": "https://darioamodei.com/",
+      "checked_at": "2026-12-11T01:49:47.516796+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-248d550054b4",
+      "name": "RE-Bench",
+      "requested_url": "https://github.com/METR/RE-Bench",
+      "checked_at": "2026-12-11T01:49:50.746629+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-ccc69641ceab",
+      "name": "SWE-bench / SWE-bench Verified",
+      "requested_url": "https://www.swebench.com/",
+      "checked_at": "2026-12-11T01:49:51.205356+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-0ef381ab95ef",
+      "name": "ARC Prize / ARC-AGI",
+      "requested_url": "https://arcprize.org/",
+      "checked_at": "2026-12-11T01:49:51.781409+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-fa382fb9ee0a",
+      "name": "PostTrainBench",
+      "requested_url": "https://posttrainbench.com/",
+      "checked_at": "2026-12-11T01:49:52.390493+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7cd006253da2",
+      "name": "Redwood Research",
+      "requested_url": "https://www.redwoodresearch.org/",
+      "checked_at": "2026-12-11T01:49:52.518182+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-a6464e1ed6b9",
+      "name": "Apollo Research",
+      "requested_url": "https://www.apolloresearch.ai/",
+      "checked_at": "2026-12-11T01:49:52.579528+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "name": "Transluce",
+      "requested_url": "https://transluce.org/",
+      "checked_at": "2026-12-11T01:49:52.949378+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "name": "Alignment Research Center（ARC）",
+      "requested_url": "https://www.alignment.org/",
+      "checked_at": "2026-12-11T01:50:21.121473+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-02a89491acca",
+      "name": "英国 AI Security Institute（UK AISI）",
+      "requested_url": "https://www.aisi.gov.uk/",
+      "checked_at": "2026-12-11T01:50:22.495130+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-56c5734bc746",
+      "name": "Epoch AI",
+      "requested_url": "https://epoch.ai/",
+      "checked_at": "2026-12-11T01:50:25.966894+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-b029bfc231e6",
+      "name": "Epoch AI · Trends in AI",
+      "requested_url": "https://epoch.ai/trends",
+      "checked_at": "2026-12-11T01:50:26.186139+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-933c9d84b5ff",
+      "name": "AI Futures Project",
+      "requested_url": "https://www.aifutures.org/",
+      "checked_at": "2026-12-11T01:50:26.488597+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-cf709a60227b",
+      "name": "AI 2027",
+      "requested_url": "https://ai-2027.com/",
+      "checked_at": "2026-12-11T01:50:27.384970+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-f3dc86fbe8e9",
+      "name": "Forethought",
+      "requested_url": "https://www.forethought.org/",
+      "checked_at": "2026-12-11T01:50:27.496585+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "name": "Metaculus",
+      "requested_url": "https://www.metaculus.com/",
+      "checked_at": "2026-12-11T01:50:27.667530+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-a1f487f91d46",
+      "name": "Manifold",
+      "requested_url": "https://manifold.markets/",
+      "checked_at": "2026-12-11T02:08:23.726370+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-0072d33a29df",
+      "name": "State of AI Report / Air Street Capital",
+      "requested_url": "https://www.stateof.ai/",
+      "checked_at": "2026-12-11T02:08:24.257398+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-cb3eafa4e1d0",
+      "name": "Stanford HAI · AI Index",
+      "requested_url": "https://hai.stanford.edu/ai-index",
+      "checked_at": "2026-12-11T02:08:24.347785+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-b98ae424f5a9",
+      "name": "a16z AI",
+      "requested_url": "https://a16z.com/ai/",
+      "checked_at": "2026-12-11T02:08:25.243731+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-cd5dfc8cdc10",
+      "name": "Sequoia Capital",
+      "requested_url": "https://sequoiacap.com/",
+      "checked_at": "2026-12-11T02:08:25.355786+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-c52afc57280a",
+      "name": "Menlo Ventures",
+      "requested_url": "https://menlovc.com/",
+      "checked_at": "2026-12-11T02:08:25.526395+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-78bc9cc5cebe",
+      "name": "Bessemer Venture Partners",
+      "requested_url": "https://www.bvp.com/",
+      "checked_at": "2026-12-11T02:08:25.979414+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-495540ddca51",
+      "name": "The Information",
+      "requested_url": "https://www.theinformation.com/",
+      "checked_at": "2026-12-11T02:08:53.645592+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-62c2a329a22a",
+      "name": "Latent Space",
+      "requested_url": "https://www.latent.space/",
+      "checked_at": "2026-12-11T02:08:55.164221+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-254f4055f59d",
+      "name": "80,000 Hours Podcast",
+      "requested_url": "https://80000hours.org/podcast/",
+      "checked_at": "2026-12-11T02:08:55.446693+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-98737b0208e8",
+      "name": "晚点聊",
+      "requested_url": "https://podcast.latepost.com/",
+      "checked_at": "2026-12-11T02:08:56.549490+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-8d9cd89f2458",
+      "name": "Simons Institute",
+      "requested_url": "https://simons.berkeley.edu/videos",
+      "checked_at": "2026-12-11T02:08:58.019232+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-2c5e040e2b68",
+      "name": "Awesome Self-Evolving Agents",
+      "requested_url": "https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents",
+      "checked_at": "2026-12-11T02:08:58.647393+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-9757073cb1a1",
+      "name": "Awesome Self-Improving Agents",
+      "requested_url": "https://github.com/selfimproving-agent/awesome-self-improving-agents",
+      "checked_at": "2026-12-11T02:08:59.466277+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-d9d91ddaaf0e",
+      "name": "Darwin Gödel Machine · DGM",
+      "requested_url": "https://github.com/jennyzzt/dgm",
+      "checked_at": "2026-12-11T02:08:59.541975+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-5a912a127782",
+      "name": "ADAS",
+      "requested_url": "https://github.com/ShengranHu/ADAS",
+      "checked_at": "2026-12-11T02:09:00.348945+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7a4ff89d4bb3",
+      "name": "OpenEvolve",
+      "requested_url": "https://github.com/algorithmicsuperintelligence/openevolve",
+      "checked_at": "2026-12-11T02:09:00.450148+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-d8b5b41bf681",
+      "name": "The AI Scientist",
+      "requested_url": "https://github.com/SakanaAI/AI-Scientist",
+      "checked_at": "2026-12-11T02:09:28.561054+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-14191e0e7f5e",
+      "name": "Microsoft rStar",
+      "requested_url": "https://github.com/microsoft/rStar",
+      "checked_at": "2026-12-11T02:09:30.261773+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-6cd0ce857bda",
+      "name": "Sakana AI · X",
+      "requested_url": "https://x.com/SakanaAILabs",
+      "checked_at": "2026-12-11T02:09:30.363963+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7d81328a5f42",
+      "name": "Google DeepMind · X",
+      "requested_url": "https://x.com/GoogleDeepMind",
+      "checked_at": "2026-12-11T02:09:32.866156+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7521b344741a",
+      "name": "METR · X",
+      "requested_url": "https://x.com/METR_Evals",
+      "checked_at": "2026-12-11T02:09:33.564197+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-2d31489c5410",
+      "name": "Epoch AI · X",
+      "requested_url": "https://x.com/EpochAIResearch",
+      "checked_at": "2026-12-11T02:09:34.521750+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-e86c6559775d",
+      "name": "OpenAI Careers",
+      "requested_url": "https://openai.com/careers/",
+      "checked_at": "2026-12-11T02:10:00.156038+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-4d2d026d3cca",
+      "name": "Anthropic Careers",
+      "requested_url": "https://www.anthropic.com/careers",
+      "checked_at": "2026-12-11T02:10:00.258971+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-07229557604a",
+      "name": "Google DeepMind Careers",
+      "requested_url": "https://deepmind.google/careers/",
+      "checked_at": "2026-12-11T02:10:02.760842+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-9981a4cadf3c",
+      "name": "Sakana AI Careers",
+      "requested_url": "https://sakana.ai/careers/",
+      "checked_at": "2026-12-11T02:10:03.459219+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "name": "arXiv · cs.AI",
+      "requested_url": "https://rss.arxiv.org/rss/cs.AI",
+      "checked_at": "2026-12-11T02:10:04.416675+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "name": "arXiv · cs.LG",
+      "requested_url": "https://rss.arxiv.org/rss/cs.LG",
+      "checked_at": "2026-12-11T02:10:05.158101+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "name": "arXiv · cs.CL",
+      "requested_url": "https://rss.arxiv.org/rss/cs.CL",
+      "checked_at": "2026-12-11T02:10:05.261354+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    }
+  ],
+  "retry_outcomes": [
+    {
+      "source_id": "s-ad5732584a03",
+      "name": "Hugging Face Daily Papers",
+      "checked_at": "2026-12-11T06:37:05.321028+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "name": "alphaXiv",
+      "checked_at": "2026-12-11T06:37:05.321208+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 50 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "name": "ICLR",
+      "checked_at": "2026-12-11T06:37:05.321267+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 27 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "name": "ICML",
+      "checked_at": "2026-12-11T06:37:05.321310+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 52 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "name": "ICLR 2026 RSI Workshop",
+      "checked_at": "2026-12-11T06:37:05.321340+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 11 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-4be93a3979d1",
+      "name": "Microsoft Research Blog",
+      "checked_at": "2026-12-11T06:37:06.219083+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 143 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-86e00abd227a",
+      "name": "Allen Institute for AI（Ai2）",
+      "checked_at": "2026-12-11T06:37:06.806369+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "name": "LangChain Blog",
+      "checked_at": "2026-12-11T06:37:06.842005+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 43 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-dd2f6b8d4cf9",
+      "name": "Sakana AI RSI Lab",
+      "checked_at": "2026-12-11T06:37:07.423329+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 12 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-354afe0e8a79",
+      "name": "Sakana AI GitHub",
+      "checked_at": "2026-12-11T06:37:08.018699+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 60 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-f180ba1e0e3e",
+      "name": "Intology",
+      "checked_at": "2026-12-11T06:37:08.115004+00:00",
+      "status": "needs_browser",
+      "detail": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-e05f46769900",
+      "name": "Autoscience",
+      "checked_at": "2026-12-11T06:37:08.636670+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 9 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-b49b5e8d9733",
+      "name": "Weco AI",
+      "checked_at": "2026-12-11T06:37:09.370145+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 9 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-168d9005b12c",
+      "name": "Mechanize",
+      "checked_at": "2026-12-11T06:37:10.373906+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 19 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "name": "Thinking Machines Lab · Connectionism",
+      "checked_at": "2026-12-11T06:37:10.430430+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "name": "Periodic Labs",
+      "checked_at": "2026-12-11T06:37:10.474648+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 3 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-dbd3a3c9bf23",
+      "name": "Lila Sciences",
+      "checked_at": "2026-12-11T06:37:10.945886+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 21 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-9e51f08fce44",
+      "name": "Cognition / Devin",
+      "checked_at": "2026-12-11T06:37:11.516629+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 112 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-9c0885bdb370",
+      "name": "Cursor / Anysphere",
+      "checked_at": "2026-12-11T06:37:12.153310+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 51 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "name": "OpenHands / All Hands AI",
+      "checked_at": "2026-12-11T06:37:12.585692+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 13 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "name": "Factory",
+      "checked_at": "2026-12-11T06:37:13.305942+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 19 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "name": "Augment Code",
+      "checked_at": "2026-12-11T06:37:14.053328+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 32 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "name": "Replit Agent",
+      "checked_at": "2026-12-11T06:37:14.966122+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "name": "Prime Intellect",
+      "checked_at": "2026-12-11T06:37:15.443995+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 46 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "name": "Nous Research",
+      "checked_at": "2026-12-11T06:37:15.669136+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 26 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "name": "EleutherAI",
+      "checked_at": "2026-12-11T06:37:16.662683+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 56 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-00debe4964dc",
+      "name": "Letta / MemGPT",
+      "checked_at": "2026-12-11T06:37:16.675343+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "name": "Imbue",
+      "checked_at": "2026-12-11T06:37:18.080521+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 17 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "name": "Adept",
+      "checked_at": "2026-12-11T06:37:20.106450+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "name": "DeepSeek",
+      "checked_at": "2026-12-11T06:37:21.916208+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 54 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-e072728811bd",
+      "name": "月之暗面 / Moonshot AI / Kimi",
+      "checked_at": "2026-12-11T06:37:23.211536+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 56 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-681b242d3bd4",
+      "name": "阿里通义 / Qwen",
+      "checked_at": "2026-12-11T06:37:24.470455+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 2 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-867297f7506f",
+      "name": "Manus",
+      "checked_at": "2026-12-11T06:37:24.949528+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 158 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-509faa7f213e",
+      "name": "DeepWisdom / MetaGPT",
+      "checked_at": "2026-12-11T06:37:26.162805+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 81 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-d554ca3fc8b9",
+      "name": "Dify",
+      "checked_at": "2026-12-11T06:37:26.217884+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 31 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-06dffcab1a70",
+      "name": "Jeff Clune",
+      "checked_at": "2026-12-11T06:37:27.360280+00:00",
+      "status": "needs_browser",
+      "detail": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-b65d50a29383",
+      "name": "Jason Weston",
+      "checked_at": "2026-12-11T06:37:27.363305+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 3 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-665de4e83343",
+      "name": "Dwarkesh Patel · 个人文章与访谈",
+      "checked_at": "2026-12-11T06:37:27.860874+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-272e4f6b8663",
+      "name": "姚顺雨 / Shunyu Yao",
+      "checked_at": "2026-12-11T06:37:29.081052+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 8 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-38f97247d22b",
+      "name": "John Schulman",
+      "checked_at": "2026-12-11T06:37:31.882808+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-ee55121d3d3e",
+      "name": "Sam Altman",
+      "checked_at": "2026-12-11T06:37:32.455764+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 11 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-24b6d5364626",
+      "name": "Dario Amodei",
+      "checked_at": "2026-12-11T06:37:33.930098+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 20 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-248d550054b4",
+      "name": "RE-Bench",
+      "checked_at": "2026-12-11T06:37:35.017416+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 68 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-ccc69641ceab",
+      "name": "SWE-bench / SWE-bench Verified",
+      "checked_at": "2026-12-11T06:37:36.206059+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-0ef381ab95ef",
+      "name": "ARC Prize / ARC-AGI",
+      "checked_at": "2026-12-11T06:37:39.078959+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 14 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-fa382fb9ee0a",
+      "name": "PostTrainBench",
+      "checked_at": "2026-12-11T06:37:40.197335+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 15 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-7cd006253da2",
+      "name": "Redwood Research",
+      "checked_at": "2026-12-11T06:37:40.693823+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 31 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-a6464e1ed6b9",
+      "name": "Apollo Research",
+      "checked_at": "2026-12-11T06:37:41.603592+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 24 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "name": "Transluce",
+      "checked_at": "2026-12-11T06:37:43.062010+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 24 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "name": "Alignment Research Center（ARC）",
+      "checked_at": "2026-12-11T06:37:44.228940+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 15 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-02a89491acca",
+      "name": "英国 AI Security Institute（UK AISI）",
+      "checked_at": "2026-12-11T06:37:46.126716+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 10 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-56c5734bc746",
+      "name": "Epoch AI",
+      "checked_at": "2026-12-11T06:37:46.940518+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-b029bfc231e6",
+      "name": "Epoch AI · Trends in AI",
+      "checked_at": "2026-12-11T06:37:49.881524+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-933c9d84b5ff",
+      "name": "AI Futures Project",
+      "checked_at": "2026-12-11T06:37:52.338957+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 1 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-cf709a60227b",
+      "name": "AI 2027",
+      "checked_at": "2026-12-11T06:37:53.553043+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 78 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-f3dc86fbe8e9",
+      "name": "Forethought",
+      "checked_at": "2026-12-11T06:37:53.904461+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 20 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "name": "Metaculus",
+      "checked_at": "2026-12-11T06:37:54.742822+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-a1f487f91d46",
+      "name": "Manifold",
+      "checked_at": "2026-12-11T06:37:55.797396+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-0072d33a29df",
+      "name": "State of AI Report / Air Street Capital",
+      "checked_at": "2026-12-11T06:37:56.549979+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 50 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-cb3eafa4e1d0",
+      "name": "Stanford HAI · AI Index",
+      "checked_at": "2026-12-11T06:37:58.218531+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 48 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-b98ae424f5a9",
+      "name": "a16z AI",
+      "checked_at": "2026-12-11T06:37:58.223153+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 131 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-cd5dfc8cdc10",
+      "name": "Sequoia Capital",
+      "checked_at": "2026-12-11T06:37:58.773337+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 17 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-c52afc57280a",
+      "name": "Menlo Ventures",
+      "checked_at": "2026-12-11T06:37:59.661509+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 26 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-78bc9cc5cebe",
+      "name": "Bessemer Venture Partners",
+      "checked_at": "2026-12-11T06:38:01.137011+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 23 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-495540ddca51",
+      "name": "The Information",
+      "checked_at": "2026-12-11T06:38:01.351962+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 93 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-62c2a329a22a",
+      "name": "Latent Space",
+      "checked_at": "2026-12-11T06:38:02.352003+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 67 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-254f4055f59d",
+      "name": "80,000 Hours Podcast",
+      "checked_at": "2026-12-11T06:38:03.726729+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 45 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-98737b0208e8",
+      "name": "晚点聊",
+      "checked_at": "2026-12-11T06:38:07.013046+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 22 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-8d9cd89f2458",
+      "name": "Simons Institute",
+      "checked_at": "2026-12-11T06:38:08.418965+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 47 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-2c5e040e2b68",
+      "name": "Awesome Self-Evolving Agents",
+      "checked_at": "2026-12-11T06:38:08.967161+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 59 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-9757073cb1a1",
+      "name": "Awesome Self-Improving Agents",
+      "checked_at": "2026-12-11T06:38:09.125802+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 71 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-d9d91ddaaf0e",
+      "name": "Darwin Gödel Machine · DGM",
+      "checked_at": "2026-12-11T06:38:09.138771+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 60 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-5a912a127782",
+      "name": "ADAS",
+      "checked_at": "2026-12-11T06:38:10.241213+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 50 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-7a4ff89d4bb3",
+      "name": "OpenEvolve",
+      "checked_at": "2026-12-11T06:38:10.304075+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 109 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-d8b5b41bf681",
+      "name": "The AI Scientist",
+      "checked_at": "2026-12-11T06:38:10.502892+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 84 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-14191e0e7f5e",
+      "name": "Microsoft rStar",
+      "checked_at": "2026-12-11T06:38:11.393572+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 64 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-6cd0ce857bda",
+      "name": "Sakana AI · X",
+      "checked_at": "2026-12-11T06:38:11.569057+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-7d81328a5f42",
+      "name": "Google DeepMind · X",
+      "checked_at": "2026-12-11T06:38:11.776415+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-7521b344741a",
+      "name": "METR · X",
+      "checked_at": "2026-12-11T06:38:11.907646+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-2d31489c5410",
+      "name": "Epoch AI · X",
+      "checked_at": "2026-12-11T06:38:12.660732+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-e86c6559775d",
+      "name": "OpenAI Careers",
+      "checked_at": "2026-12-11T06:53:39.380539+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 47 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-4d2d026d3cca",
+      "name": "Anthropic Careers",
+      "checked_at": "2026-12-11T06:53:39.456237+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 9 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-07229557604a",
+      "name": "Google DeepMind Careers",
+      "checked_at": "2026-12-11T06:53:39.582872+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-9981a4cadf3c",
+      "name": "Sakana AI Careers",
+      "checked_at": "2026-12-11T06:53:39.712231+00:00",
+      "status": "error",
+      "detail": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "name": "arXiv · cs.AI",
+      "checked_at": "2026-12-11T06:53:39.835718+00:00",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，403 条；原文访问仍需逐篇核对"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "name": "arXiv · cs.LG",
+      "checked_at": "2026-12-11T06:53:40.873206+00:00",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，363 条；原文访问仍需逐篇核对"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "name": "arXiv · cs.CL",
+      "checked_at": "2026-12-11T06:53:40.998286+00:00",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，155 条；原文访问仍需逐篇核对"
+    }
+  ]
+}

@@ -1,0 +1,1640 @@
+{
+  "date": "2026-12-14",
+  "poll_sha256": "b052183b3d81fcbbbc4fc2fe618315d913cc78b400897506132328d1a6634c56",
+  "method": "14日全池机器初筛；公开网页与原文重取；对12日草稿及今日新增候选进行人工比较",
+  "source_reviews": [
+    {
+      "source_id": "s-f7a436a39e71",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛172个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-ad5732584a03",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛63个链接、16个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛47个链接、10个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-e96e727970ad",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛1112个链接、64个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛27个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-e90d6734a44f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛118个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛52个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛11个链接、6个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-190b4feefbfa",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛111个链接、89个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-33ceb59c0853",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛241个链接、21个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-5933e6517025",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-daf64c76e563",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛21个链接、8个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7ed875f54272",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛1个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b26298387c40",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛39个链接、14个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-06cb5867b294",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-e9aaa7b5e18f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛51个链接、8个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-1b6229ca02e0",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛1459个链接、315个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-ab2ba528fbe2",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛57个链接、6个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-550749f2f032",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛479个链接、70个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d8329decb32e",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-5a0dfd8f30f9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛64个链接、26个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-f771d4f56ad4",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛30个链接、11个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-f6aa679babd7",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛40个链接、14个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d03e3ca2752c",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛29个链接、11个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b22de837fa43",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛99个链接、90个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-a9d95f65cf92",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛63个链接、28个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-5b3723c52c73",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛29个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-cab059b2c56d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛25个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-afe1e125f3ba",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛24个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d9e1cadbab88",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛71个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-2207a7330a3d",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛76个链接、21个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-311cc97d144a",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-ef6b5e14751c",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛278个链接、53个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d3be19a673e5",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛50个链接、13个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛107个链接、70个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛22个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-cde363f9a897",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛17个链接、8个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-4be93a3979d1",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛143个链接、19个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-2eda91556133",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛163个链接、31个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-86e00abd227a",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛43个链接、17个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-3ccc18a956ca",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛470个链接、115个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-e2bc2874ac4f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛10个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-dd2f6b8d4cf9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛12个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-354afe0e8a79",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛60个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-f180ba1e0e3e",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-e05f46769900",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛9个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b49b5e8d9733",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛9个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d0a9b3c9bf15",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛1个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-168d9005b12c",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛19个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛17个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛16个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-aaa9f319c2db",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛12个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-dcfcaed725f8",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛6个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-fb6754b7450f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛13个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-a0cb29f6eb62",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛10个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛3个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-dbd3a3c9bf23",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛21个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-9e51f08fce44",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛112个链接、45个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-9c0885bdb370",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛51个链接、14个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛13个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛19个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛32个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛27个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛46个链接、14个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛26个链接、10个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛54个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-00debe4964dc",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛14个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛17个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛54个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-e072728811bd",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛56个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-832d381eaaae",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛6个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-681b242d3bd4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛2个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7707bd122b25",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛6个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-609aff46b0fe",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛18个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-273015bf8390",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-f33a282a1420",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-b68e6d5c5760",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛6个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-a8490bcca260",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-867297f7506f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛159个链接、19个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-509faa7f213e",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-d554ca3fc8b9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛31个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-802e41b754b2",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-dafc05254991",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛70个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-3e861c9aa69d",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛31个链接、12个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b8a2c7ed1492",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-3df031d4934b",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛60个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-177851808a66",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-d02cc6446087",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛33个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-987c4c108091",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛13个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-4d4e9ba1cdb5",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛68个链接、8个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-bd5d270af6aa",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛13个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-06dffcab1a70",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-140f23203b8d",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛42个链接、13个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-02cc831ea783",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛10个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-ea497e9bceb5",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛19个链接、12个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b65d50a29383",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛3个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7415557509fb",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛151个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d82a766e54b7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛5个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-12fc9b95b1aa",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛48个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-8f91e6300772",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛83个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d34868c4eaec",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-444754767fa8",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 429；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-69cd3c05e368",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-6d94b2f94e91",
+      "decision": "candidates",
+      "method": "listing_keyword_screen + public_web_followup + public_web_followup",
+      "note": "今日机器初筛20个链接、11个标题命中；不算精读，未命中不证明无更新。 14日archive及最新开放模型预览可读；首发14日的DeepSeek改用官方模型卡核对。 14日公开archive及原文已补查，最新付费刊只读公开预览，转读DeepSeek官方模型卡。"
+    },
+    {
+      "source_id": "s-617cd37dbdae",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-b245e6dd56ff",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛5个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b3eec02ad0c7",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛355个链接、16个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-55feb116c6bd",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛34个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-665de4e83343",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-744dec9d5016",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛16个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-6ff94f2496d5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛8个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-272e4f6b8663",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛8个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-3a2f3e9c1247",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛17个链接、8个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-38f97247d22b",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛19个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-ee55121d3d3e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛11个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-24b6d5364626",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛20个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-8f4106bb8117",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛19个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-5831aa6a6e05",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛112个链接、60个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-a6067768775e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛10个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-248d550054b4",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-a2fdd037b6b6",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-ccc69641ceab",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛14个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-0ef381ab95ef",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛14个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-fa382fb9ee0a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛15个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7cd006253da2",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛31个链接、17个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-a6464e1ed6b9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛22个链接、6个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛24个链接、8个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-2e634843eaaa",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛6个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛16个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-4adb6125d392",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 429；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-972a30f2fd9e",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 429；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-02a89491acca",
+      "decision": "candidates",
+      "method": "listing_keyword_screen + public_web_followup",
+      "note": "今日机器初筛10个链接、1个标题命中；不算精读，未命中不证明无更新。 14日博客列表最新技术最佳实践仍为12月10日；正文可读，今日比较后未入选。"
+    },
+    {
+      "source_id": "s-fe0187725920",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛100个链接、18个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-9609c6ed163f",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-9bf4014ab413",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-56c5734bc746",
+      "decision": "candidates",
+      "method": "listing_keyword_screen + public_web_followup",
+      "note": "今日机器初筛35个链接、4个标题命中；不算精读，未命中不证明无更新。 14日公开主页与EBR练习分析正文重新取得；核对冻结权重与分数上限。"
+    },
+    {
+      "source_id": "s-b029bfc231e6",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛42个链接、6个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-933c9d84b5ff",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛1个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-cf709a60227b",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛78个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-f3dc86fbe8e9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛20个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-a1f487f91d46",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj"
+    },
+    {
+      "source_id": "s-5a8cbfa3b392",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛6个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-efa84fcedb52",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛31个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-25f86381b889",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-79387586eda3",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-0072d33a29df",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛51个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-cb3eafa4e1d0",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛48个链接、3个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b98ae424f5a9",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛131个链接、23个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-cd5dfc8cdc10",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛17个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-c52afc57280a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛26个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-78bc9cc5cebe",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛23个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-495540ddca51",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-2ff23cbcbf3f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛51个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-261f420bbfa9",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-62c2a329a22a",
+      "decision": "candidates",
+      "method": "poll_access_check + public_web_followup",
+      "note": "CalledProcessError: Command '['curl', '-LsS', '--max-time', '22', '--max-filesize', '8388608', '-A', 'ResearchReadingList/2.0 (public source availability check)', '-o', '/var/folders/y2/n7jnxf6111x3kj 14日公开主页与Lovable原文可读；12月13日首页新访谈仅见视频入口，未取到文字稿，不据标题扩写。"
+    },
+    {
+      "source_id": "s-eee13eca07bf",
+      "decision": "candidates",
+      "method": "listing_keyword_screen + public_web_followup",
+      "note": "今日机器初筛15个链接、6个标题命中；不算精读，未命中不证明无更新。 14日公开主页及Ken Stanley所在期文字稿重新取得；本条只选44:48起的相关段落。"
+    },
+    {
+      "source_id": "s-254f4055f59d",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛45个链接、2个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-8ec1c016a93e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛15个链接、11个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-980942803d23",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛15个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-98737b0208e8",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛22个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-8d9cd89f2458",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛47个链接、11个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-2c5e040e2b68",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛59个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-9757073cb1a1",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛71个链接、13个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d9d91ddaaf0e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛60个链接、4个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-5a912a127782",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛50个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7a4ff89d4bb3",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛109个链接、7个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-dbf67288790e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛75个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-ec09337b4f24",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛61个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-d8b5b41bf681",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛84个链接、11个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7d6f1a46e985",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛62个链接、5个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-a8fa271caf75",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛86个链接、11个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b5a44c85aa77",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛109个链接、9个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-14191e0e7f5e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛64个链接、6个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-6cd0ce857bda",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛26个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7d81328a5f42",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛16个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-7521b344741a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛12个链接、0个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-2d31489c5410",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛17个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-e86c6559775d",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛48个链接、6个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-4d2d026d3cca",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛9个链接、1个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-07229557604a",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-9981a4cadf3c",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛44个链接、13个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-c86300435f63",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-890b807a1061",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-760d8fbfaebc",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-0a208deca226",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-38383beb0977",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛381个链接、196个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛360个链接、118个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "今日机器初筛149个链接、79个标题命中；不算精读，未命中不证明无更新。"
+    },
+    {
+      "source_id": "s-b4da21ddd392",
+      "decision": "unavailable",
+      "method": "poll_access_check",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    }
+  ],
+  "candidates": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Introducing GPT-6.3 Astra",
+      "date": "2026-12-11",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "把额外运行时间、验收指标和行动边界一起看，别把“能跑很久”直接当成交付能力。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "title": "Understanding the acceleration in AI capabilities",
+      "date": "2026-12-10",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "12日已核对原文；今日比较后优先新发布的DeepSeek工具并行进展与RSI-Compass实证框架。本条仍留作背景，不因曾进草稿而自动入选。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": "Reconstructing molecular structures with AI",
+      "date": "2026-12-10",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "看自动科研怎样处理真实实验数据，也检查中间步骤能否发现错误、回头修正。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "title": "RSI's human factors",
+      "date": "2026-12-07",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "把研发提速的问题从“换什么模型”扩展到“谁来定方向、怎样协作、如何接住结果”。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
+      "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+      "date": "2026-12-10",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "transcript",
+      "decision": "shortlist",
+      "reason": "思考研究系统该给意外发现留多少空间，以及怎样保留人的判断和选择。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+      "title": "AI can now learn from practice almost as much as humans on EBR-bench",
+      "date": "2026-12-07",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "把“从经验学习”拆成发现、记录和再次使用，避免把短期记忆进步误读为持续训练突破。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "title": "Towards safer frontier AI development: our first technical best practices",
+      "date": "2026-12-10",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "12日已核对原文；今日比较后优先新发布的DeepSeek工具并行进展与RSI-Compass实证框架。本条仍留作背景，不因曾进草稿而自动入选。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "date": "2026-12-10",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "区分风险等级变化、公司自评和实际减速措施，尤其看声明没有覆盖哪些活动。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://github.com/NousResearch/proof-finder",
+      "title": "Hermes Proof Finder",
+      "date": "2026-12-09",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "参考它如何固定验收目标、保存过程证据，减少 Agent 修改题目或自称成功的空间。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://latent.space/p/lovable/",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "date": "2026-12-10",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "transcript",
+      "decision": "shortlist",
+      "reason": "分清容易自动检查的代码结果与更慢的产品反馈，再决定什么值得并行放大。 14日重新取得原文并核对相关段落；访谈按既有公开文字稿比对，非新听音频。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/context-cache-efficiency-open-models",
+      "title": "Open-weight models store 2.3× more context tokens per GB of memory per layer each year",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。读正文与方法：79模型、统一8位缓存、按层归一化，不能写成总显存或能力每年提升2.3倍。近期已选MFlashKV，本期优先新增长时运行与实践学习证据。",
+      "date": "2026-12-10",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "title": "GPT-6.3 Astra System Card",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。读取内部部署、自我改进评估及Critical判定段落，作为Astra发布的补充证据；同一模型发布不拆成两条。",
+      "date": "2026-12-11",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15230",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "abstract",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。已核对摘要：SearchEvo固定评估层、只在练习题修改执行层，值得后续核对消融。本期方法侧优先加速假设与经验学习；不把摘要中最大收益当通用提升。",
+      "date": "2026-12-09",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.14114",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "abstract",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。已读摘要，关注能力提升同时忘记协议和依据约束。仍需核对任务和保留库设计；今天安全侧优先最新风险披露与监控讨论稿。",
+      "date": "2026-12-09",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15488",
+      "title": "On the science of autonomous research and discovery I",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "abstract",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。前一轮已读原始摘要，本轮重新比较；多Agent时间和算力权衡与12月9日主题重合，未读124页全文，不优先于不同视角的访谈。",
+      "date": "2026-12-09",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.letta.com/blog/december-2026-security-incident/",
+      "title": "December 2026 security incident",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。已读完整短公告：针对Letta Cloud的BYOK密钥系统，不影响未用托管云的CLI/SDK。本期优先研发自动化风险变化与可核对标准；不将此事件扩大成所有有记忆Agent的漏洞。",
+      "date": "2026-12-09",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI 2026",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。已读报告及行为分类口径，但原始页面只给2026年12月，未核定精确首发日；不拿抓取日代替。Agent标记是请求行为分类，也不是自主工作的证明。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
+      "title": "Coding Agents Benchmarking Methodology",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。已读方法页面，但当前为滚动更新且版本只标11月，未核定精确首发日；不把当前榜单位置当今天新结果。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.lila.ai/news/creating-a-home-for-ai-and-materials-science",
+      "title": "Creating a home for AI and materials science",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。前一轮已读工作坊预告；主要是社区与议题介绍，没有新的材料实验结果，本期优先Cryo实际数据分析。",
+      "date": "2026-12-10",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05",
+      "title": "160.齐俊元第二次创业的4小时访谈",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。仅公开节目说明，未取得4小时完整文字稿；录音在8月和10月，不能把11日上线当全部观点和产品的首发时间。",
+      "date": "2026-12-11",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
+      "title": "Partnering with Tacit Labs: Advancing the Scientific Frontier",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。入口已发现，但前一轮原文请求失败；不能凭投资标题编摘要，近期已有红杉产业稿。",
+      "date": "2026-12-10",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5",
+      "title": "Introducing Ocria Nano 1.5",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。列表级产品发布，尚未精读独立评测；近期已选文档解析和文档流程，本期不重复堆叠同类产品。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16984",
+      "title": "Can Coding Agents Build Search Engines?",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。今日论文列表线索，未读原始方法；相比继续增加论文，优先已读的产品与科研流程材料。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.05288",
+      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。今日列表发现，发布日期需进一步核对；12月10日已有持续Agent工程稿，不凭标题再推一条。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.16400",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。列表级记忆研究，未读原始方法；本期选择EBR实际练习前后比较，避免再次集中于记忆模块论文。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/papers/2611.40844",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。聚合列表线索，缺少本轮原文核对；暂不依据榜单标题声称个人Agent能力进展。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.07307",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。列表级代码维护评测，值得后续核对真实评审构造；本期已有两条工程反馈和验证材料，不因容易抓到增加论文。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+      "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。12月11日列表可见，范围为语音发音和方言评估；本期OpenAI材料优先长时执行与科研数据分析，不按同厂商发布全收。",
+      "date": "2026-12-11",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。列表显示12月11日医学应用回顾，和递归改进关系较间接；未读临床证据，不按标题推断临床有效性。",
+      "date": "2026-12-11",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。今日列表发现基础设施合作；未读全文与首发日，不把合作公告写成已获得算法突破。",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://blog.icml.cc/2026/12/09/how-reviewers-used-llms-at-icml-2026/",
+      "title": "How reviewers used LLMs at ICML 2026",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://pub.sakana.ai/autosim/",
+      "title": "AutoSim: Agents that write simulators from data",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "title": "The political economy of multi-agent governance",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-06T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://menlovc.com/perspective/search-is-different-in-the-ai-era-our-investment-in-exa/",
+      "title": "Search Is Different in the AI Era: Our Investment in Exa",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12957",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-08T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "title": "Building Persistent Agents",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-08T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
+      "title": "Partnering with Valkai: Closing the Gap Between Discovery and Patients",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "本轮复核候选取舍；原文阅读深度沿用previous_reviewed_at记录。最近一期已选，同文同事件七天内去重；本轮只比对期刊记录，未重新精读。",
+      "date": "2026-12-09T00:00:00Z",
+      "previous_reviewed_at": "2026-12-12"
+    },
+    {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "date": "2026-12-14",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "full_text",
+      "decision": "shortlist",
+      "reason": "关注完成一项工作的实际时间，以及模型、执行框架和测试条件各贡献了什么。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.18769",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "date": "2026-12-11",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "abstract",
+      "decision": "shortlist",
+      "reason": "检查改进能否迁移、累积和经受留出任务检验，避免只凭一次成功就宣称形成了递归循环。"
+    },
+    {
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "读取公开预览，正文后部为付费；它帮助发现今日DeepSeek，但入选链接改用官方模型卡，不转述付费部分。",
+      "date": "2026-12-14",
+      "evidence_scope": "public_preview"
+    },
+    {
+      "url": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale",
+      "title": "Training Data: High Quality Labels at Scale",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "今日列表发现，但原文公开请求失败；没有可核对正文，不凭标题补充规模化标注成效。",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "聚合列表机器人接口论文，尚未读原始方法；本期优先能够比较长时改进的RSI-Compass。"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.18167",
+      "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "聚合列表自演化分子识别系统，未核对原始结果；自动科研保留已读的Cryo实际数据流程。"
+    },
+    {
+      "url": "https://huggingface.co/papers/2612.13193",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "reviewed_at": "2026-12-14",
+      "evidence_level": "listing",
+      "decision": "exclude",
+      "reason": "列表级线索，未精读；不凭RSI名称推断实现递归自我改进，留待方法核对。"
+    }
+  ],
+  "machine_screen": {
+    "links": 11118,
+    "keyword_hits": 2231
+  },
+  "limitations": [
+    "今日全池194项（185公开动态、9未配置）；40项传输失败均重试一次，最终状态{'readable': 152, 'needs_browser': 17, 'blocked': 8, 'error': 7, 'unconfigured': 9, 'partial_paid': 1}。入口可读不等于所有全文可读。",
+    "12日形成40条候选和未发布草稿；14日重新全池轮询、获取原文、加入今日新线索并比较。之前已读而本轮仅复核取舍的落选稿保留previous_reviewed_at，不声称全部重新精读。",
+    "入选2篇论文：Cryo官方项目解说与RSI-Compass原始摘要；未复现实验。另有2段公开访谈文字稿，不声称听完节目。",
+    "DeepSeek为开放权重版本发布，按研究观察计；引用模型卡的执行与评测说明，不以附带的基础架构论文规避论文比例。新版本的内部RSI提升仅见二手预览，未采用。",
+    "DeepSeek表中OSWorld部分分数为82个离线任务、部分直接引用各方报告；不能视作同条件排名。本文不使用参数规模和闭源差距的二手概括。",
+    "14日来源访问限制以当日poll为准；12日公开补查结果仅是历史证据，不覆盖今天失败。未访问登录或付费后正文。",
+    "近七天实际3期30条：科研7、工程7、方法5、安全5、产业4、观点2，访谈1。W51关注方法和观点，仍全池轮询，不按日凑分类名额。",
+    "执行跨日导致11日未成稿、12日未发布；12日草稿移至research/drafts，13日没有运行记录，不补造往期。历史不足四周。",
+    "DeepSeek原始模型卡未显式显示首发日期；12月14日日期由当天Interconnects公开发布预览与1214版本标识交叉支持，官方社交帖及提交时间接口本轮未成功取得，不声称已核实精确发布时间。"
+  ]
+}

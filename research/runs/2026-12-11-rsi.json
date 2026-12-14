@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11",
+  "status": "incomplete",
+  "stage": "comparing",
+  "objective": "编辑发布12月11日RSI精选与RSS",
+  "completed": [
+    "读取仓库规则、配置与近七天覆盖；保留旧日未跟踪文件。",
+    "已完成194项来源检查：185个公开入口和9个未配置入口。",
+    "重试后147入口可读；候选原文阅读进度已保留，尚无入选快照、测试或部署。"
+  ],
+  "evidence": [
+    "research/polls/2026-12-11-rsi.json",
+    "research/polls/2026-12-11-rsi-retries.json"
+  ],
+  "next": "12月11日未生成期刊，不回填日期；已核对材料转交12月12日重新筛选。"
+}

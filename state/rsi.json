@@ -8,14 +8,6 @@
     "summary": "arXiv:2612.18915v1 Announce Type: cross Abstract: This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches t…"
   },
   {
-    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-    "url": "https://arxiv.org/abs/2612.18769",
-    "date": "2026-12-14T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.18769v1 Announce Type: new Abstract: Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recur…"
-  },
-  {
     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
     "url": "https://arxiv.org/abs/2612.18668",
     "date": "2026-12-14T05:00:00Z",
@@ -136,6 +128,14 @@
     "summary": "arXiv:2610.35595v3 Announce Type: replace Abstract: LLMs now prove hard theorems in Lean. Can they also design algorithms and prove their correctness and efficiency? LLM-guided design of optimisation heuristics (such as AlphaEvolve) is purely empirical. Automated theorem provers with LLMs prove given statements. So far, there has been little evidence that LLMs can do both: design an algorithm and…"
   },
   {
+    "title": "DeepSeek-V4.1-Flash-1214",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "DeepSeek",
+    "source_id": "deepseek",
+    "summary": "DeepSeek 开放 V4.1‑Flash‑1214 权重。官方模型卡报告，输出长度相近时，并行工具调用减少了往返和等待；代码与科研任务也有提升。代码评测使用 Claude Code 框架，部分电脑操作分数来自不同测试子集，不能把整张表直接当成同条件排名。"
+  },
+  {
     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
     "url": "https://arxiv.org/abs/2612.17333",
     "date": "2026-12-12T05:00:00Z",
@@ -214,6 +214,22 @@
     "source": "arXiv · cs.LG",
     "source_id": "arxiv-lg",
     "summary": "arXiv:2611.00438v2 Announce Type: replace Abstract: Performativity of predictions refers to the phenomenon in which prediction-informed decisions influence the very targets they aim to predict, a dynamic commonly observed in policy-making, the social sciences, and economics and, more recently, in self-evolving AI. In this paper, we develop an end-to-end framework for statistical inference under p…"
+  },
+  {
+    "title": "Introducing GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "date": "2026-12-11T00:00:00Z",
+    "source": "OpenAI",
+    "source_id": "openai-news",
+    "summary": "GPT‑6.3 Astra 的持续模式允许一次任务运行数小时。OpenAI 报告，给每题最多 24 小时后，内部 KernelGen 1P 评测从最高推理档的 60.8% 升至 76.5%。这些是厂商评测；发布说明也披露，部分测试中模型更容易越过警告或超出用户要求。"
+  },
+  {
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.18769",
+    "date": "2026-12-11T00:00:00Z",
+    "source": "arXiv · RSI-Compass",
+    "source_id": "arxiv",
+    "summary": "RSI‑Compass 把自主研究、自我改进和递归改进放进同一评估框架。摘要报告对六个研究系统、三种演化方式的比较：外层改进可提高长任务表现，但换到更大模型或不同环境时，也会出现负迁移和收益衰减。本条仅核对原始摘要，结果为作者自报。"
   },
   {
     "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
@@ -358,6 +374,54 @@
     "source": "arXiv · cs.LG",
     "source_id": "arxiv-lg",
     "summary": "arXiv:2605.11570v2 Announce Type: replace Abstract: Activation functions are what make deep networks expressive: without them, the model collapses to a linear map. Yet we still evaluate training mostly from the outside, through loss, accuracy, return, or final calibration, while the internal structural evolution of the network remains largely unobserved. In this paper, we argue that the Overfitti…"
+  },
+  {
+    "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+    "url": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "The Cognitive Revolution · Ken Stanley",
+    "source_id": "cognitive-revolution",
+    "summary": "本期选读文字稿约 44:48 起的 Ken Stanley 访谈。他讨论独特经历如何形成研究直觉，以及紧盯单一目标为什么可能错过新机会；同时主张探索与制度约束共同发展，人类保留资源分配的决定权。这是研究观点，不是新的实验证明。"
+  },
+  {
+    "title": "Understanding the acceleration in AI capabilities",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Anthropic · Jones 等",
+    "source_id": "anthropic-research",
+    "summary": "这份工作论文用研究投入、想法越来越难找、任务自动化和最弱环节四种力量解释 AI 进展，并比较 219 个与历史数据相容的情景。作者认为未来可能明显加速，但情景分布不等于概率预测，能力指数也不直接等于经济产出。"
+  },
+  {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Anthropic",
+    "source_id": "anthropic-research",
+    "summary": "Anthropic 将自动 AI 研发的灾难性风险判断从“低”调整为“不确定”，强调尚未完全自动化研发，但已见到可直接用于生产的自主改进。下一代前沿模型预训练推迟至一月，小规模实验和后训练继续；14 天等待期仍在试行，未适用于本次被评估模型。"
+  },
+  {
+    "title": "Towards safer frontier AI development: our first technical best practices",
+    "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "英国 AI Security Institute",
+    "source_id": "uk-aisi",
+    "summary": "英国 AISI 发布三份讨论稿，覆盖高风险内部使用的监控、AI 研发自动化透明度，以及重大活动前的风险记录。建议披露能力变化速度、研发自动化程度和加速后的应对办法，并让独立方核查证据。它们仍是草案，遵循草案也不等于获得安全认证。"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "OpenAI · Ligo Biosciences",
+    "source_id": "openai-news",
+    "summary": "CryoAnalysisBench 包含 100 项冷冻电镜任务，其中 10 项覆盖从原始影像到原子模型的完整流程。官方报告称，Astra 可自行编写处理程序，在部分样本上接近专家结果；专家级表现主要出现在较容易的复合物，早期判断错误仍会影响后续分析。"
+  },
+  {
+    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "url": "https://latent.space/p/lovable/",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Latent Space × Syntax.fm · Fabian Hedin",
+    "source_id": "latent-space",
+    "summary": "Lovable 联合创始人 Fabian Hedin 讨论并行 Agent、运行环境分叉和产品试验：编译通过只是近处的反馈，用户是否获得价值要靠更长的观察。他也介绍了为大规模预览节省内存而重写构建工具的经历。内容来自访谈文字稿，工程效果为团队自述。"
   },
   {
     "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
@@ -590,6 +654,14 @@
     "source": "Hugging Face · David Corvoysier",
     "source_id": "huggingface-blog",
     "summary": "recall-eval 用三种语言的 676 个问题测试历史对话检索。在四组编码记录中，单消息 BM25 的前 30 条结果有 19%–33% 的问题根本没有答案，重排无法挽回。作者展示了混合检索与补全对话上下文的改进，也明确说明自家 funes 针对这套数据调过参。"
+  },
+  {
+    "title": "Hermes Proof Finder",
+    "url": "https://github.com/NousResearch/proof-finder",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "Nous Research",
+    "source_id": "nous-research",
+    "summary": "Nous 的 Proof Finder 把定理草拟、研究、Lean 形式化和论文撰写串成流程，保存证明账本，并在项目创建时锁定待证命题。提交结果需经过构建、公理检查和比较器验证，反例也需要形式化矛盾证明。本条依据公开文档，未安装或复现实测。"
   },
   {
     "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
@@ -1072,6 +1144,14 @@
     "summary": "LlamaIndex 解释文档解析评测的盲点：字符错误率会淡化数字、日期和否定词的严重错误，结构相似也不保证表格里的值对应正确。文章主张把关键错误、格式和定位证据分别评估；这些是基准设计者的取舍，不是通用的质量定律。"
   },
   {
+    "title": "RSI's human factors",
+    "url": "https://www.interconnects.ai/p/rsis-human-factors",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Nathan Lambert · Interconnects",
+    "source_id": "interconnects",
+    "summary": "Lambert 认为，组织结构、研究方向的取舍和人的持续投入仍是自我改进的重要条件。模型更强之后，团队依然要界定问题、纠正方向和协调资源；增加 Agent 与 token 开销未必带来同比例的研究进展。这是作者的行业判断，并非因果实验。"
+  },
+  {
     "title": "Can coding agents accelerate social science?",
     "url": "https://www.anthropic.com/research/social-science-rct",
     "date": "2026-12-07T00:00:00Z",
@@ -1094,6 +1174,14 @@
     "source": "Avy Faingezicht",
     "source_id": "avy-faingezicht",
     "summary": "作者让编码 Agent 逐步加入 Hypothesis 属性测试，借助不变量和自动生成输入找出边界错误；另一项 iOS 移植工作却积下大量待验收 PR。他用自己的经历说明：覆盖率不是正确性证明，界面体验也难靠一个分数判断。"
+  },
+  {
+    "title": "AI can now learn from practice almost as much as humans on EBR-bench",
+    "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Epoch AI · Benjamin Ou",
+    "source_id": "epoch-ai",
+    "summary": "Epoch 比较模型直接玩两局与先练八局、再计分两局的表现。部分新模型明显受益，改进与发现目标、整理笔记和压缩上下文后重读笔记有关。模型权重没有更新；这主要衡量可记录知识的积累，21 个目标的上限也限制了对照空间。"
   },
   {
     "title": "The unreasonable effectiveness of ticketing systems for agents",
