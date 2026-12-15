@@ -6,6 +6,126 @@
     <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>搜索成功了，模型却没读到结果</title>
+      <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一次搜索返回的内容太长，被悄悄换成了占位符。工具调用全都成功，Agent 却没看过证据就作答。LangChain 把这类现场做成 61 个测试任务，在相同的数据快照上对跑新旧版本，既查执行过程，也查系统里实际改了什么。
+为什么读：先给评测器一对答案。它要是连“工具坏了”和“结果没送到模型”都分不清，就还不能用来验收。
+原文发布：2026-12-14 · LangChain
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>LangChain</category>
+    </item>
+    <item>
+      <title>再跑一次就成功，功劳该算给补丁吗？</title>
+      <link>https://arxiv.org/abs/2612.17171</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.17171</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>ASSAY 把同一任务的成功和失败轨迹排在一起，找到走向不同的那一步。从相同状态出发，一路启用补丁，一路保留原样。初筛通过后，还要换一批提修改建议时没见过的状态，重复做配对测试。
+为什么读：适合排查时好时坏的故障。先确认环境能恢复到同一现场，否则两次运行的差异仍可能来自环境。
+原文发布：2026-12-10 · arXiv · ASSAY
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>arXiv · ASSAY</category>
+    </item>
+    <item>
+      <title>搜索答错了，先查哪一层？</title>
+      <link>https://arxiv.org/abs/2612.15230</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15230</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>SearchEvo 把检索工具、证据记忆、循环控制和研究计划分开，从底层开始找最早出问题的地方，每轮只改一层。沙箱、网关和评分器保持不变。若基础设施出了故障，这轮结果作废，修好环境再测。
+为什么读：看它如何区分“这次修改没用”和“这次实验根本没测准”，避免让后续优化沿着错误反馈继续跑。
+原文发布：2026-12-09 · arXiv · SearchEvo
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>arXiv · SearchEvo</category>
+    </item>
+    <item>
+      <title>连做 12 次摘要，任务一步也没往前走</title>
+      <link>https://github.com/OpenHands/software-agent-sdk/pull/7376</link>
+      <guid isPermaLink="true">https://github.com/OpenHands/software-agent-sdk/pull/7376</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenHands 的复现里，压缩器反复改写上一份摘要，耗光了 12 轮预算。补丁让它认出“只剩摘要”的状态，交回原有的重置流程。用同一组脚本重跑，压缩只发生两次，Agent 终于给出了第二次回复。
+为什么读：把“会话最终完成”写进回归测试，只检查摘要有没有生成就会漏掉这个死循环。
+原文发布：2026-12-07 · OpenHands SDK
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>OpenHands SDK</category>
+    </item>
+    <item>
+      <title>两轮请求用了同一个 ID，旧错误算到了新调用头上</title>
+      <link>https://github.com/OpenHands/software-agent-sdk/pull/7540</link>
+      <guid isPermaLink="true">https://github.com/OpenHands/software-agent-sdk/pull/7540</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>上游服务可能重复使用响应编号。OpenHands 过去据此给工具调用分组，独立的两轮有时会被合并。修复后，每次尝试都有独立的内部编号，工具结果优先按具体动作匹配，发给上游的编号仍然保留。
+为什么读：调试前先重载一次会话，检查每个结果能否对回原来的动作。归因错了，后面的自动改错也会跟着错。
+原文发布：2026-12-13 · OpenHands SDK
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>OpenHands SDK</category>
+    </item>
+    <item>
+      <title>用户临时改口，压缩后的第一轮就得听见</title>
+      <link>https://github.com/openai/codex/pull/66531</link>
+      <guid isPermaLink="true">https://github.com/openai/codex/pull/66531</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Codex 自动压缩上下文时，用户补充的要求可能已进队列，下一次模型请求却没带上。修复在压缩完成后检查队列。测试也跟着收紧，要求这条消息在压缩后的第一次请求中恰好出现一次。
+为什么读：旧测试只要后来某次收到消息就能通过。对会执行动作的 Agent，晚一轮可能已经做错了事。
+原文发布：2026-12-09 · OpenAI · Codex
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>OpenAI · Codex</category>
+    </item>
+    <item>
+      <title>线上踩过的坑，怎么进下一次代码评审？</title>
+      <link>https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Expedia 按故障类型建小数据集，把开发样本和验收样本分开。同一套检查跑在本地、合并前和线上抽样里。低分轨迹先由人确认，再进入开发集。每次评测还记下代码、模型和提示词版本。
+为什么读：可以照着检查自己的发布流程。线上报警和合并前测试如果连打分口径都不同，很难知道修复有没有生效。
+原文发布：2026-12-11 · Expedia Group · LangChain
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>Expedia Group · LangChain</category>
+    </item>
+    <item>
+      <title>主任务回了消息，后台工作还没做完</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-python/pull/1620</link>
+      <guid isPermaLink="true">https://github.com/anthropics/claude-agent-sdk-python/pull/1620</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>应用拿到首条结果就断开连接，后台子 Agent 可能被一起停掉，持续集成却显示运行正常。Claude Agent SDK 新增了默认关闭的等待选项，开启后可以继续接收后续结果。作者的测试也显示，这个选项不能保住所有后台命令。
+为什么读：把收到首条回复、子任务完成和进程退出分开记录，才能判断哪一个信号足以向用户报完成。
+原文发布：2026-12-09 · Anthropic · Claude Agent SDK
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>Anthropic · Claude Agent SDK</category>
+    </item>
+    <item>
+      <title>把工具输出截短，下一轮却少了一个工具</title>
+      <link>https://github.com/pydantic/pydantic-ai/pull/15462</link>
+      <guid isPermaLink="true">https://github.com/pydantic/pydantic-ai/pull/15462</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Pydantic AI 缩短长结果时重建了返回对象，保留了内容和元数据，却漏掉这次调用刚开放的工具。补丁补回这个字段，并分别走了一遍截断和写入文件两条路径，核对可用工具列表。
+为什么读：这是个很小的回归测试。除了看省了多少上下文，还可以直接断言下一轮有哪些动作可选。
+原文发布：2026-12-01 · Pydantic AI
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>Pydantic AI</category>
+    </item>
+    <item>
+      <title>修好的题和改坏的题，分两栏算</title>
+      <link>https://arxiv.org/abs/2611.33757</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.33757</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 DeepSWE 的配对运行中，Self-Harness 让 13.3% 的样例由错转对，也让 13.0% 由对转错。TransHarness 在别的任务上回放干预规则，筛掉到处都会触发的规则。它修回的比例相近，回退比例降到了 9.7%。
+为什么读：直接看表 3。两版修好的样例差不多，最后拉开差距的是谁更少打扰原本能做对的任务。
+原文发布：2026-11-25 · arXiv · TransHarness
+本期：RSI 十条｜修好一个错，别再改坏三个
+关键词：Harness、失败回放、回归测试、上下文压缩</description>
+      <category>arXiv · TransHarness</category>
+    </item>
+    <item>
       <title>DeepSeek 的新版本，把等待工具的时间也算进改进</title>
       <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
       <guid isPermaLink="true">https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</guid>

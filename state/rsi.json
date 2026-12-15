@@ -1,5 +1,13 @@
 [
   {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "date": "2026-12-14T12:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+  },
+  {
     "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
     "url": "https://arxiv.org/abs/2612.18915",
     "date": "2026-12-14T05:00:00Z",
@@ -128,12 +136,28 @@
     "summary": "arXiv:2610.35595v3 Announce Type: replace Abstract: LLMs now prove hard theorems in Lean. Can they also design algorithms and prove their correctness and efficiency? LLM-guided design of optimisation heuristics (such as AlphaEvolve) is purely empirical. Automated theorem provers with LLMs prove given statements. So far, there has been little evidence that LLMs can do both: design an algorithm and…"
   },
   {
+    "title": "How we rebuilt LangSmith Chat into a persistent agent",
+    "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "LangChain",
+    "source_id": "langchain",
+    "summary": "一次搜索返回的内容太长，被悄悄换成了占位符。工具调用全都成功，Agent 却没看过证据就作答。LangChain 把这类现场做成 61 个测试任务，在相同的数据快照上对跑新旧版本，既查执行过程，也查系统里实际改了什么。"
+  },
+  {
     "title": "DeepSeek-V4.1-Flash-1214",
     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "date": "2026-12-14T00:00:00Z",
     "source": "DeepSeek",
     "source_id": "deepseek",
     "summary": "DeepSeek 开放 V4.1‑Flash‑1214 权重。官方模型卡报告，输出长度相近时，并行工具调用减少了往返和等待；代码与科研任务也有提升。代码评测使用 Claude Code 框架，部分电脑操作分数来自不同测试子集，不能把整张表直接当成同条件排名。"
+  },
+  {
+    "title": "fix(sdk): distinguish model attempts when providers reuse response IDs",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/7540",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "OpenHands SDK",
+    "source_id": "openhands-sdk",
+    "summary": "上游服务可能重复使用响应编号。OpenHands 过去据此给工具调用分组，独立的两轮有时会被合并。修复后，每次尝试都有独立的内部编号，工具结果优先按具体动作匹配，发给上游的编号仍然保留。"
   },
   {
     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
@@ -216,6 +240,14 @@
     "summary": "arXiv:2611.00438v2 Announce Type: replace Abstract: Performativity of predictions refers to the phenomenon in which prediction-informed decisions influence the very targets they aim to predict, a dynamic commonly observed in policy-making, the social sciences, and economics and, more recently, in self-evolving AI. In this paper, we develop an end-to-end framework for statistical inference under p…"
   },
   {
+    "title": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group",
+    "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+    "date": "2026-12-11T00:00:00Z",
+    "source": "Expedia Group · LangChain",
+    "source_id": "langchain",
+    "summary": "Expedia 按故障类型建小数据集，把开发样本和验收样本分开。同一套检查跑在本地、合并前和线上抽样里。低分轨迹先由人确认，再进入开发集。每次评测还记下代码、模型和提示词版本。"
+  },
+  {
     "title": "Introducing GPT-6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
     "date": "2026-12-11T00:00:00Z",
@@ -262,14 +294,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.15249v1 Announce Type: new Abstract: Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits tha…"
-  },
-  {
-    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-    "url": "https://arxiv.org/abs/2612.15230",
-    "date": "2026-12-10T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.15230v1 Announce Type: new Abstract: A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verific…"
   },
   {
     "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
@@ -422,6 +446,14 @@
     "source": "Latent Space × Syntax.fm · Fabian Hedin",
     "source_id": "latent-space",
     "summary": "Lovable 联合创始人 Fabian Hedin 讨论并行 Agent、运行环境分叉和产品试验：编译通过只是近处的反馈，用户是否获得价值要靠更长的观察。他也介绍了为大规模预览节省内存而重写构建工具的经历。内容来自访谈文字稿，工程效果为团队自述。"
+  },
+  {
+    "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+    "url": "https://arxiv.org/abs/2612.17171",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "arXiv · ASSAY",
+    "source_id": "arxiv",
+    "summary": "ASSAY 把同一任务的成功和失败轨迹排在一起，找到走向不同的那一步。从相同状态出发，一路启用补丁，一路保留原样。初筛通过后，还要换一批提修改建议时没见过的状态，重复做配对测试。"
   },
   {
     "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
@@ -656,6 +688,22 @@
     "summary": "recall-eval 用三种语言的 676 个问题测试历史对话检索。在四组编码记录中，单消息 BM25 的前 30 条结果有 19%–33% 的问题根本没有答案，重排无法挽回。作者展示了混合检索与补全对话上下文的改进，也明确说明自家 funes 针对这套数据调过参。"
   },
   {
+    "title": "Send queued steers in the first request after auto-compaction",
+    "url": "https://github.com/openai/codex/pull/66531",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "OpenAI · Codex",
+    "source_id": "openai-codex",
+    "summary": "Codex 自动压缩上下文时，用户补充的要求可能已进队列，下一次模型请求却没带上。修复在压缩完成后检查队列。测试也跟着收紧，要求这条消息在压缩后的第一次请求中恰好出现一次。"
+  },
+  {
+    "title": "feat(client): let receive_response() wait for background sub-agents (opt-in), and warn when the SDK stops a running CLI",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/pull/1620",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "Anthropic · Claude Agent SDK",
+    "source_id": "claude-agent-sdk",
+    "summary": "应用拿到首条结果就断开连接，后台子 Agent 可能被一起停掉，持续集成却显示运行正常。Claude Agent SDK 新增了默认关闭的等待选项，开启后可以继续接收后续结果。作者的测试也显示，这个选项不能保住所有后台命令。"
+  },
+  {
     "title": "Hermes Proof Finder",
     "url": "https://github.com/NousResearch/proof-finder",
     "date": "2026-12-09T00:00:00Z",
@@ -678,6 +726,14 @@
     "source": "ICML 2026 程序委员会",
     "source_id": "icml",
     "summary": "ICML 在同意宽松政策的论文中随机抽出一成，改用禁用模型的审稿政策。两组评分和录用结果几乎没有差别，宽松组评语略长；事后问卷同时发现两种政策都存在违规使用。这测量的是政策效果，不能据此断言模型审稿与人类等效。"
+  },
+  {
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.15230",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "arXiv · SearchEvo",
+    "source_id": "arxiv",
+    "summary": "SearchEvo 把检索工具、证据记忆、循环控制和研究计划分开，从底层开始找最早出问题的地方，每轮只改一层。沙箱、网关和评分器保持不变。若基础设施出了故障，这轮结果作废，修好环境再测。"
   },
   {
     "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
@@ -1166,6 +1222,14 @@
     "source": "Latent Space · Multiply Labs",
     "source_id": "latent-space",
     "summary": "Multiply Labs 创始人谈个性化细胞治疗的制造：大量操作可以确定性编程，学习主要补复杂操作的长尾。访谈比较视频示范与遥操作的数据取舍，也区分制造成本降低和患者实际支付价格；效果与前景来自受访者陈述。"
+  },
+  {
+    "title": "fix(condenser): stop repeating summary-only condensation",
+    "url": "https://github.com/OpenHands/software-agent-sdk/pull/7376",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "OpenHands SDK",
+    "source_id": "openhands-sdk",
+    "summary": "OpenHands 的复现里，压缩器反复改写上一份摘要，耗光了 12 轮预算。补丁让它认出“只剩摘要”的状态，交回原有的重置流程。用同一组脚本重跑，压缩只发生两次，Agent 终于给出了第二次回复。"
   },
   {
     "title": "Give Your Coding Agents Something to Check Themselves",
@@ -2224,6 +2288,14 @@
     "summary": "DeepMind 的 Melvin Johnson 和 Omar Sanseviero 谈后训练：代码正确之外，还要评价是否适合合并；产品运行框架的改动、内部使用反馈，也会回到训练过程。内容是团队访谈，未提供可独立复核的完整实验。"
   },
   {
+    "title": "Keep `ToolReturn.tools` when `ToolOutputLimits` reduces a result",
+    "url": "https://github.com/pydantic/pydantic-ai/pull/15462",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "Pydantic AI",
+    "source_id": "pydantic-ai",
+    "summary": "Pydantic AI 缩短长结果时重建了返回对象，保留了内容和元数据，却漏掉这次调用刚开放的工具。补丁补回这个字段，并分别走了一遍截断和写入文件两条路径，核对可用工具列表。"
+  },
+  {
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
     "date": "2026-12-01T00:00:00Z",
@@ -2862,6 +2934,14 @@
     "source": "arXiv",
     "source_id": "arxiv-ai",
     "summary": "RoboEvo² 用机器人策略的失败引导代码智能体寻找补救方案，再把验证通过的轨迹用于策略训练，交替改进执行框架和底层策略。作者报告了仿真与真机实验；代码和模型尚待发布。"
+  },
+  {
+    "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+    "url": "https://arxiv.org/abs/2611.33757",
+    "date": "2026-11-25T00:00:00Z",
+    "source": "arXiv · TransHarness",
+    "source_id": "arxiv",
+    "summary": "在 DeepSWE 的配对运行中，Self-Harness 让 13.3% 的样例由错转对，也让 13.0% 由对转错。TransHarness 在别的任务上回放干预规则，筛掉到处都会触发的规则。它修回的比例相近，回退比例降到了 9.7%。"
   },
   {
     "title": "Where scientists draw the line on AI agents",
