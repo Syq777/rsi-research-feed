@@ -1,14 +1,15 @@
 {
   "date": "2026-12-15",
-  "status": "in_progress",
-  "stage": "edited",
+  "status": "completed",
+  "stage": "published",
   "objective": "12月15日RSI每日精选及RSS上线核验",
   "completed": [
     "已同步main，检查所有已有期刊，近7天实际3期30条。工程9、科研6、方法5、安全4、观点和产业各3。12月2日已做月度全目录审计。",
     "12月15日全池194项。185个动态入口中158个可解析、19个需浏览器、7个受阻、1个部分付费，另有9个未配置。",
     "已核读 SearchEvo、PESTO、RGSP、EvidenceQuest 和 Self-Awareness 摘要，并补查 OpenAI、AISI、Ai2、LlamaIndex、METR、中文播客等。用户澄清优先研究 RSI harness 的系统纠错、跨模型稳定性与工程设计。保留候选，重新按该方向比较。",
     "列表初筛11848个链接，1237个标题命中。跨来源去重比较46篇，22篇按列表或预览排除，16篇读原文或补丁、8篇读摘要。入选两篇工程复盘、五个合并的 PR 和三篇论文。",
-    "已生成12月15日《RSI 十条｜修好一个错，别再改坏三个》和四个关键词，工程实践7篇、论文3篇。35项测试通过，update.py 的7个订阅端点成功，首页、期刊和 RSS 本地一致，来源 CSV 共270项。"
+    "已生成12月15日《RSI 十条｜修好一个错，别再改坏三个》和四个关键词，工程实践7篇、论文3篇。35项测试通过，update.py 的7个订阅端点成功，首页、期刊和 RSS 本地一致，来源 CSV 共270项。",
+    "提交 caaf910 对应 Actions 的 build 和 deploy 成功。check_daily --live 核实首页、当期和 RSS 同一十条。另行 GET 检查中文概要、理由、关键词、隶书样式、12月14日往期、来源 HTML 和 CSV 的270项。"
   ],
   "evidence": [
     "research/source-audits/2026-12-02-rsi.json",
@@ -23,5 +24,18 @@
     "public/sources.csv",
     "public/sources.html"
   ],
-  "next": "推送 main，跟进对应 Pages 部署并核验线上内容"
+  "next": "按下次上海日期重新轮询全池，继续从故障现场、配对回放、跨模型复测中寻找工程证据。",
+  "completed_at": "2026-12-15T00:51:43.459430+00:00",
+  "publication": {
+    "commit": "caaf9108dd22b17501a57d8f130f50791f9b4b74",
+    "workflow_run_id": 49432825500,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/49432825500",
+    "conclusion": "success",
+    "site_url": "https://syq777.github.io/rsi-research-feed/",
+    "live_check": {
+      "date": "2026-12-15",
+      "items": 10,
+      "verified": "live"
+    }
+  }
 }
