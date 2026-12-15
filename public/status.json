@@ -27,7 +27,7 @@
     "id": "metr",
     "name": "METR",
     "status": "ok",
-    "detail": "匹配 52 条，过滤 60 条，无效 0 条"
+    "detail": "匹配 52 条，过滤 61 条，无效 0 条"
   },
   {
     "id": "interconnects",
@@ -39,7 +39,7 @@
     "id": "openai-news",
     "name": "OpenAI News",
     "status": "ok",
-    "detail": "匹配 8 条，过滤 1458 条，无效 0 条"
+    "detail": "匹配 8 条，过滤 1462 条，无效 0 条"
   },
   {
     "id": "arxiv-ma",
