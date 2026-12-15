@@ -47,6 +47,20 @@ class SourcePollingTests(unittest.TestCase):
             review['poll_sha256']=p.fingerprint(poll)
             poll['results'].pop();path.write_text(json.dumps(poll))
             with self.assertRaisesRegex(ValueError,'incomplete'):p.validate_coverage(root,'test',DAY,review)
+    def test_later_source_joins_next_poll_without_invalidating_prior_review(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry = self.registry(root)
+            _, poll = p.run_poll(root, 'test', DAY, fetch=self.fetch)
+            registry['sources'].append(dict(id='later', name='Later', mode='html',
+                url='https://later.example/', poll_url='https://later.example/', active_from='2026-11-27'))
+            (root / 'sources/test.json').write_text(json.dumps(registry))
+            self.assertEqual(p.fingerprint(p.load_registry(root, 'test', DAY)), poll['registry_sha256'])
+            _, new = p.run_poll(root, 'test', date(2026,11,27), fetch=self.fetch)
+            self.assertIn('later', new['expected_ids'])
+            self.assertNotIn('later', poll['expected_ids'])
+            self.assertNotEqual(poll['registry_sha256'], new['registry_sha256'])
+
     def test_feed_parser_and_empty_html_are_not_equated(self):
         source={'id':'feed','name':'Lab','url':'https://lab.example/','poll_url':'https://lab.example/rss','mode':'feed'}
         xml=b'<rss><channel><item><title>Research update</title><link>https://lab.example/new</link><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate></item></channel></rss>'

@@ -11,5 +11,7 @@
     <outline type="rss" text="METR" title="METR" xmlUrl="https://metr.org/feed.xml" htmlUrl="https://metr.org/blog/" />
     <outline type="rss" text="Interconnects" title="Interconnects" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai/" />
     <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" />
+    <outline type="rss" text="arXiv · cs.MA" title="arXiv · cs.MA" xmlUrl="https://rss.arxiv.org/rss/cs.MA" htmlUrl="https://arxiv.org/list/cs.MA/recent" />
+    <outline type="rss" text="arXiv · cs.SE" title="arXiv · cs.SE" xmlUrl="https://rss.arxiv.org/rss/cs.SE" htmlUrl="https://arxiv.org/list/cs.SE/recent" />
   </body>
 </opml>

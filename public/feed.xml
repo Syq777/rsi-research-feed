@@ -3,7 +3,7 @@
   <channel>
     <title>RSI 十条</title>
     <link>https://syq777.github.io/rsi-research-feed/</link>
-    <description>从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。</description>
+    <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
       <title>搜索成功了，模型却没读到结果</title>

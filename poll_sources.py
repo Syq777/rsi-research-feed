@@ -37,8 +37,12 @@ class Listing(HTMLParser):
 
 def fingerprint(obj):return hashlib.sha256(json_text(obj).encode()).hexdigest()
 
-def load_registry(root,topic):
+def load_registry(root,topic,as_of=None):
     obj=json.loads((Path(root)/'sources'/f'{topic}.json').read_text())
+    # A later source addition must not invalidate an already published poll.
+    if as_of is not None:
+        obj['sources'] = [s for s in obj['sources'] if not s.get('active_from')
+                          or date.fromisoformat(s['active_from']) <= as_of]
     ids=[r['id'] for r in obj['sources']]
     if len(ids)!=len(set(ids)):raise ValueError('duplicate source IDs')
     for d in obj['domains']:
@@ -89,7 +93,7 @@ def inspect_source(source,fetch=fetch_url):
         return {**row,'status':'error','detail':f'{type(exc).__name__}: {str(exc)[:180]}'}
 
 def run_poll(root,topic,day,audit_all=False,fetch=fetch_url):
-    root=Path(root);registry=load_registry(root,topic)
+    root=Path(root);registry=load_registry(root,topic,day)
     targets=[r for r in registry['sources'] if audit_all or r['mode'] in ('html','feed','manual')]
     with ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(lambda row:inspect_source(row,fetch),targets))
     obj={'topic':topic,'date':day.isoformat(),'registry_sha256':fingerprint(registry),'scope':'all_entries' if audit_all else 'daily_sources','finished_at':datetime.now(timezone.utc).isoformat(),'expected_ids':[r['id'] for r in targets],'results':results}
@@ -102,7 +106,7 @@ def run_poll(root,topic,day,audit_all=False,fetch=fetch_url):
     return path,obj
 
 def validate_coverage(root,topic,day,review):
-    registry=load_registry(root,topic)
+    registry=load_registry(root,topic,day)
     path=Path(root)/'research'/'polls'/f'{day.isoformat()}-{topic}.json'
     poll=json.loads(path.read_text())
     active={r['id'] for r in registry['sources'] if r['mode'] in ('html','feed','manual')}

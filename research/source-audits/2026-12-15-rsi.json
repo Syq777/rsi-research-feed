@@ -1,0 +1,1792 @@
+{
+  "topic": "rsi",
+  "date": "2026-12-15",
+  "scope": "supplemental_sources",
+  "note": "当期发布后另查的六个研究入口。次日纳入全池轮询，保留原期轮询与选稿记录。",
+  "results": [
+    {
+      "source_id": "s-d9cfe2b81d1e",
+      "name": "Sakana AI · Publications",
+      "requested_url": "https://pub.sakana.ai/",
+      "checked_at": "2026-12-15T14:14:55.852111+00:00",
+      "links": [
+        {
+          "title": "AutoSim: Agents that write simulators from data An agentic system that writes numerical simulation programs as source code and refines them against data, providing an interpretable and automatic way to model data.",
+          "url": "https://pub.sakana.ai/autosim/"
+        },
+        {
+          "title": "Automated Discovery of Faster Algorithms for Least Squares A framework that uses LLM-guided evolution to discover least-squares algorithms tailored to a family of problems, up to 2× faster than optimized baselines.",
+          "url": "https://pub.sakana.ai/auto-disco-ls/"
+        },
+        {
+          "title": "HilbNets: A Missing Framework for Geometric Deep Learning A convolutional framework for function-valued signals on graphs and manifolds, with convergence and transferability guarantees, that recovers graph, sheaf and gauge-equivariant networks as special cases.",
+          "url": "https://pub.sakana.ai/hilbnets/"
+        },
+        {
+          "title": "From Continuous Thought to Continuous Memory Two extensions to the Continuous Thought Machine: self-organising short- and long-term memory in the Continuous Memory Machine, and synchronization-driven fast weights in the Plastic CTM.",
+          "url": "https://pub.sakana.ai/cmm/"
+        },
+        {
+          "title": "JFinBench: A Continuously Refreshable Japanese Financial Benchmark A Japanese financial benchmark built from the 2026 editions of six certification exams with a human-in-the-loop agentic pipeline, with a leaderboard of 12 LLMs evaluated with and without tools.",
+          "url": "https://pub.sakana.ai/jfinbench/"
+        },
+        {
+          "title": "CoffeeBench: Can LLM agents run a firm honestly in a multi-agent economy? Six autonomous LLM coding agents run a coffee supply chain for 90 simulated days. How well do they run a firm, and how honestly, when given a KPI target? (NeurIPS 2026, Datasets and Benchmarks Track)",
+          "url": "https://pub.sakana.ai/coffeebench/"
+        },
+        {
+          "title": "QD-Rec: Open-Ended Evolution of Recommendations A quality-diversity method that searches over the reasons for recommending items from a fixed pool, building a diverse, high-quality archive of item-hypothesis pairs.",
+          "url": "https://pub.sakana.ai/qd-rec/"
+        },
+        {
+          "title": "The Agentic Scientist A framework that orchestrates coding agents through the full research loop, from ideation and experiments to ablations and a written paper.",
+          "url": "https://pub.sakana.ai/agentic-scientist/"
+        },
+        {
+          "title": "MASS: Multi-Agent Self-Supervision Recursive self-improvement through collective intelligence.",
+          "url": "https://pub.sakana.ai/mass/"
+        },
+        {
+          "title": "SAIL: Refining Robot Trajectories with Test-Time Scaling Test-Time Scaling through Iterative Refinement for VLMs as Robot Trajectory Generators",
+          "url": "https://pub.sakana.ai/sail/"
+        },
+        {
+          "title": "Augmented Lagrangian Predictive Coding PC-ALM trains residual MLPs up to 1000 layers, nearly matching backprop's performance despite using only layer-local dynamics.",
+          "url": "https://pub.sakana.ai/pc-alm/"
+        },
+        {
+          "title": "Percept-Lens A framework that exposes AI-generated image detector failures under distribution shift, together with a new detector that recovers a strong real-versus-generated signal from frozen visual features.",
+          "url": "https://pub.sakana.ai/percept-lens/"
+        },
+        {
+          "title": "Dream-Cubed A large-scale dataset and family of block-level diffusion models that generate editable, playable Minecraft worlds, with inpainting and outpainting as a free byproduct of masked diffusion.",
+          "url": "https://pub.sakana.ai/dream-cubed/"
+        },
+        {
+          "title": "UnMaskFork Test-time scaling where multiple masked diffusion LMs collaboratively unmask an answer, guided by MCTS.",
+          "url": "https://pub.sakana.ai/umf/"
+        },
+        {
+          "title": "The AI Picbreeder Experiment: In Search of Automatic Open-Endedness We replace Picbreeder's human users with AI (large Vision-Language Models), and ask which ingredients let AI search open-endedly the way people do.",
+          "url": "https://pub.sakana.ai/picbreeder-vlm/"
+        },
+        {
+          "title": "Digital Ecosystems Watch digital species compete, cooperate, and evolve in real time.",
+          "url": "https://pub.sakana.ai/digital-ecosystem/"
+        },
+        {
+          "title": "Doc-to-LoRA and Text-to-LoRA Hypernetworks that generate LoRA adapters from documents or text descriptions.",
+          "url": "https://pub.sakana.ai/doc-to-lora/"
+        },
+        {
+          "title": "Digital Red Queen LLMs evolve assembly programs that battle for control of a virtual machine.",
+          "url": "https://pub.sakana.ai/drq/"
+        },
+        {
+          "title": "DroPE Extending LLM context windows by dropping positional embeddings after pretraining.",
+          "url": "https://pub.sakana.ai/DroPE/"
+        },
+        {
+          "title": "RePo: Context Re-Positioning A lightweight module that assigns semantically-informed positions to tokens, enabling better attention on noisy contexts and long sequences.",
+          "url": "https://pub.sakana.ai/repo/"
+        },
+        {
+          "title": "Petri Dish NCA Multiple neural cellular automata species compete and adapt in a shared environment.",
+          "url": "https://pub.sakana.ai/pdnca/"
+        },
+        {
+          "title": "Sudoku vs GPT-5 Why Sudoku variants remain a grand challenge in AI reasoning.",
+          "url": "https://pub.sakana.ai/sudoku-gpt5/"
+        },
+        {
+          "title": "Continuous Thought Machines Neural networks that use timing and synchronisation as a representation for thought.",
+          "url": "https://pub.sakana.ai/ctm/"
+        },
+        {
+          "title": "Sudoku-Bench A benchmark testing creative reasoning through Sudoku variants with invented rules.",
+          "url": "https://pub.sakana.ai/sudoku/"
+        },
+        {
+          "title": "TinySwallow A small Japanese language model that runs entirely in the browser.",
+          "url": "https://pub.sakana.ai/tinyswallow/"
+        },
+        {
+          "title": "ASAL Foundation models automatically discover diverse artificial life simulations.",
+          "url": "https://pub.sakana.ai/asal/"
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://pub.sakana.ai/",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "49b551a246f7750b165aa1d8cfc91850459ff06041a6b7d9ba77d6dec34698cb",
+      "page_title": "Publications — Sakana AI",
+      "visible_chars": 4179,
+      "status": "readable",
+      "detail": "公开页面可读，提取 26 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-9dea7a1dbf43",
+      "name": "Harness-RSI · 研究索引",
+      "requested_url": "https://github.com/zgcagi/Harness-RSI",
+      "checked_at": "2026-12-15T14:16:01.932090+00:00",
+      "links": [
+        {
+          "title": "Contributing",
+          "url": "https://github.com/zgcagi/Harness-RSI"
+        },
+        {
+          "title": "GitHub Repository hosting, code review, and collaboration",
+          "url": "https://github.com/platform"
+        },
+        {
+          "title": "Copilot AI coding agent for tasks, projects, and automated work",
+          "url": "https://github.com/features/copilot"
+        },
+        {
+          "title": "Actions CI/CD and automation",
+          "url": "https://github.com/features/actions"
+        },
+        {
+          "title": "Code Quality Quality analysis, fixes, and enforcement",
+          "url": "https://github.com/features/code-quality"
+        },
+        {
+          "title": "Codespaces Cloud development environments",
+          "url": "https://github.com/features/codespaces"
+        },
+        {
+          "title": "Code Security Vulnerability detection and remediation",
+          "url": "https://github.com/security/advanced-security/code-security"
+        },
+        {
+          "title": "Secret Protection Secret scanning and leak prevention",
+          "url": "https://github.com/security/advanced-security/secret-protection"
+        },
+        {
+          "title": "All Features",
+          "url": "https://github.com/features"
+        },
+        {
+          "title": "Documentation",
+          "url": "https://docs.github.com/en"
+        },
+        {
+          "title": "Certifications",
+          "url": "https://learn.github.com/credentials"
+        },
+        {
+          "title": "Build with Copilot",
+          "url": "https://github.com/features/ai"
+        },
+        {
+          "title": "Customize Copilot",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview"
+        },
+        {
+          "title": "Integrations",
+          "url": "https://github.com/marketplace"
+        },
+        {
+          "title": "Trending repos",
+          "url": "https://github.com/trending"
+        },
+        {
+          "title": "GitHub Sponsors",
+          "url": "https://github.com/open-source/sponsors"
+        },
+        {
+          "title": "Developer articles",
+          "url": "https://github.com/resources/articles"
+        },
+        {
+          "title": "Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
+          "url": "https://github.blog/changelog/"
+        },
+        {
+          "title": "Enterprises",
+          "url": "https://github.com/enterprise"
+        },
+        {
+          "title": "Small and medium teams",
+          "url": "https://github.com/team"
+        },
+        {
+          "title": "Nonprofits",
+          "url": "https://github.com/solutions/industry/nonprofits"
+        },
+        {
+          "title": "Healthcare",
+          "url": "https://github.com/solutions/industry/healthcare"
+        },
+        {
+          "title": "Financial services",
+          "url": "https://github.com/solutions/industry/financial-services"
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://github.com/solutions/industry/manufacturing"
+        },
+        {
+          "title": "Government",
+          "url": "https://github.com/solutions/industry/government"
+        },
+        {
+          "title": "See all industries",
+          "url": "https://github.com/solutions/industry"
+        },
+        {
+          "title": "Why GitHub",
+          "url": "https://github.com/why-github"
+        },
+        {
+          "title": "Customer Stories",
+          "url": "https://github.com/customer-stories"
+        },
+        {
+          "title": "Business insights",
+          "url": "https://github.com/solutions/executive-insights"
+        },
+        {
+          "title": "Trust Center",
+          "url": "https://github.com/trust-center"
+        },
+        {
+          "title": "GitHub Advanced Security Enterprise-grade code security",
+          "url": "https://github.com/security/advanced-security"
+        },
+        {
+          "title": "Copilot for business Enterprise-grade AI features",
+          "url": "https://github.com/features/copilot/copilot-business"
+        },
+        {
+          "title": "Premium Support Enterprise-grade 24/7 support",
+          "url": "https://github.com/enterprise/premium-support"
+        },
+        {
+          "title": "Resource center",
+          "url": "https://github.com/resources"
+        },
+        {
+          "title": "Events & webinars",
+          "url": "https://github.com/resources/events"
+        },
+        {
+          "title": "Community Forum",
+          "url": "https://github.com/orgs/community/discussions"
+        },
+        {
+          "title": "Customer support",
+          "url": "https://help.github.com/"
+        },
+        {
+          "title": "GitHub Status",
+          "url": "https://www.githubstatus.com/"
+        },
+        {
+          "title": "GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub.",
+          "url": "https://githubuniverse.com/"
+        },
+        {
+          "title": "Pull requests 1 ( 1 )",
+          "url": "https://github.com/zgcagi/Harness-RSI/pulls"
+        },
+        {
+          "title": "Security and quality",
+          "url": "https://github.com/zgcagi/Harness-RSI/security"
+        },
+        {
+          "title": "Star 459 ( 459 )",
+          "url": "https://github.com/login?return_to=%2Fzgcagi%2FHarness-RSI"
+        },
+        {
+          "title": "zgcagi.github.io/Harness-RSI/",
+          "url": "https://zgcagi.github.io/Harness-RSI/"
+        },
+        {
+          "title": "agent-evaluation",
+          "url": "https://github.com/topics/agent-evaluation"
+        },
+        {
+          "title": "agent-harness",
+          "url": "https://github.com/topics/agent-harness"
+        },
+        {
+          "title": "agent-memory",
+          "url": "https://github.com/topics/agent-memory"
+        },
+        {
+          "title": "agent-skills",
+          "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "title": "awesome-list",
+          "url": "https://github.com/topics/awesome-list"
+        },
+        {
+          "title": "llm-agents",
+          "url": "https://github.com/topics/llm-agents"
+        },
+        {
+          "title": "paper-list",
+          "url": "https://github.com/topics/paper-list"
+        },
+        {
+          "title": "prompt-optimization",
+          "url": "https://github.com/topics/prompt-optimization"
+        },
+        {
+          "title": "recursive-self-improvement",
+          "url": "https://github.com/topics/recursive-self-improvement"
+        },
+        {
+          "title": "self-evolving-agents",
+          "url": "https://github.com/topics/self-evolving-agents"
+        },
+        {
+          "title": "Custom properties",
+          "url": "https://github.com/zgcagi/Harness-RSI/custom-properties"
+        },
+        {
+          "title": "Report repository",
+          "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fzgcagi%2FHarness-RSI&report=zgcagi+%28user%29"
+        },
+        {
+          "title": "49 Commits",
+          "url": "https://github.com/zgcagi/Harness-RSI/commits/main/"
+        },
+        {
+          "title": ".gitignore",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/.gitignore"
+        },
+        {
+          "title": "CONTRIBUTING.md",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "title": "README_zh.md",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/README_zh.md"
+        },
+        {
+          "title": "index.html",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/index.html"
+        },
+        {
+          "title": "Harness Self-Evolution: Theory, Algorithms, Evaluation, Applications, and Impact",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/paper/harness-self-evolution.pdf"
+        },
+        {
+          "title": "Self-Evolving Agent Harness",
+          "url": "https://arxiv.org/pdf/2610.18813"
+        },
+        {
+          "title": "Short paper · 18 pages",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/paper/self-evolving-agent-harness.pdf"
+        },
+        {
+          "title": "taxonomy data",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/data/taxonomy.json"
+        },
+        {
+          "title": "[companion]",
+          "url": "https://arxiv.org/abs/1506.02629"
+        },
+        {
+          "title": "full results",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/docs/reported-evidence.md"
+        },
+        {
+          "title": "application map",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/assets/applications.png"
+        },
+        {
+          "title": "societal-impact map",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/assets/social-impact.png"
+        },
+        {
+          "title": "DSH Everything",
+          "url": "https://github.com/yshenaw/dsh-everything/tree/dade643bb09c49d290340ee01f3a00dd20bf37fb"
+        },
+        {
+          "title": "EnvHarness",
+          "url": "https://arxiv.org/abs/2608.19880"
+        },
+        {
+          "title": "full report",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/paper/harness-self-evolution-references.bib"
+        },
+        {
+          "title": "short paper",
+          "url": "https://github.com/zgcagi/Harness-RSI/blob/main/paper/self-evolving-agent-harness-references.bib"
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://github.com/zgcagi/Harness-RSI",
+      "content_type": "text/html",
+      "sha256": "442c389de57c22e5be4bac0e340cb3e212fec90440d531403d753a96c09b47f3",
+      "page_title": "GitHub - zgcagi/Harness-RSI: Harness self-evolution: update targets, theory, evaluation, and reported evidence. Bilingual reading list and project website. · GitHub",
+      "visible_chars": 38514,
+      "status": "readable",
+      "detail": "公开页面可读，提取 72 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-4b72e43e78bf",
+      "name": "Flex-RSI · 评测与实现",
+      "requested_url": "https://github.com/flex-rsi/rsi-bench",
+      "checked_at": "2026-12-15T14:14:55.852624+00:00",
+      "links": [
+        {
+          "title": "Contributing",
+          "url": "https://github.com/flex-rsi/rsi-bench"
+        },
+        {
+          "title": "GitHub Repository hosting, code review, and collaboration",
+          "url": "https://github.com/platform"
+        },
+        {
+          "title": "Copilot AI coding agent for tasks, projects, and automated work",
+          "url": "https://github.com/features/copilot"
+        },
+        {
+          "title": "Actions CI/CD and automation",
+          "url": "https://github.com/features/actions"
+        },
+        {
+          "title": "Code Quality Quality analysis, fixes, and enforcement",
+          "url": "https://github.com/features/code-quality"
+        },
+        {
+          "title": "Codespaces Cloud development environments",
+          "url": "https://github.com/features/codespaces"
+        },
+        {
+          "title": "Code Security Vulnerability detection and remediation",
+          "url": "https://github.com/security/advanced-security/code-security"
+        },
+        {
+          "title": "Secret Protection Secret scanning and leak prevention",
+          "url": "https://github.com/security/advanced-security/secret-protection"
+        },
+        {
+          "title": "All Features",
+          "url": "https://github.com/features"
+        },
+        {
+          "title": "Documentation",
+          "url": "https://docs.github.com/en"
+        },
+        {
+          "title": "Certifications",
+          "url": "https://learn.github.com/credentials"
+        },
+        {
+          "title": "Build with Copilot",
+          "url": "https://github.com/features/ai"
+        },
+        {
+          "title": "Customize Copilot",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview"
+        },
+        {
+          "title": "Integrations",
+          "url": "https://github.com/marketplace"
+        },
+        {
+          "title": "Trending repos",
+          "url": "https://github.com/trending"
+        },
+        {
+          "title": "GitHub Sponsors",
+          "url": "https://github.com/open-source/sponsors"
+        },
+        {
+          "title": "Developer articles",
+          "url": "https://github.com/resources/articles"
+        },
+        {
+          "title": "Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
+          "url": "https://github.blog/changelog/"
+        },
+        {
+          "title": "Enterprises",
+          "url": "https://github.com/enterprise"
+        },
+        {
+          "title": "Small and medium teams",
+          "url": "https://github.com/team"
+        },
+        {
+          "title": "Nonprofits",
+          "url": "https://github.com/solutions/industry/nonprofits"
+        },
+        {
+          "title": "Healthcare",
+          "url": "https://github.com/solutions/industry/healthcare"
+        },
+        {
+          "title": "Financial services",
+          "url": "https://github.com/solutions/industry/financial-services"
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://github.com/solutions/industry/manufacturing"
+        },
+        {
+          "title": "Government",
+          "url": "https://github.com/solutions/industry/government"
+        },
+        {
+          "title": "See all industries",
+          "url": "https://github.com/solutions/industry"
+        },
+        {
+          "title": "Why GitHub",
+          "url": "https://github.com/why-github"
+        },
+        {
+          "title": "Customer Stories",
+          "url": "https://github.com/customer-stories"
+        },
+        {
+          "title": "Business insights",
+          "url": "https://github.com/solutions/executive-insights"
+        },
+        {
+          "title": "Trust Center",
+          "url": "https://github.com/trust-center"
+        },
+        {
+          "title": "GitHub Advanced Security Enterprise-grade code security",
+          "url": "https://github.com/security/advanced-security"
+        },
+        {
+          "title": "Copilot for business Enterprise-grade AI features",
+          "url": "https://github.com/features/copilot/copilot-business"
+        },
+        {
+          "title": "Premium Support Enterprise-grade 24/7 support",
+          "url": "https://github.com/enterprise/premium-support"
+        },
+        {
+          "title": "Resource center",
+          "url": "https://github.com/resources"
+        },
+        {
+          "title": "Events & webinars",
+          "url": "https://github.com/resources/events"
+        },
+        {
+          "title": "Community Forum",
+          "url": "https://github.com/orgs/community/discussions"
+        },
+        {
+          "title": "Customer support",
+          "url": "https://help.github.com/"
+        },
+        {
+          "title": "GitHub Status",
+          "url": "https://www.githubstatus.com/"
+        },
+        {
+          "title": "GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub.",
+          "url": "https://githubuniverse.com/"
+        },
+        {
+          "title": "Pull requests",
+          "url": "https://github.com/flex-rsi/rsi-bench/pulls"
+        },
+        {
+          "title": "Security and quality",
+          "url": "https://github.com/flex-rsi/rsi-bench/security"
+        },
+        {
+          "title": "Star 15 ( 15 )",
+          "url": "https://github.com/login?return_to=%2Fflex-rsi%2Frsi-bench"
+        },
+        {
+          "title": "Custom properties",
+          "url": "https://github.com/flex-rsi/rsi-bench/custom-properties"
+        },
+        {
+          "title": "Report repository",
+          "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fflex-rsi%2Frsi-bench&report=flex-rsi+%28user%29"
+        },
+        {
+          "title": ".github/ workflows",
+          "url": "https://github.com/flex-rsi/rsi-bench/tree/main/.github/workflows"
+        },
+        {
+          "title": "scripts/ libero",
+          "url": "https://github.com/flex-rsi/rsi-bench/tree/main/scripts/libero"
+        },
+        {
+          "title": "src/ rsibench",
+          "url": "https://github.com/flex-rsi/rsi-bench/tree/main/src/rsibench"
+        },
+        {
+          "title": ".gitignore",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/.gitignore"
+        },
+        {
+          "title": "CHANGELOG.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "CONTRIBUTING.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "title": "README.zh-CN.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/README.zh-CN.md"
+        },
+        {
+          "title": "pyproject.toml",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/pyproject.toml"
+        },
+        {
+          "title": "docs/configuration.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/configuration.md"
+        },
+        {
+          "title": "docs/harness.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/harness.md"
+        },
+        {
+          "title": "docs/tasks.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/tasks.md"
+        },
+        {
+          "title": "Flex-RSI/RSI-Dataset",
+          "url": "https://huggingface.co/datasets/Flex-RSI/RSI-Dataset"
+        },
+        {
+          "title": "docs/operations.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/operations.md"
+        },
+        {
+          "title": "docs/testing-guide.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/testing-guide.md"
+        },
+        {
+          "title": "project page",
+          "url": "https://flex-rsi.github.io"
+        },
+        {
+          "title": "docs/models.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/models.md"
+        },
+        {
+          "title": "docs/records.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/records.md"
+        },
+        {
+          "title": "docs/results.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/results.md"
+        },
+        {
+          "title": "docs/task-authoring.md",
+          "url": "https://github.com/flex-rsi/rsi-bench/blob/main/docs/task-authoring.md"
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://github.com/flex-rsi/rsi-bench",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "648350cd4ddba75426be95917f4ab0bd86ea97d3efcbfbfe84495e9d6ef84c56",
+      "page_title": "GitHub - flex-rsi/rsi-bench: A benchmark for recursive self-improvement of agent harnesses · GitHub",
+      "visible_chars": 10797,
+      "status": "readable",
+      "detail": "公开页面可读，提取 63 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-98339732db9d",
+      "name": "Recursive Self-Improvement · 独立实验与复核",
+      "requested_url": "https://github.com/sunghunkwag/recursive-self-improvement",
+      "checked_at": "2026-12-15T14:16:01.933857+00:00",
+      "links": [
+        {
+          "title": "Further reading",
+          "url": "https://github.com/sunghunkwag/recursive-self-improvement"
+        },
+        {
+          "title": "GitHub Repository hosting, code review, and collaboration",
+          "url": "https://github.com/platform"
+        },
+        {
+          "title": "Copilot AI coding agent for tasks, projects, and automated work",
+          "url": "https://github.com/features/copilot"
+        },
+        {
+          "title": "Actions CI/CD and automation",
+          "url": "https://github.com/features/actions"
+        },
+        {
+          "title": "Code Quality Quality analysis, fixes, and enforcement",
+          "url": "https://github.com/features/code-quality"
+        },
+        {
+          "title": "Codespaces Cloud development environments",
+          "url": "https://github.com/features/codespaces"
+        },
+        {
+          "title": "Code Security Vulnerability detection and remediation",
+          "url": "https://github.com/security/advanced-security/code-security"
+        },
+        {
+          "title": "Secret Protection Secret scanning and leak prevention",
+          "url": "https://github.com/security/advanced-security/secret-protection"
+        },
+        {
+          "title": "All Features",
+          "url": "https://github.com/features"
+        },
+        {
+          "title": "Documentation",
+          "url": "https://docs.github.com/en"
+        },
+        {
+          "title": "Certifications",
+          "url": "https://learn.github.com/credentials"
+        },
+        {
+          "title": "Build with Copilot",
+          "url": "https://github.com/features/ai"
+        },
+        {
+          "title": "Customize Copilot",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview"
+        },
+        {
+          "title": "Integrations",
+          "url": "https://github.com/marketplace"
+        },
+        {
+          "title": "Trending repos",
+          "url": "https://github.com/trending"
+        },
+        {
+          "title": "GitHub Sponsors",
+          "url": "https://github.com/open-source/sponsors"
+        },
+        {
+          "title": "Developer articles",
+          "url": "https://github.com/resources/articles"
+        },
+        {
+          "title": "Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
+          "url": "https://github.blog/changelog/"
+        },
+        {
+          "title": "Enterprises",
+          "url": "https://github.com/enterprise"
+        },
+        {
+          "title": "Small and medium teams",
+          "url": "https://github.com/team"
+        },
+        {
+          "title": "Nonprofits",
+          "url": "https://github.com/solutions/industry/nonprofits"
+        },
+        {
+          "title": "Healthcare",
+          "url": "https://github.com/solutions/industry/healthcare"
+        },
+        {
+          "title": "Financial services",
+          "url": "https://github.com/solutions/industry/financial-services"
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://github.com/solutions/industry/manufacturing"
+        },
+        {
+          "title": "Government",
+          "url": "https://github.com/solutions/industry/government"
+        },
+        {
+          "title": "See all industries",
+          "url": "https://github.com/solutions/industry"
+        },
+        {
+          "title": "Why GitHub",
+          "url": "https://github.com/why-github"
+        },
+        {
+          "title": "Customer Stories",
+          "url": "https://github.com/customer-stories"
+        },
+        {
+          "title": "Business insights",
+          "url": "https://github.com/solutions/executive-insights"
+        },
+        {
+          "title": "Trust Center",
+          "url": "https://github.com/trust-center"
+        },
+        {
+          "title": "GitHub Advanced Security Enterprise-grade code security",
+          "url": "https://github.com/security/advanced-security"
+        },
+        {
+          "title": "Copilot for business Enterprise-grade AI features",
+          "url": "https://github.com/features/copilot/copilot-business"
+        },
+        {
+          "title": "Premium Support Enterprise-grade 24/7 support",
+          "url": "https://github.com/enterprise/premium-support"
+        },
+        {
+          "title": "Resource center",
+          "url": "https://github.com/resources"
+        },
+        {
+          "title": "Events & webinars",
+          "url": "https://github.com/resources/events"
+        },
+        {
+          "title": "Community Forum",
+          "url": "https://github.com/orgs/community/discussions"
+        },
+        {
+          "title": "Customer support",
+          "url": "https://help.github.com/"
+        },
+        {
+          "title": "GitHub Status",
+          "url": "https://www.githubstatus.com/"
+        },
+        {
+          "title": "GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub.",
+          "url": "https://githubuniverse.com/"
+        },
+        {
+          "title": "sunghunkwag",
+          "url": "https://github.com/sunghunkwag"
+        },
+        {
+          "title": "Pull requests",
+          "url": "https://github.com/sunghunkwag/recursive-self-improvement/pulls"
+        },
+        {
+          "title": "Security and quality",
+          "url": "https://github.com/sunghunkwag/recursive-self-improvement/security"
+        },
+        {
+          "title": "Star 1 ( 1 )",
+          "url": "https://github.com/login?return_to=%2Fsunghunkwag%2Frecursive-self-improvement"
+        },
+        {
+          "title": "sunghunkwag.github.io/research/recursive-self-improvement/",
+          "url": "https://sunghunkwag.github.io/research/recursive-self-improvement/"
+        },
+        {
+          "title": "ai-evaluation",
+          "url": "https://github.com/topics/ai-evaluation"
+        },
+        {
+          "title": "ai-research",
+          "url": "https://github.com/topics/ai-research"
+        },
+        {
+          "title": "artificial-general-intelligence",
+          "url": "https://github.com/topics/artificial-general-intelligence"
+        },
+        {
+          "title": "artificial-intelligence",
+          "url": "https://github.com/topics/artificial-intelligence"
+        },
+        {
+          "title": "evolutionary-algorithms",
+          "url": "https://github.com/topics/evolutionary-algorithms"
+        },
+        {
+          "title": "machine-learning",
+          "url": "https://github.com/topics/machine-learning"
+        },
+        {
+          "title": "meta-learning",
+          "url": "https://github.com/topics/meta-learning"
+        },
+        {
+          "title": "program-synthesis",
+          "url": "https://github.com/topics/program-synthesis"
+        },
+        {
+          "title": "recursive-self-improvement",
+          "url": "https://github.com/topics/recursive-self-improvement"
+        },
+        {
+          "title": "reproducible-research",
+          "url": "https://github.com/topics/reproducible-research"
+        },
+        {
+          "title": "reward-hacking",
+          "url": "https://github.com/topics/reward-hacking"
+        },
+        {
+          "title": "self-improvement",
+          "url": "https://github.com/topics/self-improvement"
+        },
+        {
+          "title": "self-improving-agents",
+          "url": "https://github.com/topics/self-improving-agents"
+        },
+        {
+          "title": "self-modifying-code",
+          "url": "https://github.com/topics/self-modifying-code"
+        },
+        {
+          "title": "Report repository",
+          "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fsunghunkwag%2Frecursive-self-improvement&report=sunghunkwag+%28user%29"
+        },
+        {
+          "title": "Intelligence Research Project",
+          "url": "https://sunghunkwag.github.io/"
+        },
+        {
+          "title": "external audits",
+          "url": "https://github.com/sunghunkwag/recursive-self-improvement/blob/main/AUDITS.md"
+        },
+        {
+          "title": "research hub",
+          "url": "https://sunghunkwag.github.io/research/"
+        },
+        {
+          "title": "gated-self-improvement",
+          "url": "https://github.com/sunghunkwag/gated-self-improvement"
+        },
+        {
+          "title": "Methods note",
+          "url": "https://sunghunkwag.github.io/research/rsi-bench/"
+        },
+        {
+          "title": "rsi-metaforge-core",
+          "url": "https://github.com/sunghunkwag/rsi-metaforge-core"
+        },
+        {
+          "title": "self-improving-research-kernel",
+          "url": "https://github.com/sunghunkwag/self-improving-research-kernel"
+        },
+        {
+          "title": "verified-code-rsi",
+          "url": "https://github.com/sunghunkwag/verified-code-rsi"
+        },
+        {
+          "title": "LeapForge-Gated-VM",
+          "url": "https://github.com/sunghunkwag/LeapForge-Gated-VM"
+        },
+        {
+          "title": "RSI-NAS-Attention-Free",
+          "url": "https://github.com/sunghunkwag/RSI-NAS-Attention-Free"
+        },
+        {
+          "title": "OMEGA-THDSE",
+          "url": "https://github.com/sunghunkwag/OMEGA-THDSE"
+        },
+        {
+          "title": "ast-grammar-induction-prototype",
+          "url": "https://github.com/sunghunkwag/ast-grammar-induction-prototype"
+        },
+        {
+          "title": "DeepNeural-AutoExploration",
+          "url": "https://github.com/sunghunkwag/DeepNeural-AutoExploration"
+        },
+        {
+          "title": "results note",
+          "url": "https://sunghunkwag.github.io/research/gated-self-improvement/"
+        },
+        {
+          "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
+          "url": "https://arxiv.org/abs/2607.07663"
+        },
+        {
+          "title": "Darwin Gödel Machine",
+          "url": "https://arxiv.org/abs/2505.22954"
+        },
+        {
+          "title": "Self-Taught Optimizer (STOP)",
+          "url": "https://arxiv.org/abs/2310.02304"
+        },
+        {
+          "title": "Awesome RSI",
+          "url": "https://github.com/lobehub/awesome-rsi"
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://github.com/sunghunkwag/recursive-self-improvement",
+      "content_type": "text/html",
+      "sha256": "22743679561b194fc078c2cf7c0cb9c58a5b5e7b13a1e827e0e5a0533487ca21",
+      "page_title": "GitHub - sunghunkwag/recursive-self-improvement: Recursive self-improvement (RSI): open experiments with compute-matched controls, retractions, a checklist for testing RSI claims, and audits of 23 op…",
+      "visible_chars": 12921,
+      "status": "readable",
+      "detail": "公开页面可读，提取 77 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-a509b1342753",
+      "name": "arXiv · cs.MA",
+      "requested_url": "https://rss.arxiv.org/rss/cs.MA",
+      "checked_at": "2026-12-15T14:15:00.868615+00:00",
+      "links": [
+        {
+          "title": "Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions",
+          "url": "https://arxiv.org/abs/2612.19328",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "How Much Can Stealthy Insiders Degrade a Team of LLM Agents?",
+          "url": "https://arxiv.org/abs/2612.20397",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Learning Coordination from Drift in LLM-Based Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2612.20517",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "How LLMs Distinguish Threats from Offers",
+          "url": "https://arxiv.org/abs/2612.20614",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Strategic Imitation of Public Votes in a Hidden-Role Game",
+          "url": "https://arxiv.org/abs/2612.20800",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Budgeted Guidance Refresh Control: A Paired Throughput--Call Study in Lifelong Multi-Agent Path Finding",
+          "url": "https://arxiv.org/abs/2612.20816",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?",
+          "url": "https://arxiv.org/abs/2612.21020",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "TracePAVE: Product Attribute Value Extraction from Batch-Wise Multi-Agent Traces",
+          "url": "https://arxiv.org/abs/2612.21369",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "ENCOUNTER: Simulating Situated Social Interaction for VLM Agents",
+          "url": "https://arxiv.org/abs/2612.21536",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment",
+          "url": "https://arxiv.org/abs/2612.21545",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems",
+          "url": "https://arxiv.org/abs/2612.21679",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination",
+          "url": "https://arxiv.org/abs/2612.21786",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "How Local Proposal Policies Affect Block Admission, Throughput, and Replica Agreement in a Simulated Ledger",
+          "url": "https://arxiv.org/abs/2612.22078",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2612.22093",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+          "url": "https://arxiv.org/abs/2612.19067",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration",
+          "url": "https://arxiv.org/abs/2612.19124",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+          "url": "https://arxiv.org/abs/2612.19277",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Multi-Agent Cautious Model Predictive Control via Distributed Gaussian Processes",
+          "url": "https://arxiv.org/abs/2612.19495",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+          "url": "https://arxiv.org/abs/2612.19555",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery",
+          "url": "https://arxiv.org/abs/2612.19599",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pok\\'emon VGC",
+          "url": "https://arxiv.org/abs/2612.20094",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "PACT: Pre-Action Conditioned with Team Attention for Open Ad Hoc Teamwork",
+          "url": "https://arxiv.org/abs/2612.20584",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding",
+          "url": "https://arxiv.org/abs/2612.20811",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+          "url": "https://arxiv.org/abs/2612.21080",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication",
+          "url": "https://arxiv.org/abs/2612.21331",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Swarm Robotics through Distributed Swarm Cognition",
+          "url": "https://arxiv.org/abs/2612.21433",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+          "url": "https://arxiv.org/abs/2612.21445",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight Forwarding",
+          "url": "https://arxiv.org/abs/2612.21596",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Slurmtainer: Safer Agentic Supercomputer Use in Userland",
+          "url": "https://arxiv.org/abs/2612.21776",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Optimal Performance of Cooperative Energy-Replenishment in Robot Swarms",
+          "url": "https://arxiv.org/abs/2612.21992",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots",
+          "url": "https://arxiv.org/abs/2612.22314",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+          "url": "https://arxiv.org/abs/2612.22353",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
+          "url": "https://arxiv.org/abs/2612.22655",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Multi-Agent Differentiable Simulators",
+          "url": "https://arxiv.org/abs/2612.22657",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+          "url": "https://arxiv.org/abs/2612.22690",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+          "url": "https://arxiv.org/abs/2612.22935",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training",
+          "url": "https://arxiv.org/abs/2609.10939",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Searching for Social Tipping Points in LLM-Based Multi-Agent Systems: Stance on Climate Change Action",
+          "url": "https://arxiv.org/abs/2609.25432",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "DiTSG: Context-Aware Air Traffic Scene Generation with Multi-Agent Diffusion Transformers",
+          "url": "https://arxiv.org/abs/2610.16959",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "When Reviews Gate Access: Collusion, Sabotage and the Scale of Peer Review in the AI Submission Surge",
+          "url": "https://arxiv.org/abs/2611.19054",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "PLANET: A Collection of Benchmarks for Evaluating LLMs' Planning Capabilities",
+          "url": "https://arxiv.org/abs/2504.14773",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "COOP$^2$: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2603.00349",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Distributed Equilibrium-Seeking in Target Coverage Games via Self-Configurable Networks under Limited Communication",
+          "url": "https://arxiv.org/abs/2603.17335",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+          "url": "https://arxiv.org/abs/2604.05018",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Collective Alignment in LLM Multi-Agent Systems: Disentangling Bias from Cooperation via Statistical Physics",
+          "url": "https://arxiv.org/abs/2605.10528",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents",
+          "url": "https://arxiv.org/abs/2606.18037",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection at Repository Scale",
+          "url": "https://arxiv.org/abs/2606.22263",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Online Fair Division with Budget Constraints",
+          "url": "https://arxiv.org/abs/2607.23310",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents",
+          "url": "https://arxiv.org/abs/2607.24300",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents",
+          "url": "https://arxiv.org/abs/2608.05013",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Spine-Branch Coordination for Multi-agent Computer Use",
+          "url": "https://arxiv.org/abs/2608.22077",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "CatchBench: When Can an Agent Failure Be Caught?",
+          "url": "https://arxiv.org/abs/2608.22808",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "VISTA: An Attention-Based Multi-Agent Reinforcement Learning Architecture for Space Situational Awareness Sensor Tasking",
+          "url": "https://arxiv.org/abs/2609.23875",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Denoising Multirobot Trajectories",
+          "url": "https://arxiv.org/abs/2609.35651",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Do \"True\" and \"False\" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations",
+          "url": "https://arxiv.org/abs/2610.32874",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions",
+          "url": "https://arxiv.org/abs/2610.37624",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks",
+          "url": "https://arxiv.org/abs/2611.07461",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting",
+          "url": "https://arxiv.org/abs/2611.11234",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Premise Recovery in Software Design: What Does This Decision Rest On?",
+          "url": "https://arxiv.org/abs/2611.21367",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "ARRANGE: Agentic Skills for Layering Vocals",
+          "url": "https://arxiv.org/abs/2611.29283",
+          "date": "2026-12-15T05:00:00Z"
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.MA",
+      "content_type": "application/rss+xml",
+      "sha256": "421c387be4c49e7bc57d853c6afeb0c579accce58d3409314e7d0f96259cd9c1",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，60 条；原文访问仍需逐篇核对"
+    },
+    {
+      "source_id": "s-a97bbaf008b8",
+      "name": "arXiv · cs.SE",
+      "requested_url": "https://rss.arxiv.org/rss/cs.SE",
+      "checked_at": "2026-12-15T14:15:00.868783+00:00",
+      "links": [
+        {
+          "title": "Taming Uncertainty in Critical Scenario Generation for Testing Automated Driving Systems",
+          "url": "https://arxiv.org/abs/2612.19361",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Eliciting Explainability Requirements: Comparing Methods and the Role of Taxonomy Use",
+          "url": "https://arxiv.org/abs/2612.19366",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Smaller Slices, Same Pie: Investigating Delivery Performance under a Four-Day Workweek",
+          "url": "https://arxiv.org/abs/2612.19423",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "BorrowSanitizer",
+          "url": "https://arxiv.org/abs/2612.19480",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems",
+          "url": "https://arxiv.org/abs/2612.19492",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Are Good First Issues Still Good for OSS Newcomers in the GenAI Era?",
+          "url": "https://arxiv.org/abs/2612.19582",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+          "url": "https://arxiv.org/abs/2612.19621",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "History Matters: A Case Study of Group Review at Mozilla",
+          "url": "https://arxiv.org/abs/2612.19692",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "An Empirical Evaluation of CWE-Specific Experts for Line-Level Vulnerability Localization",
+          "url": "https://arxiv.org/abs/2612.19705",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+          "url": "https://arxiv.org/abs/2612.19864",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks",
+          "url": "https://arxiv.org/abs/2612.20146",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Do Reference Architectures Deliver? A Practitioner-Informed Research Agenda",
+          "url": "https://arxiv.org/abs/2612.20303",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "$\\alpha$-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+          "url": "https://arxiv.org/abs/2612.20320",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+          "url": "https://arxiv.org/abs/2612.20489",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Structured Comp-UT: Regression-Aware Compositional Unit Tests and Execution-Gated Verification for Repository-Level Software Engineering",
+          "url": "https://arxiv.org/abs/2612.20535",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "NetLife: Detecting Resource Lifetime Bugs in Long-Running IoT Software",
+          "url": "https://arxiv.org/abs/2612.20716",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "EcoCodes: Phase-Aware, Per-Process Energy and Carbon Measurement for Machine Learning Workloads",
+          "url": "https://arxiv.org/abs/2612.20837",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "GlassVM: Negotiated and Bounded Experimental Evidence for Heterogeneous Virtual Machines",
+          "url": "https://arxiv.org/abs/2612.20952",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Software Professionals and AI: A Thinking Partner or a Substitute for Human Reasoning?",
+          "url": "https://arxiv.org/abs/2612.21032",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+          "url": "https://arxiv.org/abs/2612.21036",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Independent Rebuilding of Rust Crates: An Empirical Study",
+          "url": "https://arxiv.org/abs/2612.21103",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "How Much Should the AI Write? Lessons from Rewriting TeX in Rust",
+          "url": "https://arxiv.org/abs/2612.21108",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Keep Me Updated: An Empirical Study of Third-Party Dependencies in Unity Games",
+          "url": "https://arxiv.org/abs/2612.21120",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence",
+          "url": "https://arxiv.org/abs/2612.21269",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "LUA: Functional Alignment of Large Code Models with Streaming Unit Tests",
+          "url": "https://arxiv.org/abs/2612.21273",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
+          "url": "https://arxiv.org/abs/2612.21382",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+          "url": "https://arxiv.org/abs/2612.21569",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Prenomen: Conditioning a Local LLM on Name-Gender Dictionaries to Infer Author Gender",
+          "url": "https://arxiv.org/abs/2612.21792",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "6G-SBRM: 6G Software Business Readiness Model From Awareness to Optimization",
+          "url": "https://arxiv.org/abs/2612.21948",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Facts, Guidance, Execution: What an LLM Needs to Find Behavioral Inconsistencies in State Machine",
+          "url": "https://arxiv.org/abs/2612.21953",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Structure-Aware Uncertainty in LLM Code Generation: From Error Prediction to Agentic Routing",
+          "url": "https://arxiv.org/abs/2612.22031",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation",
+          "url": "https://arxiv.org/abs/2612.22161",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+          "url": "https://arxiv.org/abs/2612.22166",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "CoHiKer++: Towards End-to-End Linux Kernel Fault Repair",
+          "url": "https://arxiv.org/abs/2612.22221",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Do AI-Generated Tests Verify Anything?",
+          "url": "https://arxiv.org/abs/2612.22284",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "The Hidden Domain Model: A Generative Benchmark for Domain Model Reconstruction from Incomplete Requirements",
+          "url": "https://arxiv.org/abs/2612.22397",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Incremental Search-based Test Generation for Navigation Software in Maritime Autonomous Vessels",
+          "url": "https://arxiv.org/abs/2612.22404",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries",
+          "url": "https://arxiv.org/abs/2612.22549",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories",
+          "url": "https://arxiv.org/abs/2612.22849",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+          "url": "https://arxiv.org/abs/2612.22869",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "An Agentic Bug-Hunt in SymPy",
+          "url": "https://arxiv.org/abs/2612.19039",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Is Safe Really Safe? Detecting Unsound Encapsulation of Unsafe Function Calls in Rust Library Crates",
+          "url": "https://arxiv.org/abs/2612.19207",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+          "url": "https://arxiv.org/abs/2612.19294",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Evaluating Vulnerability Detector Generalization to AI-Attributed Code in Open-Source Software",
+          "url": "https://arxiv.org/abs/2612.19494",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "ShadowPatch: Taint-Guided Structural Evasion Against Vulnerability Detection Models",
+          "url": "https://arxiv.org/abs/2612.19519",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+          "url": "https://arxiv.org/abs/2612.19722",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Predicting LLM Deobfuscation Failure from Structural Code Complexity",
+          "url": "https://arxiv.org/abs/2612.19865",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?",
+          "url": "https://arxiv.org/abs/2612.20437",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements",
+          "url": "https://arxiv.org/abs/2612.20907",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Raw Pointers, Refined: Agentic Verification of Unsafe Rust",
+          "url": "https://arxiv.org/abs/2612.20917",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "PostScore: Measuring Incident Postmortem Quality and Its Relationship to Future Incident Rates",
+          "url": "https://arxiv.org/abs/2612.21360",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing",
+          "url": "https://arxiv.org/abs/2612.21797",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+          "url": "https://arxiv.org/abs/2612.21946",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO",
+          "url": "https://arxiv.org/abs/2612.22727",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+          "url": "https://arxiv.org/abs/2612.22935",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "anneal: Global Optimization of Atomic and Molecular Clusters without Structure Templates",
+          "url": "https://arxiv.org/abs/2302.02811",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "VerifyThisBench: Joint Evaluation of Code, Specifications, and Proofs",
+          "url": "https://arxiv.org/abs/2505.19271",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Compliance as Code: A Study of Linux Distributions and Beyond",
+          "url": "https://arxiv.org/abs/2603.01520",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Reachability Across the NL/PL Boundary: A Taxonomy-Driven Dataflow Model for LLM-Integrated Applications",
+          "url": "https://arxiv.org/abs/2603.28345",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Analyzing the Adoption of Database Management Systems Throughout the History of Open Source Projects",
+          "url": "https://arxiv.org/abs/2605.06817",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "SHIA: A Direct SysML-Hardware Interface Architecture for Model-Centric Verification",
+          "url": "https://arxiv.org/abs/2605.11248",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Adaptive Supervision of Coding Agents for Test Generation",
+          "url": "https://arxiv.org/abs/2607.08983",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Specular: Push-Button Model Checking of Real-World Systems",
+          "url": "https://arxiv.org/abs/2607.25333",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation",
+          "url": "https://arxiv.org/abs/2608.04336",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "A Vulnerability-Labeled Dataset of AI-Assisted C/C++ Functions from Real Production Repositories",
+          "url": "https://arxiv.org/abs/2609.10945",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows",
+          "url": "https://arxiv.org/abs/2610.11482",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning",
+          "url": "https://arxiv.org/abs/2610.11727",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Detection Is Not Enough: Targeted Retries Break Correct Answers",
+          "url": "https://arxiv.org/abs/2610.30200",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+          "url": "https://arxiv.org/abs/2611.09218",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts",
+          "url": "https://arxiv.org/abs/2611.14952",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Premise Recovery in Software Design: What Does This Decision Rest On?",
+          "url": "https://arxiv.org/abs/2611.21367",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "A level is not a rank: an empirical audit of quantile-to-index conversion in 10 released conformal-prediction libraries",
+          "url": "https://arxiv.org/abs/2611.23329",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "How Use Case Tables Enable the Elicitation of Explanation Needs",
+          "url": "https://arxiv.org/abs/2611.32809",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Do Language Models Still Need the Compiler? Direct Editing of Executables and the Decoding Bottleneck",
+          "url": "https://arxiv.org/abs/2611.35246",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components",
+          "url": "https://arxiv.org/abs/2612.04394",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+          "url": "https://arxiv.org/abs/2612.07307",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "RudderBench: A Benchmark for Assessing the Risk of Loss of Control in Autonomous Task Execution by LLM Agents",
+          "url": "https://arxiv.org/abs/2612.09477",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Bridging Human Values and UX Metrics through Expert Perspectives",
+          "url": "https://arxiv.org/abs/2612.18047",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection at Repository Scale",
+          "url": "https://arxiv.org/abs/2606.22263",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Builder, Defender, Breaker: Measurable Independence and Bounded Autonomy When Generative Models Build, Defend and Test Software",
+          "url": "https://arxiv.org/abs/2607.03215",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
+          "url": "https://arxiv.org/abs/2608.13522",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "When Feedback Misleads the Teacher:Behavioral Credit Assignment for Recursive Self-Distillation",
+          "url": "https://arxiv.org/abs/2610.08514",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks",
+          "url": "https://arxiv.org/abs/2611.07461",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "OWE-Bench: A long-horizon benchmark for measuring real-world engineering",
+          "url": "https://arxiv.org/abs/2611.30017",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+          "url": "https://arxiv.org/abs/2611.39728",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "Blocked Is Not Fixed: Evidence-Aware Selective Acceptance of Cross-Function C/C++ Spatial Out-of-Bounds Patches",
+          "url": "https://arxiv.org/abs/2612.01207",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+          "url": "https://arxiv.org/abs/2612.04826",
+          "date": "2026-12-15T05:00:00Z"
+        },
+        {
+          "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+          "url": "https://arxiv.org/abs/2612.04951",
+          "date": "2026-12-15T05:00:00Z"
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.SE",
+      "content_type": "application/rss+xml",
+      "sha256": "e695133dd47cf65b575e208ea5b3f9aa1d77c0e03cfcb86e67a6bc68171a3651",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，88 条；原文访问仍需逐篇核对"
+    }
+  ]
+}

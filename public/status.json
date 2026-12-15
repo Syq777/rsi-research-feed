@@ -3,25 +3,25 @@
     "id": "arxiv-ai",
     "name": "arXiv · cs.AI",
     "status": "ok",
-    "detail": "匹配 17 条，过滤 364 条，无效 0 条"
+    "detail": "匹配 28 条，过滤 723 条，无效 0 条"
   },
   {
     "id": "arxiv-lg",
     "name": "arXiv · cs.LG",
     "status": "ok",
-    "detail": "匹配 4 条，过滤 356 条，无效 0 条"
+    "detail": "匹配 8 条，过滤 828 条，无效 0 条"
   },
   {
     "id": "arxiv-cl",
     "name": "arXiv · cs.CL",
     "status": "ok",
-    "detail": "匹配 4 条，过滤 145 条，无效 0 条"
+    "detail": "匹配 6 条，过滤 333 条，无效 0 条"
   },
   {
     "id": "sakana",
     "name": "Sakana AI",
     "status": "ok",
-    "detail": "匹配 3 条，过滤 7 条，无效 0 条"
+    "detail": "匹配 4 条，过滤 6 条，无效 0 条"
   },
   {
     "id": "metr",
@@ -39,6 +39,18 @@
     "id": "openai-news",
     "name": "OpenAI News",
     "status": "ok",
-    "detail": "匹配 8 条，过滤 1457 条，无效 0 条"
+    "detail": "匹配 8 条，过滤 1458 条，无效 0 条"
+  },
+  {
+    "id": "arxiv-ma",
+    "name": "arXiv · cs.MA",
+    "status": "ok",
+    "detail": "匹配 3 条，过滤 57 条，无效 0 条"
+  },
+  {
+    "id": "arxiv-se",
+    "name": "arXiv · cs.SE",
+    "status": "ok",
+    "detail": "匹配 2 条，过滤 86 条，无效 0 条"
   }
 ]

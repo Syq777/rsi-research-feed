@@ -1,7 +1,7 @@
 {
   "id": "rsi",
   "title": "RSI 十条",
-  "description": "从研究、工程实践与不同观点中，选出值得读的 AI 自我改进进展，说明它讲什么、为什么与你有关。",
+  "description": "每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。",
   "keywords": [
     "self-improvement",
     "self improvement",
@@ -41,7 +41,24 @@
     "递归自我改进",
     "自我进化",
     "自博弈",
-    "自动化科研"
+    "自动化科研",
+    "harness evolution",
+    "harness optimization",
+    "harness improvement",
+    "self-evolving harness",
+    "self-improving harness",
+    "improving the improver",
+    "hyperagents",
+    "self-referential agents",
+    "self-modification",
+    "meta-harness",
+    "agent self-modification",
+    "recursive harness",
+    "self-improving agent",
+    "self-evolving agent",
+    "改进器",
+    "自我修改",
+    "自演化智能体"
   ],
   "sources": [
     {
@@ -92,6 +109,20 @@
       "url": "https://openai.com/news/",
       "feed": "https://openai.com/news/rss.xml",
       "filter": true
+    },
+    {
+      "id": "arxiv-ma",
+      "name": "arXiv · cs.MA",
+      "url": "https://arxiv.org/list/cs.MA/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.MA",
+      "filter": true
+    },
+    {
+      "id": "arxiv-se",
+      "name": "arXiv · cs.SE",
+      "url": "https://arxiv.org/list/cs.SE/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.SE",
+      "filter": true
     }
   ],
   "catalog": "catalog/rsi.json",
@@ -108,5 +139,6 @@
     "require_source_review": true,
     "require_week_plan": true
   },
-  "brief_tagline": "关于 AI 自我改进的每日阅读"
+  "brief_tagline": "递归自我改进的实验、方法与争议",
+  "research_guide": "rsi-harness"
 }

@@ -366,6 +366,13 @@
   {
     "group": "三、国际创业公司与开放研究组织",
     "topic": "3.1 自我改进、进化搜索与自动化研究",
+    "name": "Sakana AI · Publications",
+    "url": "https://pub.sakana.ai/",
+    "note": "查看 MASS 等项目的实验与论文，核对执行、评价与更新各由谁完成。"
+  },
+  {
+    "group": "三、国际创业公司与开放研究组织",
+    "topic": "3.1 自我改进、进化搜索与自动化研究",
     "name": "Sakana AI GitHub",
     "url": "https://github.com/SakanaAI",
     "note": "项目代码、版本与 issues。"
@@ -982,6 +989,20 @@
   {
     "group": "六、评测、安全、政策与未来预测",
     "topic": "6.1 能力评测与排行榜",
+    "name": "Flex-RSI · 评测与实现",
+    "url": "https://github.com/flex-rsi/rsi-bench",
+    "note": "对照固定与可改的 Harness，区分解题进步与改进过程的变化。"
+  },
+  {
+    "group": "六、评测、安全、政策与未来预测",
+    "topic": "6.1 能力评测与排行榜",
+    "name": "Recursive Self-Improvement · 独立实验与复核",
+    "url": "https://github.com/sunghunkwag/recursive-self-improvement",
+    "note": "追踪等预算对照、失败实验和撤回记录。个人复核需比对作者的原始报告。"
+  },
+  {
+    "group": "六、评测、安全、政策与未来预测",
+    "topic": "6.1 能力评测与排行榜",
     "name": "MLE-bench",
     "url": "https://github.com/openai/mle-bench",
     "note": "机器学习工程竞赛任务、代码和评测说明。"
@@ -1500,6 +1521,13 @@
   {
     "group": "九、代表论文、项目原文与开源代码",
     "topic": "9.2 开源仓库与其他具名项目",
+    "name": "Harness-RSI · 研究索引",
+    "url": "https://github.com/zgcagi/Harness-RSI",
+    "note": "按修改对象、反馈与证据找原作。索引用于发现，实验结论回到原文。"
+  },
+  {
+    "group": "九、代表论文、项目原文与开源代码",
+    "topic": "9.2 开源仓库与其他具名项目",
     "name": "Awesome Self-Improving Agents",
     "url": "https://github.com/selfimproving-agent/awesome-self-improving-agents",
     "note": "自我改进智能体的文献、方法与资源。"
@@ -1839,6 +1867,20 @@
     "name": "arXiv · cs.CL",
     "url": "https://rss.arxiv.org/rss/cs.CL",
     "note": "计算语言学与 NLP。复制链接到 RSS 阅读器。"
+  },
+  {
+    "group": "十一、订阅聚合与资料管理工具",
+    "topic": "11.1 RSS 阅读与订阅",
+    "name": "arXiv · cs.MA",
+    "url": "https://rss.arxiv.org/rss/cs.MA",
+    "note": "多智能体协作、群体搜索和自我改进。"
+  },
+  {
+    "group": "十一、订阅聚合与资料管理工具",
+    "topic": "11.1 RSS 阅读与订阅",
+    "name": "arXiv · cs.SE",
+    "url": "https://rss.arxiv.org/rss/cs.SE",
+    "note": "软件系统里的 Harness 演化、跨任务验证与改进器研究。"
   },
   {
     "group": "十一、订阅聚合与资料管理工具",

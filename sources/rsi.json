@@ -3761,6 +3761,96 @@
       "catalog_entries": [
         "Notion"
       ]
+    },
+    {
+      "id": "s-d9cfe2b81d1e",
+      "name": "Sakana AI · Publications",
+      "url": "https://pub.sakana.ai/",
+      "poll_url": "https://pub.sakana.ai/",
+      "mode": "html",
+      "note": "查看 MASS 等项目的实验与论文，核对执行、评价与更新各由谁完成。",
+      "policy": "先检查研究更新，再回到一手材料核对改进过程、对照与限制。",
+      "catalog_entries": [
+        "Sakana AI · Publications"
+      ],
+      "active_from": "2026-12-16",
+      "priority": 5,
+      "domain": "研究方法"
+    },
+    {
+      "id": "s-9dea7a1dbf43",
+      "name": "Harness-RSI · 研究索引",
+      "url": "https://github.com/zgcagi/Harness-RSI",
+      "poll_url": "https://github.com/zgcagi/Harness-RSI",
+      "mode": "html",
+      "note": "按修改对象、反馈与证据找原作。索引用于发现，实验结论回到原文。",
+      "policy": "先检查研究更新，再回到一手材料核对改进过程、对照与限制。",
+      "catalog_entries": [
+        "Harness-RSI · 研究索引"
+      ],
+      "active_from": "2026-12-16",
+      "priority": 5,
+      "domain": "研究方法"
+    },
+    {
+      "id": "s-4b72e43e78bf",
+      "name": "Flex-RSI · 评测与实现",
+      "url": "https://github.com/flex-rsi/rsi-bench",
+      "poll_url": "https://github.com/flex-rsi/rsi-bench",
+      "mode": "html",
+      "note": "对照固定与可改的 Harness，区分解题进步与改进过程的变化。",
+      "policy": "先检查研究更新，再回到一手材料核对改进过程、对照与限制。",
+      "catalog_entries": [
+        "Flex-RSI · 评测与实现"
+      ],
+      "active_from": "2026-12-16",
+      "priority": 4,
+      "domain": "评测与安全"
+    },
+    {
+      "id": "s-98339732db9d",
+      "name": "Recursive Self-Improvement · 独立实验与复核",
+      "url": "https://github.com/sunghunkwag/recursive-self-improvement",
+      "poll_url": "https://github.com/sunghunkwag/recursive-self-improvement",
+      "mode": "html",
+      "note": "追踪等预算对照、失败实验和撤回记录。个人复核需比对作者的原始报告。",
+      "policy": "先检查研究更新，再回到一手材料核对改进过程、对照与限制。",
+      "catalog_entries": [
+        "Recursive Self-Improvement · 独立实验与复核"
+      ],
+      "active_from": "2026-12-16",
+      "priority": 3,
+      "domain": "评测与安全"
+    },
+    {
+      "id": "s-a509b1342753",
+      "name": "arXiv · cs.MA",
+      "url": "https://rss.arxiv.org/rss/cs.MA",
+      "poll_url": "https://rss.arxiv.org/rss/cs.MA",
+      "mode": "feed",
+      "note": "多智能体协作、群体搜索和自我改进。",
+      "policy": "先检查研究更新，再回到一手材料核对改进过程、对照与限制。",
+      "catalog_entries": [
+        "arXiv · cs.MA"
+      ],
+      "active_from": "2026-12-16",
+      "priority": 3,
+      "domain": "研究方法"
+    },
+    {
+      "id": "s-a97bbaf008b8",
+      "name": "arXiv · cs.SE",
+      "url": "https://rss.arxiv.org/rss/cs.SE",
+      "poll_url": "https://rss.arxiv.org/rss/cs.SE",
+      "mode": "feed",
+      "note": "软件系统里的 Harness 演化、跨任务验证与改进器研究。",
+      "policy": "先检查研究更新，再回到一手材料核对改进过程、对照与限制。",
+      "catalog_entries": [
+        "arXiv · cs.SE"
+      ],
+      "active_from": "2026-12-16",
+      "priority": 3,
+      "domain": "工程与开源"
     }
   ]
 }

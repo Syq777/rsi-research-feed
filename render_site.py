@@ -41,7 +41,7 @@ def _date(value):
 
 
 STYLE = """
-:root{color-scheme:light;--page:#fff;--paper:#fff;--ink:#30343b;--muted:#687078;--line:#e8e9eb;--strong:#a9afb5;--accent:#34558a;--pale:#f7f8f9;--serif:var(--sans);--sans:"临海体","LiSu","STLiti","Libian SC",serif;--mono:var(--sans)}
+:root{color-scheme:light;--page:#fff;--paper:#fff;--ink:#30343b;--muted:#687078;--line:#e8e9eb;--strong:#a9afb5;--accent:#34558a;--pale:#f7f8f9;--serif:var(--sans);--sans:var(--reading);--mono:var(--sans)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:.2em}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:0}h1,h2,h3,p{margin:0}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #287b66;outline-offset:3px}button:disabled{cursor:default}::selection{background:#d9e4bc}
 .wrap{width:min(1180px,calc(100% - 72px));margin-inline:auto}.skip{position:absolute;left:1rem;top:-5rem;padding:.5rem 1rem;background:white;z-index:10}.skip:focus{top:1rem}
 header{border-bottom:1px solid var(--line)}.top{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand,.rss{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:400}.brand{font-size:16px;letter-spacing:.04em}.mark{display:inline-block;position:relative;width:26px;height:26px;background:var(--accent);border-radius:5px;flex:none}.mark:before,.mark:after{content:"";position:absolute;left:5px;bottom:5px;border:solid #fff7e8;border-width:2px 2px 0 0;border-radius:0 100% 0 0;width:12px;height:12px}.mark:after{width:7px;height:7px}.mark i{width:3px;height:3px;position:absolute;bottom:5px;left:5px;background:#fff7e8;border-radius:50%}
@@ -229,7 +229,7 @@ def render_archive(config, items, catalog, status, out):
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title><meta name="description" content="{description}">
 <link rel="alternate" type="application/rss+xml" title="{title} RSS" href="feed.xml">
-{READING_FONT}<style>{STYLE}</style></head><body id="top">
+{READING_FONT}<style>{STYLE}{TYPE_STYLE}</style></head><body id="top">
 <a class="skip" href="#articles">跳到文章</a>
 <header><div class="wrap top"><a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i></span>主题订阅</a>
 <nav aria-label="主导航"><a class="navlink" href="#articles">文章</a><a class="navlink" href="#catalog">信息源</a>
@@ -259,17 +259,79 @@ def render_archive(config, items, catalog, status, out):
     (out / "index.html").write_text(html, encoding="utf-8")
 
 
-# Linhai Lishu is the user's explicit choice; do not replace it with a sans face.
+# Long passages use Song by default. The masthead retains the publication's Lishu.
+SONG = 'Georgia,"Songti SC","Source Han Serif SC","Noto Serif CJK SC","Noto Serif SC",STSong,SimSun,serif'
+LISHU = '"临海体","LiSu","STLiti","Libian SC",serif'
 READING_FONT = '<link rel="stylesheet" href="assets/fonts/linhai-lishu/font.css">'
+TYPE_STYLE = """
+:root{--reading:SONG;--display:LISHU}
+:root[data-face=lishu]{--reading:var(--display)}
+.brand{font:400 1.375rem/1.4 var(--display)}
+.top nav .font-choice{font:inherit;font-size:.875rem;min-height:40px;padding:0;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.font-choice:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top nav a,.top nav .font-choice{white-space:nowrap}
+.top nav .guide-link{color:var(--accent)}
+@media(max-width:600px){.top nav{gap:14px}.top .jump-issues,#title .publication{display:none}.brand{font-size:1.25rem}}
+@media(max-width:360px){.top nav{gap:9px}.top nav a,.top nav .font-choice{font-size:.8125rem}}
+""".replace('SONG', SONG).replace('LISHU', LISHU)
+
+FONT_CHOICE = """<select class="font-choice" aria-label="正文字体" hidden>
+<option value="song">宋体</option><option value="lishu">隶书</option></select>
+<script>(() => {
+  const control = document.currentScript.previousElementSibling;
+  try { if (localStorage.getItem('rsi-reading-face') === 'lishu') control.value = 'lishu'; } catch {}
+  const apply = () => { document.documentElement.dataset.face = control.value; };
+  control.hidden = false;
+  apply();
+  control.addEventListener('change', () => {
+    apply();
+    try { localStorage.setItem('rsi-reading-face', control.value); } catch {}
+  });
+})();</script>"""
+
+GUIDE_STYLE = """
+.guide{display:grid;grid-template-columns:184px minmax(0,44em);gap:32px;margin:1.5rem auto 3rem}
+.guide aside{position:sticky;top:1.5rem;align-self:start}
+.guide aside a{display:block;padding:.4rem 0;text-decoration:none;font-size:.9375rem}
+.guide aside a:hover,.guide .refs a:hover{text-decoration:underline}
+.guide .stamp,.guide .refs{font-size:.875rem;color:var(--muted)}
+.guide h1{margin:.5rem 0;font-size:clamp(1.5rem,3vw,2rem)}
+.guide .deck{font-size:1.125rem;line-height:1.7;text-wrap:balance}
+.guide section{margin-top:1.5rem;padding-top:1.35rem;border-top:1px solid var(--line)}
+.guide h2{display:flex;align-items:baseline;gap:.7em;font-size:1.25rem;line-height:1.5;margin:0;text-wrap:balance}
+.guide h2 span{font-size:.875rem;font-weight:400;color:var(--accent);font-variant-numeric:tabular-nums}
+.guide p{margin:.75rem 0;line-height:1.8;text-wrap:pretty}
+.guide .refs{display:flex;flex-direction:column;align-items:start;gap:.4rem;margin:.75rem 0 0}
+.guide .refs a{color:var(--accent);text-decoration-color:#bbc7d8;text-decoration-skip-ink:auto}
+.guide .refs a:hover{text-decoration-color:currentColor}
+@media(max-width:820px){.guide{display:block;margin-top:.5rem}.guide aside{position:static;margin:0 0 1rem;border-bottom:1px solid var(--line);padding:0 0 .5rem}.guide aside nav{display:flex;gap:.25rem 1rem;flex-wrap:wrap}.guide aside a{font-size:.875rem;padding:.2rem 0}.guide .stamp{display:none}}
+"""
+
+def render_guide(title, guide, out):
+    toc = []
+    sections = []
+    for number, section in enumerate(guide['sections'], 1):
+        anchor = _text(section['id'])
+        toc.append(f'<a href="#{anchor}">{_text(section["nav"])}</a>')
+        body = ''.join(f'<p>{_text(p)}</p>' for p in section['body'])
+        refs = ''.join(_external(label, url) for label, url in section['links'])
+        sections.append(f'<section id="{anchor}"><h2><span>{number:02d}</span>{_text(section["heading"])}</h2>{body}<div class="refs">{refs}</div></section>')
+    page = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{_text(guide['title'])} · {_text(title)}</title>{READING_FONT}<style>{BRIEF_STYLE}{TYPE_STYLE}{GUIDE_STYLE}</style></head>
+<body><a class="skip" href="#article">跳到正文</a><header class="wrap top"><a class="brand" href="index.html">{_text(title)}</a><nav aria-label="主导航"><a href="index.html">每日精选</a><a href="feed.xml">订阅 RSS</a>{FONT_CHOICE}</nav></header>
+<div class="wrap guide"><aside><div class="stamp">研究专题 · {_date(guide['date'])}</div><nav aria-label="专题目录">{''.join(toc)}</nav></aside>
+<main id="article"><h1>{_text(guide['title'])}</h1><p class="deck">{_text(guide['dek'])}</p><p>{_text(guide['intro'])}</p>
+{''.join(sections)}<footer><a href="index.html">回到每日精选</a></footer></main></div></body></html>"""
+    Path(out).write_text(page, encoding='utf-8')
 
 BRIEF_STYLE = '''
-:root{color-scheme:light;--page:#fff;--ink:#30343b;--muted:#687078;--line:#eceef0;--accent:#34558a;--reading:"临海体","LiSu","STLiti","Libian SC",serif;--small:.875rem;--body:1.0625rem;--heading:1.1875rem}
+:root{color-scheme:light;--page:#fff;--ink:#30343b;--muted:#565f69;--line:#e3e6e8;--accent:#34558a;--small:.875rem;--body:1.0625rem;--heading:1.1875rem}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--page);color:var(--ink);font:400 var(--body)/1.65 var(--reading);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{color:var(--accent)}button,input{font:inherit;color:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}::selection{background:#e4e8ee}
-.wrap{width:min(1240px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-10rem;left:1rem;padding:.7rem;background:white;z-index:10}.skip:focus{top:1rem}.top{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;border-bottom:1px solid var(--line)}.brand{font-size:var(--body);font-weight:400;text-decoration:none}.top nav{display:flex;gap:22px;align-items:center}.top nav a{font-size:var(--small);min-height:40px;display:flex;align-items:center;color:var(--muted);text-decoration:none}.top nav a:hover{color:var(--accent)}
+.wrap{width:min(1100px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-10rem;left:1rem;padding:.7rem;background:white;z-index:10}.skip:focus{top:1rem}.top{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;border-bottom:1px solid var(--line)}.brand{font-size:var(--body);font-weight:400;text-decoration:none}.top nav{display:flex;gap:22px;align-items:center}.top nav a{font-size:var(--small);min-height:40px;display:flex;align-items:center;color:var(--muted);text-decoration:none}.top nav a:hover{color:var(--accent)}
 .issue-layout{display:grid;grid-template-columns:184px minmax(0,1fr);gap:32px;align-items:start}.issue-sidebar{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin;padding:20px 4px 12px 0}.issue-nav-title{margin:0 0 10px;font-size:var(--small);font-weight:400;color:var(--muted)}.issue-nav-title span{margin-inline-start:8px}.issue-switcher>summary{display:none;cursor:pointer;min-height:44px;padding:9px 0;font-weight:400}.issue-switcher nav{position:relative}.issue-list{position:relative;list-style:none;margin:0;padding:0;display:grid;gap:4px}.issue-link{display:block;padding:8px 10px;border-inline-start:2px solid transparent;border-radius:0 3px 3px 0;text-decoration:none;overflow-wrap:anywhere}.issue-link:hover{background:#f7f8f9;color:var(--ink)}.issue-link[aria-current=page]{background:#f3f5f7;border-color:var(--accent)}.enhanced .issue-link[aria-current=page]{background:transparent;border-color:transparent}.issue-selection{position:absolute;inset:0 0 auto 0;height:var(--selection-height,0px);transform:translateY(var(--selection-y,0px));border-inline-start:2px solid var(--accent);border-radius:0 3px 3px 0;background:#f3f5f7;pointer-events:none}.issue-link[data-pending]{border-color:var(--accent);background:#f3f5f7}.issue-link-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:var(--small);font-variant-numeric:tabular-nums}.current-label{color:var(--accent);font-weight:400}.issue-link-title{display:block;margin-top:3px;font-size:.9375rem;line-height:1.6;text-wrap:pretty;overflow-wrap:anywhere}.switcher-date{font-size:var(--small);font-weight:400;color:var(--muted);margin-inline-start:12px}
-.issue-content{min-width:0}.mast{padding:16px 0 8px}.eyebrow{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}h1{font-size:1.5rem;font-weight:400;line-height:1.4;margin:0;overflow-wrap:anywhere;text-wrap:balance}.issue-overview{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;margin-top:5px}.intro{margin:0;color:var(--muted);font-size:var(--small)}.issue-meta{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:var(--small);color:var(--muted);font-variant-numeric:tabular-nums}
-.lead{margin:0 0 10px;color:var(--muted)}.lead h2{display:inline;font-size:var(--small);font-weight:400;margin:0 8px 0 0}.lead h2:after{content:"·";margin-inline-start:8px}.lead p{display:inline;margin:0;font-size:var(--small);line-height:1.65}.filters{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0}.filters button{padding:3px 0;min-height:32px;background:transparent;border:0;border-bottom:1px solid transparent;border-radius:0;color:var(--muted);font-size:var(--small)}.filters button[aria-pressed=true]{border-bottom-color:var(--ink);color:var(--ink)}.filters button:hover{color:var(--accent)}.reading-toolbar{display:flex;align-items:center;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;padding-bottom:6px;border-bottom:1px solid var(--line)}.reading-toolbar .issue-meta{margin:0}.js-only{display:none}.enhanced .js-only{display:flex}
-ol.reading-list{padding:0;margin:0;list-style:none;counter-reset:reading}.reading{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--line);counter-increment:reading}.reading:before{content:counter(reading,decimal-leading-zero);padding-top:2px;color:var(--muted);font-size:var(--small);font-variant-numeric:tabular-nums}.reading article{min-width:0}.reading-meta{display:flex;align-items:center;gap:3px 9px;flex-wrap:wrap;font-size:var(--small);color:var(--muted)}.kind{font-weight:400}.reading-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;margin-bottom:4px}.reading h2{font-size:var(--heading);font-weight:400;line-height:1.5;margin:0;overflow-wrap:anywhere;text-wrap:pretty}.reading h2 a{text-decoration:none}.reading h2 a:hover{text-decoration:underline}.reading-body{display:block}.summary{font-size:var(--body);line-height:1.65;margin:0}.why{margin:2px 0 0;color:var(--muted);font-size:1rem;line-height:1.6}.why strong{font-weight:400;margin-inline-end:6px}.why strong:after{content:"·";margin-inline-start:6px}.ext{display:none}.original{margin-top:2px;max-width:100%;color:var(--muted);font-size:var(--small);overflow-wrap:anywhere}.original summary{cursor:pointer;min-height:22px;list-style:none}.original summary::-webkit-details-marker{display:none}.original-label{white-space:nowrap}.original-label:after{content:"";display:inline-block;width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);margin-inline-start:6px}.original[open] .original-label:after{transform:translateY(1px) rotate(225deg)}.original .detail-body{contain:inline-size}.original p{margin:3px 0 5px}.original:hover .original-label{text-decoration:underline}
+.issue-content{min-width:0}.mast{padding:16px 0 8px}.eyebrow{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}h1{font-size:1.625rem;font-weight:600;line-height:1.4;margin:0;overflow-wrap:anywhere;text-wrap:balance}.issue-overview{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;margin-top:5px}.intro{margin:0;color:var(--muted);font-size:var(--small)}.issue-meta{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:var(--small);color:var(--muted);font-variant-numeric:tabular-nums}
+.lead{margin:0 0 10px;color:var(--muted)}.lead h2{display:inline;font-size:var(--small);font-weight:400;margin:0 8px 0 0}.lead h2:after{content:"·";margin-inline-start:8px}.lead p{display:inline;margin:0;font-size:1rem;line-height:1.7}.filters{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0}.filters button{padding:3px 0;min-height:32px;background:transparent;border:0;border-bottom:1px solid transparent;border-radius:0;color:var(--muted);font-size:var(--small)}.filters button[aria-pressed=true]{border-bottom-color:var(--ink);color:var(--ink)}.filters button:hover{color:var(--accent)}.reading-toolbar{display:flex;align-items:center;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;padding-bottom:6px;border-bottom:1px solid var(--line)}.reading-toolbar .issue-meta{margin:0}.js-only{display:none}.enhanced .js-only{display:flex}
+ol.reading-list{padding:0;margin:0;list-style:none;counter-reset:reading}.reading{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:10px 0;border-bottom:1px solid var(--line);counter-increment:reading}.reading:before{content:counter(reading,decimal-leading-zero);padding-top:2px;color:var(--muted);font-size:var(--small);font-variant-numeric:tabular-nums}.reading article{min-width:0}.reading-meta{display:flex;align-items:center;gap:3px 9px;flex-wrap:wrap;font-size:var(--small);color:var(--muted)}.kind{font-weight:400}.reading-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;margin-bottom:4px}.reading h2{font-size:var(--heading);font-weight:600;line-height:1.5;margin:0;overflow-wrap:anywhere;text-wrap:pretty}.reading h2 a{text-decoration:none}.reading h2 a:hover{text-decoration:underline}.reading-body{display:block}.summary{font-size:var(--body);line-height:1.75;margin:0;text-wrap:pretty;overflow-wrap:anywhere}.why{margin:4px 0 0;color:var(--muted);font-size:1rem;line-height:1.7;overflow-wrap:anywhere}.why strong{font-weight:400;margin-inline-end:6px}.why strong:after{content:"·";margin-inline-start:6px}.ext{display:none}.original{margin-top:2px;max-width:100%;color:var(--muted);font-size:var(--small);overflow-wrap:anywhere}.original summary{cursor:pointer;min-height:22px;list-style:none}.original summary::-webkit-details-marker{display:none}.original-label{white-space:nowrap}.original-label:after{content:"";display:inline-block;width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg);margin-inline-start:6px}.original[open] .original-label:after{transform:translateY(1px) rotate(225deg)}.original .detail-body{contain:inline-size}.original p{margin:3px 0 5px}.original:hover .original-label{text-decoration:underline}
 .past{margin-top:18px}.past summary{font-size:var(--small);font-weight:400;cursor:pointer;padding-block:8px;min-height:40px}.edition-note{color:var(--muted);font-size:var(--small);margin-top:12px}.subscribe-box{margin-top:14px;padding-top:16px;border-top:1px solid var(--line)}.subscribe-box label{display:block;font-size:var(--small);margin-bottom:6px}.copy-row{display:flex;gap:10px;align-items:stretch}.copy-row input{min-width:0;flex:1;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:3px;font-size:1rem}.copy-row button{background:#f3f5f7;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:8px 16px;min-height:40px;font-size:var(--small)}.copy-row button:hover{background:#e9edf2}.copy-status{min-height:1.6em;margin:6px 0;font-size:var(--small)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.empty{padding:24px 0}footer{padding:20px 0;margin-top:20px;color:var(--muted);font-size:var(--small)}footer p{margin:8px 0}footer nav{display:flex;gap:18px;flex-wrap:wrap}
 @media(prefers-reduced-motion:no-preference){.issue-selection{transition:transform 220ms cubic-bezier(.2,0,0,1),height 220ms cubic-bezier(.2,0,0,1)}.issue-content{transition:opacity 180ms ease-out,transform 220ms ease-out}.issue-content.is-exiting{opacity:0;transform:translateY(-2px);transition-duration:100ms}.issue-content.is-entering{opacity:0;transform:translateY(6px)}.issue-link{transition:background-color 140ms ease-out,border-color 140ms ease-out}.filters button,.copy-row button{transition:background-color 140ms ease-out,border-color 140ms ease-out,color 140ms ease-out,scale 120ms ease-out}.filters button:active,.copy-row button:active{scale:.96}.reading h2 a{transition:color 120ms ease-out}.original-label:after{transition:transform 180ms ease-out}}
 @media(max-width:820px){.issue-layout{grid-template-columns:minmax(0,1fr);gap:0}.issue-sidebar{position:static;max-height:none;overflow:visible;padding:6px 0 0}.issue-nav-title{display:none}.issue-switcher{border-bottom:1px solid var(--line)}.issue-switcher>summary{display:list-item}.issue-switcher[open]{padding-bottom:10px}.issue-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.mast{padding-top:14px}.issue-overview{display:block}.issue-meta{margin-top:6px}}
@@ -505,13 +567,17 @@ def render_brief(config, edition, editions, out, prefix=''):
     date_meta = f'<time datetime="{day}">{day.replace("-", ".")}</time>' if day else '第一期正在整理'
     lead = f'<section class="lead" aria-labelledby="lead-title"><h2 id="lead-title">本期看点</h2><p>{_text(edition["lead"])}</p></section>' if edition else '<p class="empty">第一期精选正在整理。发布后会出现在这里，也可以通过 RSS 阅读。</p>'
     feed_url = urljoin(config['site_url'], 'feed.xml')
+    issue_html = _text(issue_name)
+    if issue_name.startswith(title + '｜'):
+        issue_html = f'<span class="publication">{_text(title)}｜</span>{_text(issue_name[len(title) + 1:])}'
+    guide_link = f'<a class="guide-link" href="{prefix}harness.html">RSI 专题</a>' if config.get('research_guide') else ''
     font_link = READING_FONT.replace('href="assets/', f'href="{prefix}assets/')
     html = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{_text(issue_name)}{(' · ' + day) if day else ''}</title><meta name="description" content="{_text(config['description'])}"><link rel="alternate" type="application/rss+xml" href="{prefix}feed.xml" title="{_text(title)}">{font_link}<style>{BRIEF_STYLE}</style></head>
-<body><a class="skip" href="#issue-content">跳到本期内容</a><header class="wrap top"><a class="brand" href="{prefix}index.html">{_text(title)}</a><nav aria-label="主导航"><a href="#issues">每期主题</a><a class="subscribe" href="#subscribe">订阅 RSS</a></nav></header>
-<p id="navigation-status" class="sr-only" role="status"></p><div class="wrap issue-layout">{issue_navigation}<main class="issue-content" id="issue-content" tabindex="-1"><section class="mast" aria-labelledby="title"><p class="eyebrow">{_text(config.get("brief_tagline", config["title"]))}</p><h1 id="title">{_text(issue_name)}</h1><div class="issue-overview"><p class="intro">{_text(keywords or config['description'])}</p></div></section>
+<title>{_text(issue_name)}{(' · ' + day) if day else ''}</title><meta name="description" content="{_text(config['description'])}"><link rel="alternate" type="application/rss+xml" href="{prefix}feed.xml" title="{_text(title)}">{font_link}<style>{BRIEF_STYLE}{TYPE_STYLE}</style></head>
+<body><a class="skip" href="#issue-content">跳到本期内容</a><header class="wrap top"><a class="brand" href="{prefix}index.html">{_text(title)}</a><nav aria-label="主导航">{guide_link}<a class="jump-issues" href="#issues">每期主题</a><a class="subscribe" href="#subscribe">订阅 RSS</a>{FONT_CHOICE}</nav></header>
+<p id="navigation-status" class="sr-only" role="status"></p><div class="wrap issue-layout">{issue_navigation}<main class="issue-content" id="issue-content" tabindex="-1"><section class="mast" aria-labelledby="title"><p class="eyebrow">{_text(config.get("brief_tagline", config["title"]))}</p><h1 id="title">{issue_html}</h1><div class="issue-overview"><p class="intro">{_text(keywords or config['description'])}</p></div></section>
 {lead}<section id="reading" aria-label="本期精选"><div class="reading-toolbar"><div class="filters js-only" role="group" aria-label="按内容类型筛选"><button type="button" data-filter="" aria-pressed="true">全部 {len(items)}</button>{filters}</div><div class="issue-meta"><span>{date_meta}</span><span>{len(items)} 条 · 约 {minutes} 分钟</span></div></div><p id="filter-status" class="sr-only" role="status"></p><ol class="reading-list">{''.join(cards)}</ol></section>
-<details class="past"><summary>这 {len(items)} 条怎么选出来的</summary><div class="detail-body"><p class="edition-note">先轮询完整来源池，再比较候选；找到十篇不会结束检索。每天参考过去七天读过的领域、形式和来源，适当补充缺少的视角；每周结合近四周的覆盖与新进展调整重点，不固定每天的分类名额。论文最多四成，质量优先，不凑数。</p>{weekly_html}{coverage_html}</div></details>
+<details class="past"><summary>这 {len(items)} 条怎么选出来的</summary><div class="detail-body"><p class="edition-note">先检查完整来源池，再比较候选。优先看系统怎样提出、验证和保留下一轮的改动，也关注改进失败或无法迁移的证据。按周调整阅读侧重，论文最多四成。</p>{weekly_html}{coverage_html}</div></details>
 <section class="subscribe-box" id="subscribe" aria-label="订阅每日精选"><label for="rss-url">把这个地址加入你的 RSS 阅读器</label><div class="copy-row"><input id="rss-url" readonly value="{_text(feed_url)}"><button id="copy-rss" type="button">复制地址</button></div><p class="copy-status" id="copy-status" role="status"></p></section></main></div>
 <footer class="wrap"><nav aria-label="更多资料">{source_table_link}<a href="{prefix}archive.html#catalog">原始目录</a><a href="{prefix}archive.html">全部候选资料</a><a href="{prefix}feed.xml">打开 RSS</a></nav><p>精选日期与原文发布日期分别标注；没有新一期时，保留最近一期。</p></footer><script>{BRIEF_SCRIPT}</script></body></html>'''
     Path(out).write_text(html, encoding='utf-8')
@@ -528,6 +594,8 @@ def render_site(config, items, catalog, status, out):
     archive = (out / 'index.html').read_text(encoding='utf-8')
     archive = archive.replace('<nav aria-label="主导航">', '<nav aria-label="主导航"><a class="navlink" href="index.html">每日精选</a>')
     (out / 'archive.html').write_text(archive, encoding='utf-8')
+    if config.get('research_guide'):
+        render_guide(config['title'], config['research_guide'], out / 'harness.html')
     editions = config['editions']
     render_brief(config, editions[0] if editions else None, editions, out / 'index.html')
     (out / 'issues').mkdir(exist_ok=True)

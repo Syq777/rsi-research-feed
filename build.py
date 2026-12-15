@@ -405,6 +405,11 @@ def build(root, topic, offline, site_url, out, fetch=download, renderer=None):
     from reading_notes import latest_report, render_notes
     reading_report = latest_report(root, topic)
     cfg['reading_notes'] = reading_report is not None
+    if cfg.get('research_guide'):
+        guide_id = cfg['research_guide']
+        if not ID.fullmatch(guide_id):
+            raise ValueError("invalid research guide ID")
+        cfg['research_guide'] = read_json(root / "topics" / f"{guide_id}.json")
     catalog = read_json(root / cfg["catalog"]) if cfg.get("catalog") else []
     if not isinstance(catalog, list) or any(not isinstance(row, dict) for row in catalog):
         raise ValueError("catalog must be an array of objects")

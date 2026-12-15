@@ -54,6 +54,27 @@ class DigestTests(unittest.TestCase):
         self.assertEqual(len({x['event_id'] for x in selected}), 2)
         self.assertNotIn('event-2', {x['event_id'] for x in selected})
 
+    def test_rsi_guide_and_nested_links_stay_separate_from_daily_items(self):
+        from render_site import render_site
+        root = Path(__file__).resolve().parents[1]
+        cfg = build.load_config(root, 'rsi')
+        cfg['research_guide'] = json.loads((root/'topics/rsi-harness.json').read_text())
+        day = '2026-12-15'
+        edition = json.loads((root/'editions/rsi'/f'{day}.json').read_text())
+        cfg.update(site_url='https://example.org/', editions=[edition])
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            render_site(cfg, edition['items'], [], [], out)
+            home = (out/'index.html').read_text()
+            self.assertIn('href="harness.html"', home)
+            self.assertIn('href="../harness.html"', (out/'issues'/f'{day}.html').read_text())
+            self.assertIn('aria-label="正文字体"', home)
+            self.assertEqual(home.count('class="reading"'), len(edition['items']))
+            guide = (out/'harness.html').read_text()
+            self.assertIn('2612.14010', guide)
+            self.assertIn('2603.19461', guide)
+            self.assertNotIn('class="reading"', guide)
+
     def test_end_to_end_brief_rss_archive_and_no_fake_next_day(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp).resolve()
