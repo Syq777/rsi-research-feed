@@ -1,12 +1,13 @@
 {
   "date": "2026-12-16",
-  "status": "in_progress",
+  "status": "completed",
   "completed": [
     "同步至 fb93ce4，确认今日未发。近七天实际3期30条，工程13、方法6、科研4、安全3、观点2、产业2。历史自11月26日开始，未满四周。12月2日已全量月审，15日另验六个新增入口。",
     "191 个动态入口已全数尝试，另记 9 项无地址。163 个返回可读列表，20 个待浏览器核对，6 个受限，1 个部分付费，Import AI 传输重试后仍失败。6 个新入口均返回链接。",
     "全池 13,142 条链接记录，含导航、重复，机器命中 1,313 条。比较 50 项，22 项按列表、日期或局部预览排除，另核读原文 11 篇、摘要 16 篇、访谈字幕 1 份，入围 10 项。本周侧重方法和评测安全。",
     "生成《RSI 十条｜这次改对了，下一次还管用吗？》。工程、研究各 2，评测和访谈各 1，论文含团队技术报告 4。核过日期、去重、实验口径和未证实的边界。",
-    "37 项测试通过。9 个归档 RSS 全部成功，check_daily 本地校验通过。核对 10 条摘要与理由、当周重点、往期互链、150 条精选 RSS 和 276 行来源表，其中 200 项为当日检查。"
+    "37 项测试通过。9 个归档 RSS 全部成功，check_daily 本地校验通过。核对 10 条摘要与理由、当周重点、往期互链、150 条精选 RSS 和 276 行来源表，其中 200 项为当日检查。",
+    "提交 1107793 的 Actions 构建和 Pages 部署均成功。check_daily --live 实测首页、12 月 16 日期刊和 RSS 十条一致。额外 GET 验证上一期互链、关键词、推荐理由、周重点、来源 HTML 和 CSV。已核对本机每日 08:30 定时任务持续启用。"
   ],
   "evidence": [
     "topics/rsi-harness.json",
@@ -24,6 +25,20 @@
     "public/sources.csv",
     "public/sources.html"
   ],
-  "stage": "verified_local",
-  "next": "推送到 main，等待对应 Pages 成功，执行线上 GET 验收。"
+  "stage": "published",
+  "next": "北京时间 12 月 17 日继续按全池轮询、跨来源比较、原文核验和上线复查流程执行。关注哪些改动能在未见任务、撤掉反馈或更换模型后留下收益。",
+  "objective": "12 月 16 日 RSI 每日精选和 RSS 发布与线上核验",
+  "completed_at": "2026-12-16T00:54:52.833151+00:00",
+  "publication": {
+    "commit": "1107793af863939fcc51f30140ddda5e7c2a4791",
+    "workflow_run_id": 49687612210,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/49687612210",
+    "conclusion": "success",
+    "site_url": "https://syq777.github.io/rsi-research-feed/",
+    "live_check": {
+      "date": "2026-12-16",
+      "items": 10,
+      "verified": "live"
+    }
+  }
 }
