@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "status": "in_progress",
+  "completed": [
+    "同步至 fb93ce4，确认今日未发。近七天实际3期30条，工程13、方法6、科研4、安全3、观点2、产业2。历史自11月26日开始，未满四周。12月2日已全量月审，15日另验六个新增入口。",
+    "191 个动态入口已全数尝试，另记 9 项无地址。163 个返回可读列表，20 个待浏览器核对，6 个受限，1 个部分付费，Import AI 传输重试后仍失败。6 个新入口均返回链接。",
+    "全池 13,142 条链接记录，含导航、重复，机器命中 1,313 条。比较 50 项，22 项按列表、日期或局部预览排除，另核读原文 11 篇、摘要 16 篇、访谈字幕 1 份，入围 10 项。本周侧重方法和评测安全。",
+    "生成《RSI 十条｜这次改对了，下一次还管用吗？》。工程、研究各 2，评测和访谈各 1，论文含团队技术报告 4。核过日期、去重、实验口径和未证实的边界。",
+    "37 项测试通过。9 个归档 RSS 全部成功，check_daily 本地校验通过。核对 10 条摘要与理由、当周重点、往期互链、150 条精选 RSS 和 276 行来源表，其中 200 项为当日检查。"
+  ],
+  "evidence": [
+    "topics/rsi-harness.json",
+    "research/source-audits/2026-12-02-rsi.json",
+    "research/source-audits/2026-12-15-rsi.json",
+    "research/polls/2026-12-16-rsi.json",
+    "research/polls/2026-12-16-rsi-retries.json",
+    "research/reviews/2026-12-16-rsi.json",
+    "weeks/2026-W51-rsi.json",
+    "research/2026-12-16-rsi.md",
+    "editorial/rsi.json",
+    "editions/rsi/2026-12-16.json",
+    "public/issues/2026-12-16.html",
+    "public/feed.xml",
+    "public/sources.csv",
+    "public/sources.html"
+  ],
+  "stage": "verified_local",
+  "next": "推送到 main，等待对应 Pages 成功，执行线上 GET 验收。"
+}

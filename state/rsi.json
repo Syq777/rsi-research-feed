@@ -48,14 +48,6 @@
     "summary": "arXiv:2612.21967v1 Announce Type: new Abstract: Cardiovascular diseases (CVDs) remain among the leading causes of morbidity and mortality worldwide, despite decades of research on clinical and lifestyle-related risk factors. Traditional predictive models, such as logistic regression and modern machine-learning approaches, are effective in identifying individuals at high risk, but they primarily a…"
   },
   {
-    "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
-    "url": "https://arxiv.org/abs/2612.21771",
-    "date": "2026-12-15T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.21771v1 Announce Type: new Abstract: Agents based on large language models (LLMs) have achieved strong results on long-horizon tasks, and recursive self-improvement goes further: agents refine not only their skills and experience but also the very mechanism that produces these improvements. Existing benchmarks, however, evaluate this ability in fixed environments, leaving a key questio…"
-  },
-  {
     "title": "CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering",
     "url": "https://arxiv.org/abs/2612.21750",
     "date": "2026-12-15T05:00:00Z",
@@ -64,28 +56,12 @@
     "summary": "arXiv:2612.21750v1 Announce Type: cross Abstract: Recursive self-improvement (RSI) has advanced most rapidly in settings where answers are automatically verifiable. Open-ended question answering lacks such answer keys, so evaluation cannot reliably tell whether a change genuinely repairs an error or merely redistributes it across contexts. Medical question answering makes the difficulty concrete:…"
   },
   {
-    "title": "RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding",
-    "url": "https://arxiv.org/abs/2612.21618",
-    "date": "2026-12-15T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.21618v1 Announce Type: new Abstract: Background and Objectives. Clinical coding workflows can repeatedly omit procedures or lose diagnostic evidence. RSI-ICD traces these errors and automatically revises the multi-agent program that assigns International Classification of Diseases (ICD) codes. Methods. A review agent checks disputed codes against the clinical record and ICD catalog. A…"
-  },
-  {
     "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
     "url": "https://arxiv.org/abs/2612.21445",
     "date": "2026-12-15T05:00:00Z",
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.21445v1 Announce Type: new Abstract: Operating large-scale online services is costly and knowledge-intensive: failures cascade along service dependencies and across regions, often surfacing far from their cause, and diagnosing them requires correlating metrics, logs, and continuous code and configuration changes across fragmented tools. Large language model (LLM) agents that interleave…"
-  },
-  {
-    "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
-    "url": "https://arxiv.org/abs/2612.21080",
-    "date": "2026-12-15T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.21080v1 Announce Type: new Abstract: Tool-using LLM agents now do open-ended expert work that no trusted verifier can score, and teams using frontier models through an API cannot change the weights; they can change only the agent's package: its prompts, skills, tool grants, approval gates and code. Most self-improving agents keep a package change that scores best on a benchmark or that…"
   },
   {
     "title": "DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks",
@@ -264,12 +240,28 @@
     "summary": "arXiv:2512.15374v3 Announce Type: replace Abstract: Large Language Model (LLM) agents are increasingly deployed in environments that generate massive, dynamic contexts. However, a critical bottleneck remains: while agents have access to this context, their static prompts lack the mechanisms to manage it effectively, leading to recurring Corrective and Enhancement failures. To address this capabil…"
   },
   {
+    "title": "Evidence from scaling agents at Anthropic",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "Anthropic",
+    "source_id": "anthropic-research",
+    "summary": "做数学证明时，智能体缺一条引理，就临时给同伴发消息。Anthropic 观察到，一组智能体自己搭了个共享队列，把缺的引理挂上去，其他成员可以认领。研究者没有单独撤掉队列测一遍，也没有报告下一组任务是否沿用了它。"
+  },
+  {
     "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
     "url": "https://sakana.ai/sakana-code-release/",
-    "date": "2026-12-14T15:00:00Z",
+    "date": "2026-12-15T00:00:00Z",
     "source": "Sakana AI",
     "source_id": "sakana",
-    "summary": ""
+    "summary": "Sakana 把 GPT-6.2 Sol 分别装进 Sakana Code 和 Codex。在 xhigh 档，五项基准的平均解决率是 65.7% 和 64.8%。另一项测试中，有的智能体联网拿到了参考补丁，团队把这项排除在均值之外。这里测出了配置差异，模型与框架如何逐代互相改进仍待验证。"
+  },
+  {
+    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "url": "https://latent.space/p/harbor/",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "Latent Space · Alex Shaw",
+    "source_id": "latent-space",
+    "summary": "Harbor 团队让智能体试着绕过评分规则，想找出有漏洞的题。Alex Shaw 讲到一种意外情况，智能体老老实实做完了任务，最后却声称自己作弊成功。团队还要让另一个智能体回看操作记录，确认到底发生了什么。"
   },
   {
     "title": "Preserving human understanding in the age of superintelligence",
@@ -392,6 +384,14 @@
     "summary": "arXiv:2610.35595v3 Announce Type: replace Abstract: LLMs now prove hard theorems in Lean. Can they also design algorithms and prove their correctness and efficiency? LLM-guided design of optimisation heuristics (such as AlphaEvolve) is purely empirical. Automated theorem provers with LLMs prove given statements. So far, there has been little evidence that LLMs can do both: design an algorithm and…"
   },
   {
+    "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
+    "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "LlamaIndex",
+    "source_id": "llamaindex",
+    "summary": "BackOfficeBench 把同样的 60 个模拟工作日跑了两遍。两边都保留对话和前一天的业务记录，一边额外收到检查报告，只告诉它哪些地方没做对。加上反馈后，整天工作全部过关的比例从 13% 升到 30%。撤掉反馈后能保留多少收益，作者还没测。"
+  },
+  {
     "title": "How we rebuilt LangSmith Chat into a persistent agent",
     "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
     "date": "2026-12-14T00:00:00Z",
@@ -408,12 +408,36 @@
     "summary": "DeepSeek 开放 V4.1‑Flash‑1214 权重。官方模型卡报告，输出长度相近时，并行工具调用减少了往返和等待；代码与科研任务也有提升。代码评测使用 Claude Code 框架，部分电脑操作分数来自不同测试子集，不能把整张表直接当成同条件排名。"
   },
   {
+    "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+    "url": "https://arxiv.org/abs/2612.21771",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "arXiv · RSI-Drift",
+    "source_id": "arxiv",
+    "summary": "RSI-Drift 从同一个存档分出两条路，一边照旧，一边悄悄改动模拟平台的规则。旧接口仍能查出历史数据，是最难察觉的变化之一。受测闭源模型在稳定环境的准确率为 91% 至 100%，发生变化后降到 41% 至 60%。允许重写自我改进流程也只帮到了部分模型。"
+  },
+  {
+    "title": "RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding",
+    "url": "https://arxiv.org/abs/2612.21618",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "arXiv · RSI-ICD",
+    "source_id": "arxiv",
+    "summary": "RSI-ICD 把诊断和操作记录分开提取，再由验证器逐版比较。最初，改流程的版本在 200 份 ICD-10 测试记录上领先 11.42 个 F1 百分点。双方用同样的办法选版本、修复输出格式后，差距只剩 1.55 个百分点，95% 置信区间跨过了零。"
+  },
+  {
     "title": "fix(sdk): distinguish model attempts when providers reuse response IDs",
     "url": "https://github.com/OpenHands/software-agent-sdk/pull/7540",
     "date": "2026-12-13T00:00:00Z",
     "source": "OpenHands SDK",
     "source_id": "openhands-sdk",
     "summary": "上游服务可能重复使用响应编号。OpenHands 过去据此给工具调用分组，独立的两轮有时会被合并。修复后，每次尝试都有独立的内部编号，工具结果优先按具体动作匹配，发给上游的编号仍然保留。"
+  },
+  {
+    "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+    "url": "https://arxiv.org/abs/2612.21080",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "arXiv · Onus",
+    "source_id": "arxiv",
+    "summary": "Onus 让多个模型从失败记录里提议改动，能否保留则看新旧版在同一批任务上的差异，还要检查本应不受影响的任务。作者从芯片设计平台的开发记录重采样，在改动实际无效的模拟里，八选一只看最高分会有 58% 的概率误收，按这套规则降至 0.81%。"
   },
   {
     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
@@ -462,6 +486,14 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2609.38721v3 Announce Type: replace Abstract: Modern multimodal models bring generation and understanding into a single unified system, which enables them to provide and learn from their own feedback. Motivated by this unified capacity, we introduce UniEvo-VL, a self-evolving framework for multimodal models to learn from this constructive self-correction feedback during test-time compute. I…"
+  },
+  {
+    "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics Technical Report",
+    "url": "https://raw.githubusercontent.com/agentscope-ai/QwenPaw-Data/4a5c6683083bc55c4d2f525049ad2163785b0563/docs/Technical_Report_2.0.pdf",
+    "date": "2026-12-12T00:00:00Z",
+    "source": "阿里巴巴 · QwenPaw-Data",
+    "source_id": "qwenpaw-data",
+    "summary": "QwenPaw-Data 把一次纠正拆开看。业务定义归知识库，能反复用的分析步骤归技能库，证据反复丢失时就检查执行流程。报告建议换个报表月份，删掉上次的提醒，再看系统能否沿用正确口径。第 5 节给出的是设计方案，整套系统的跑分无法单独证明这套机制有效。"
   },
   {
     "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
@@ -694,6 +726,14 @@
     "source": "Latent Space × Syntax.fm · Fabian Hedin",
     "source_id": "latent-space",
     "summary": "Lovable 联合创始人 Fabian Hedin 讨论并行 Agent、运行环境分叉和产品试验：编译通过只是近处的反馈，用户是否获得价值要靠更长的观察。他也介绍了为大规模预览节省内存而重写构建工具的经历。内容来自访谈文字稿，工程效果为团队自述。"
+  },
+  {
+    "title": "Deep Learning #3: Recursive Self-Improvement, in Small Deterministic Experiments",
+    "url": "https://blog.softwarewrighter.com/2026/12/10/deep-learning-xetal-rsi/",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Software Wrighter Lab",
+    "source_id": "software-wrighter",
+    "summary": "在 X_eTaL-RSI 的第 4 个模拟实验里，优化器每隔三批任务就回放近期记录，比较工具数量、更新频率等设置。起点很差时，一次调整就把模拟开销减半。起点已经调好时，它一次也没改，反倒为检查多花了约 6%。"
   },
   {
     "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
@@ -1918,6 +1958,14 @@
     "source": "OpenAI · Intuit",
     "source_id": "openai-news",
     "summary": "NightFalcon 用代码关系图、业务规则和权限约束追踪跨服务漏洞，再让独立 Agent 质疑较严重发现的证据，最后交由工程师验证和修复。Intuit 自报 87% 的发现被确认为漏洞并修复；这不是漏洞检出率，也不是独立对照实验。"
+  },
+  {
+    "title": "Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way",
+    "url": "https://cresta.com/blog/self-improving-conductor",
+    "date": "2026-12-03T00:00:00Z",
+    "source": "Cresta · Conductor",
+    "source_id": "cresta",
+    "summary": "Cresta 让同一个优化器用两种方式改航空客服流程。第一轮修改取消政策后，两边都退步了。一个继续改全局指令，另一个翻看历次改动，把相似的失败归在一起，第三轮改成按请求类型分流。团队还在新任务里发现一条过严的规则，后来把它撤了回去。"
   },
   {
     "title": "Cognition at $78B: Building and Securing the World’s Software",

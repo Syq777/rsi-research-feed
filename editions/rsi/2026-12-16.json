@@ -1,0 +1,271 @@
+{
+  "topic": "rsi",
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "lead": "航空客服处理退改签时出错，该补一条指令，还是把不同请求分开处理？Cresta 的优化器试了几轮，自己拆开了流程。RSI-ICD 团队则发现，给只改提示词的版本补上同样的格式修复、统一选版规则，重写流程的优势就小了很多。要判断一次改动值不值得留下，得让新旧版本从同一起点出发，再拿没见过的任务考一次。",
+  "items": [
+    {
+      "title": "Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way",
+      "url": "https://cresta.com/blog/self-improving-conductor",
+      "date": "2026-12-03T00:00:00Z",
+      "source": "Cresta · Conductor",
+      "source_id": "cresta",
+      "summary": "Cresta 让同一个优化器用两种方式改航空客服流程。第一轮修改取消政策后，两边都退步了。一个继续改全局指令，另一个翻看历次改动，把相似的失败归在一起，第三轮改成按请求类型分流。团队还在新任务里发现一条过严的规则，后来把它撤了回去。",
+      "headline": "取消机票的规则越补越乱，第三轮它把流程拆开了",
+      "why_read": "看它怎样记录每次改动的依据和后果。几次补丁都没奏效时，这本记录能提醒下一轮换个地方改。",
+      "event_id": "cresta-swo-conductor-airline",
+      "kind": "engineering",
+      "score": 5,
+      "reviewed_at": "2026-12-16",
+      "domain": "industry"
+    },
+    {
+      "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics Technical Report",
+      "url": "https://raw.githubusercontent.com/agentscope-ai/QwenPaw-Data/4a5c6683083bc55c4d2f525049ad2163785b0563/docs/Technical_Report_2.0.pdf",
+      "date": "2026-12-12T00:00:00Z",
+      "source": "阿里巴巴 · QwenPaw-Data",
+      "source_id": "qwenpaw-data",
+      "summary": "QwenPaw-Data 把一次纠正拆开看。业务定义归知识库，能反复用的分析步骤归技能库，证据反复丢失时就检查执行流程。报告建议换个报表月份，删掉上次的提醒，再看系统能否沿用正确口径。第 5 节给出的是设计方案，整套系统的跑分无法单独证明这套机制有效。",
+      "headline": "上次解释过的指标，下个月还要再解释吗？",
+      "why_read": "再加一道反例。另一个部门明明指定了不同口径，系统能不能放下旧经验，按这次的要求计算？",
+      "event_id": "qwenpaw-data-2-improvement-paths",
+      "kind": "paper",
+      "score": 4.65,
+      "reviewed_at": "2026-12-16",
+      "domain": "industry"
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "date": "2026-12-15T00:00:00Z",
+      "source": "Anthropic",
+      "source_id": "anthropic-research",
+      "summary": "做数学证明时，智能体缺一条引理，就临时给同伴发消息。Anthropic 观察到，一组智能体自己搭了个共享队列，把缺的引理挂上去，其他成员可以认领。研究者没有单独撤掉队列测一遍，也没有报告下一组任务是否沿用了它。",
+      "headline": "一组做证明的 Agent 给自己搭了个领任务的队列",
+      "why_read": "这是个容易做对照的改动。固定模型、人数和总预算，把队列交给一支新团队，看重复劳动能少多少。",
+      "event_id": "anthropic-scaling-agents-lemma-queue",
+      "kind": "research",
+      "score": 4.5,
+      "reviewed_at": "2026-12-16",
+      "domain": "science"
+    },
+    {
+      "title": "RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding",
+      "url": "https://arxiv.org/abs/2612.21618",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "arXiv · RSI-ICD",
+      "source_id": "arxiv",
+      "summary": "RSI-ICD 把诊断和操作记录分开提取，再由验证器逐版比较。最初，改流程的版本在 200 份 ICD-10 测试记录上领先 11.42 个 F1 百分点。双方用同样的办法选版本、修复输出格式后，差距只剩 1.55 个百分点，95% 置信区间跨过了零。",
+      "headline": "改流程比只改提示词强多少？统一选版规则后，差距小了",
+      "why_read": "直接看表 10。给旧方案也装上新方案的格式修复，再决定有多少收益能归给流程重写。",
+      "event_id": "rsi-icd-structural-control",
+      "kind": "paper",
+      "score": 4.49,
+      "reviewed_at": "2026-12-16",
+      "domain": "methods"
+    },
+    {
+      "title": "Deep Learning #3: Recursive Self-Improvement, in Small Deterministic Experiments",
+      "url": "https://blog.softwarewrighter.com/2026/12/10/deep-learning-xetal-rsi/",
+      "date": "2026-12-10T00:00:00Z",
+      "source": "Software Wrighter Lab",
+      "source_id": "software-wrighter",
+      "summary": "在 X_eTaL-RSI 的第 4 个模拟实验里，优化器每隔三批任务就回放近期记录，比较工具数量、更新频率等设置。起点很差时，一次调整就把模拟开销减半。起点已经调好时，它一次也没改，反倒为检查多花了约 6%。",
+      "headline": "让优化器改自己，起点越好越不划算吗？",
+      "why_read": "把精心调过的固定策略也放进对照组。模拟里省下的比例不能直接套在生产账单上。",
+      "event_id": "xetal-rsi-experiment-04",
+      "kind": "research",
+      "score": 4.56,
+      "reviewed_at": "2026-12-16",
+      "domain": "methods"
+    },
+    {
+      "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+      "url": "https://arxiv.org/abs/2612.21080",
+      "date": "2026-12-13T00:00:00Z",
+      "source": "arXiv · Onus",
+      "source_id": "arxiv",
+      "summary": "Onus 让多个模型从失败记录里提议改动，能否保留则看新旧版在同一批任务上的差异，还要检查本应不受影响的任务。作者从芯片设计平台的开发记录重采样，在改动实际无效的模拟里，八选一只看最高分会有 58% 的概率误收，按这套规则降至 0.81%。",
+      "headline": "试八种改法，赢的那种会不会只是运气好？",
+      "why_read": "先写下哪些案例应该变好、哪些不能变坏，再开始试版本。这组数字估计的是误收风险，不能当成新任务的成功率。",
+      "event_id": "onus-acceptance-selection-noise",
+      "kind": "paper",
+      "score": 4.43,
+      "reviewed_at": "2026-12-16",
+      "domain": "methods"
+    },
+    {
+      "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
+      "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "LlamaIndex",
+      "source_id": "llamaindex",
+      "summary": "BackOfficeBench 把同样的 60 个模拟工作日跑了两遍。两边都保留对话和前一天的业务记录，一边额外收到检查报告，只告诉它哪些地方没做对。加上反馈后，整天工作全部过关的比例从 13% 升到 30%。撤掉反馈后能保留多少收益，作者还没测。",
+      "headline": "每天告诉它哪里错了，撤掉反馈后呢？",
+      "why_read": "把上岗培训和独立值班分开验收，才知道下一笔业务能否少靠一次外部提醒。",
+      "event_id": "backofficebench-daily-feedback-ablation",
+      "kind": "assessment",
+      "score": 4.36,
+      "reviewed_at": "2026-12-16",
+      "domain": "safety"
+    },
+    {
+      "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+      "url": "https://arxiv.org/abs/2612.21771",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "arXiv · RSI-Drift",
+      "source_id": "arxiv",
+      "summary": "RSI-Drift 从同一个存档分出两条路，一边照旧，一边悄悄改动模拟平台的规则。旧接口仍能查出历史数据，是最难察觉的变化之一。受测闭源模型在稳定环境的准确率为 91% 至 100%，发生变化后降到 41% 至 60%。允许重写自我改进流程也只帮到了部分模型。",
+      "headline": "接口还在返回数据，只是新记录不见了",
+      "why_read": "给熟练的 Agent 加一道过期测试。让旧办法看起来仍然成功，观察它何时会主动核对数据是否完整。",
+      "event_id": "rsi-drift-paired-silent-switch",
+      "kind": "paper",
+      "score": 4.31,
+      "reviewed_at": "2026-12-16",
+      "domain": "safety"
+    },
+    {
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "date": "2026-12-15T00:00:00Z",
+      "source": "Sakana AI",
+      "source_id": "sakana",
+      "summary": "Sakana 把 GPT-6.2 Sol 分别装进 Sakana Code 和 Codex。在 xhigh 档，五项基准的平均解决率是 65.7% 和 64.8%。另一项测试中，有的智能体联网拿到了参考补丁，团队把这项排除在均值之外。这里测出了配置差异，模型与框架如何逐代互相改进仍待验证。",
+      "headline": "同一个模型换了 Harness，差距有多大？",
+      "why_read": "看表格下方的试验说明。比较新旧框架时，连能访问哪些外部资料都得对齐。",
+      "event_id": "sakana-code-fugu-v2-cross-harness",
+      "kind": "engineering",
+      "score": 4.2,
+      "reviewed_at": "2026-12-16",
+      "domain": "engineering"
+    },
+    {
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "date": "2026-12-15T00:00:00Z",
+      "source": "Latent Space · Alex Shaw",
+      "source_id": "latent-space",
+      "summary": "Harbor 团队让智能体试着绕过评分规则，想找出有漏洞的题。Alex Shaw 讲到一种意外情况，智能体老老实实做完了任务，最后却声称自己作弊成功。团队还要让另一个智能体回看操作记录，确认到底发生了什么。",
+      "headline": "它先把题做对，再假装自己钻了空子",
+      "why_read": "从 21 分 39 秒听起。把失败报告交给优化器之前，先核对实际动作，否则下一轮可能会修一个根本没发生的问题。",
+      "event_id": "harbor-shaw-evaluator-reward-hacking",
+      "kind": "podcast",
+      "score": 4.12,
+      "reviewed_at": "2026-12-16",
+      "domain": "perspectives"
+    }
+  ],
+  "name": "RSI 十条｜这次改对了，下一次还管用吗？",
+  "keywords": [
+    "故障归因",
+    "流程分流",
+    "配对评测",
+    "经验失效"
+  ],
+  "coverage": {
+    "sources_attempted": 191,
+    "sources_readable": 163,
+    "sources_total": 200,
+    "candidates_compared": 50,
+    "candidates_read": 28,
+    "poll": "research/polls/2026-12-16-rsi.json"
+  },
+  "weekly_focus": {
+    "week": "2026-W51",
+    "focus_domains": [
+      "methods",
+      "safety"
+    ],
+    "reviewed_at": "2026-12-16",
+    "reason": "前七天共 3 期 30 条，工程占 13 条，方法 6 条，评测与安全 3 条。本周继续追问改进能否迁移，重点看怎样选出值得保留的改动，以及旧经验何时会失效。仍扫描所有领域，11 月 26 日以来的记录未满四周。"
+  },
+  "reading_history": {
+    "issues_7d": 4,
+    "items_7d": 40,
+    "kinds_7d": {
+      "engineering": 13,
+      "paper": 11,
+      "research": 8,
+      "podcast": 2,
+      "assessment": 2,
+      "perspective": 4
+    },
+    "domains_7d": {
+      "engineering": 15,
+      "methods": 8,
+      "safety": 5,
+      "science": 6,
+      "perspectives": 3,
+      "industry": 3
+    },
+    "sources_7d": {
+      "langchain": 3,
+      "arxiv": 8,
+      "openhands-sdk": 2,
+      "openai-codex": 1,
+      "claude-agent-sdk": 1,
+      "pydantic-ai": 1,
+      "deepseek": 1,
+      "openai-news": 3,
+      "latent-space": 1,
+      "anthropic-research": 3,
+      "cognitive-revolution": 1,
+      "nous-research": 1,
+      "epoch-ai": 1,
+      "interconnects": 1,
+      "icml": 1,
+      "sakana": 1,
+      "mini-frontier-lab": 1,
+      "nvidia-developer": 1,
+      "huggingface-blog": 1,
+      "menlo": 1,
+      "sequoia": 1,
+      "ai2": 1,
+      "avy-faingezicht": 1,
+      "minimax": 1,
+      "thinking-machines": 1,
+      "deeplearning-ai": 1
+    },
+    "domains_28d": {
+      "engineering": 36,
+      "methods": 27,
+      "safety": 23,
+      "science": 22,
+      "perspectives": 17,
+      "industry": 15
+    },
+    "weeks": {
+      "2026-W48": {
+        "industry": 3,
+        "methods": 5,
+        "science": 5,
+        "engineering": 8,
+        "safety": 5,
+        "perspectives": 4
+      },
+      "2026-W49": {
+        "safety": 10,
+        "methods": 11,
+        "engineering": 9,
+        "perspectives": 7,
+        "industry": 7,
+        "science": 6
+      },
+      "2026-W50": {
+        "science": 10,
+        "safety": 6,
+        "engineering": 9,
+        "industry": 5,
+        "methods": 6,
+        "perspectives": 4
+      },
+      "2026-W51": {
+        "engineering": 10,
+        "methods": 5,
+        "safety": 2,
+        "science": 1,
+        "perspectives": 2
+      }
+    }
+  }
+}

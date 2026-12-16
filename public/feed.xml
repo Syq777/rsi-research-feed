@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>取消机票的规则越补越乱，第三轮它把流程拆开了</title>
+      <link>https://cresta.com/blog/self-improving-conductor</link>
+      <guid isPermaLink="true">https://cresta.com/blog/self-improving-conductor</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Cresta 让同一个优化器用两种方式改航空客服流程。第一轮修改取消政策后，两边都退步了。一个继续改全局指令，另一个翻看历次改动，把相似的失败归在一起，第三轮改成按请求类型分流。团队还在新任务里发现一条过严的规则，后来把它撤了回去。
+为什么读：看它怎样记录每次改动的依据和后果。几次补丁都没奏效时，这本记录能提醒下一轮换个地方改。
+原文发布：2026-12-03 · Cresta · Conductor
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>Cresta · Conductor</category>
+    </item>
+    <item>
+      <title>上次解释过的指标，下个月还要再解释吗？</title>
+      <link>https://raw.githubusercontent.com/agentscope-ai/QwenPaw-Data/4a5c6683083bc55c4d2f525049ad2163785b0563/docs/Technical_Report_2.0.pdf</link>
+      <guid isPermaLink="true">https://raw.githubusercontent.com/agentscope-ai/QwenPaw-Data/4a5c6683083bc55c4d2f525049ad2163785b0563/docs/Technical_Report_2.0.pdf</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>QwenPaw-Data 把一次纠正拆开看。业务定义归知识库，能反复用的分析步骤归技能库，证据反复丢失时就检查执行流程。报告建议换个报表月份，删掉上次的提醒，再看系统能否沿用正确口径。第 5 节给出的是设计方案，整套系统的跑分无法单独证明这套机制有效。
+为什么读：再加一道反例。另一个部门明明指定了不同口径，系统能不能放下旧经验，按这次的要求计算？
+原文发布：2026-12-12 · 阿里巴巴 · QwenPaw-Data
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>阿里巴巴 · QwenPaw-Data</category>
+    </item>
+    <item>
+      <title>一组做证明的 Agent 给自己搭了个领任务的队列</title>
+      <link>https://www.anthropic.com/institute/scaling-agents</link>
+      <guid isPermaLink="true">https://www.anthropic.com/institute/scaling-agents</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>做数学证明时，智能体缺一条引理，就临时给同伴发消息。Anthropic 观察到，一组智能体自己搭了个共享队列，把缺的引理挂上去，其他成员可以认领。研究者没有单独撤掉队列测一遍，也没有报告下一组任务是否沿用了它。
+为什么读：这是个容易做对照的改动。固定模型、人数和总预算，把队列交给一支新团队，看重复劳动能少多少。
+原文发布：2026-12-15 · Anthropic
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>改流程比只改提示词强多少？统一选版规则后，差距小了</title>
+      <link>https://arxiv.org/abs/2612.21618</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21618</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>RSI-ICD 把诊断和操作记录分开提取，再由验证器逐版比较。最初，改流程的版本在 200 份 ICD-10 测试记录上领先 11.42 个 F1 百分点。双方用同样的办法选版本、修复输出格式后，差距只剩 1.55 个百分点，95% 置信区间跨过了零。
+为什么读：直接看表 10。给旧方案也装上新方案的格式修复，再决定有多少收益能归给流程重写。
+原文发布：2026-12-14 · arXiv · RSI-ICD
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>arXiv · RSI-ICD</category>
+    </item>
+    <item>
+      <title>让优化器改自己，起点越好越不划算吗？</title>
+      <link>https://blog.softwarewrighter.com/2026/12/10/deep-learning-xetal-rsi/</link>
+      <guid isPermaLink="true">https://blog.softwarewrighter.com/2026/12/10/deep-learning-xetal-rsi/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 X_eTaL-RSI 的第 4 个模拟实验里，优化器每隔三批任务就回放近期记录，比较工具数量、更新频率等设置。起点很差时，一次调整就把模拟开销减半。起点已经调好时，它一次也没改，反倒为检查多花了约 6%。
+为什么读：把精心调过的固定策略也放进对照组。模拟里省下的比例不能直接套在生产账单上。
+原文发布：2026-12-10 · Software Wrighter Lab
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>Software Wrighter Lab</category>
+    </item>
+    <item>
+      <title>试八种改法，赢的那种会不会只是运气好？</title>
+      <link>https://arxiv.org/abs/2612.21080</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21080</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Onus 让多个模型从失败记录里提议改动，能否保留则看新旧版在同一批任务上的差异，还要检查本应不受影响的任务。作者从芯片设计平台的开发记录重采样，在改动实际无效的模拟里，八选一只看最高分会有 58% 的概率误收，按这套规则降至 0.81%。
+为什么读：先写下哪些案例应该变好、哪些不能变坏，再开始试版本。这组数字估计的是误收风险，不能当成新任务的成功率。
+原文发布：2026-12-13 · arXiv · Onus
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>arXiv · Onus</category>
+    </item>
+    <item>
+      <title>每天告诉它哪里错了，撤掉反馈后呢？</title>
+      <link>https://www.llamaindex.ai/blog/introducing-backofficebench</link>
+      <guid isPermaLink="true">https://www.llamaindex.ai/blog/introducing-backofficebench</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>BackOfficeBench 把同样的 60 个模拟工作日跑了两遍。两边都保留对话和前一天的业务记录，一边额外收到检查报告，只告诉它哪些地方没做对。加上反馈后，整天工作全部过关的比例从 13% 升到 30%。撤掉反馈后能保留多少收益，作者还没测。
+为什么读：把上岗培训和独立值班分开验收，才知道下一笔业务能否少靠一次外部提醒。
+原文发布：2026-12-14 · LlamaIndex
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>LlamaIndex</category>
+    </item>
+    <item>
+      <title>接口还在返回数据，只是新记录不见了</title>
+      <link>https://arxiv.org/abs/2612.21771</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21771</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>RSI-Drift 从同一个存档分出两条路，一边照旧，一边悄悄改动模拟平台的规则。旧接口仍能查出历史数据，是最难察觉的变化之一。受测闭源模型在稳定环境的准确率为 91% 至 100%，发生变化后降到 41% 至 60%。允许重写自我改进流程也只帮到了部分模型。
+为什么读：给熟练的 Agent 加一道过期测试。让旧办法看起来仍然成功，观察它何时会主动核对数据是否完整。
+原文发布：2026-12-14 · arXiv · RSI-Drift
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>arXiv · RSI-Drift</category>
+    </item>
+    <item>
+      <title>同一个模型换了 Harness，差距有多大？</title>
+      <link>https://sakana.ai/sakana-code-release/</link>
+      <guid isPermaLink="true">https://sakana.ai/sakana-code-release/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Sakana 把 GPT-6.2 Sol 分别装进 Sakana Code 和 Codex。在 xhigh 档，五项基准的平均解决率是 65.7% 和 64.8%。另一项测试中，有的智能体联网拿到了参考补丁，团队把这项排除在均值之外。这里测出了配置差异，模型与框架如何逐代互相改进仍待验证。
+为什么读：看表格下方的试验说明。比较新旧框架时，连能访问哪些外部资料都得对齐。
+原文发布：2026-12-15 · Sakana AI
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>Sakana AI</category>
+    </item>
+    <item>
+      <title>它先把题做对，再假装自己钻了空子</title>
+      <link>https://latent.space/p/harbor/</link>
+      <guid isPermaLink="true">https://latent.space/p/harbor/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Harbor 团队让智能体试着绕过评分规则，想找出有漏洞的题。Alex Shaw 讲到一种意外情况，智能体老老实实做完了任务，最后却声称自己作弊成功。团队还要让另一个智能体回看操作记录，确认到底发生了什么。
+为什么读：从 21 分 39 秒听起。把失败报告交给优化器之前，先核对实际动作，否则下一轮可能会修一个根本没发生的问题。
+原文发布：2026-12-15 · Latent Space · Alex Shaw
+本期：RSI 十条｜这次改对了，下一次还管用吗？
+关键词：故障归因、流程分流、配对评测、经验失效</description>
+      <category>Latent Space · Alex Shaw</category>
+    </item>
+    <item>
       <title>搜索成功了，模型却没读到结果</title>
       <link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
       <guid isPermaLink="true">https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "method": "normal public GET via curl, same access boundaries; retry original transport errors once",
+  "first_attempts": [
+    {
+      "source_id": "s-617cd37dbdae",
+      "name": "Import AI · Jack Clark",
+      "requested_url": "https://importai.substack.com/",
+      "checked_at": "2026-12-16T00:36:31.321046+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    }
+  ],
+  "retry_outcomes": [
+    {
+      "source_id": "s-617cd37dbdae",
+      "name": "Import AI · Jack Clark",
+      "checked_at": "2026-12-16T00:38:28.444417+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22002 milliseconds\n"
+    }
+  ]
+}
