@@ -6,6 +6,102 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>接手这道题，先别看前任为什么放弃</title>
+      <link>https://www.minimax.cn/blog/m4-goldbach</link>
+      <guid isPermaLink="true">https://www.minimax.cn/blog/m4-goldbach</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>MiniMax 发现，解题智能体有时只试了一条路，就把整道题判成了开放问题。团队改了放弃流程，让另一个 M4 先独立拟一条路线，再看前任的放弃理由。只要找到一条没试过的路，系统就把题连同新思路重新派出去。
+为什么读：可以把失败记录保留下来，晚一点再给复核者看。团队展示了具体案例，还没单独测出延迟揭示能救回多少题。
+原文发布：2026-12-16 · MiniMax Research
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>MiniMax Research</category>
+    </item>
+    <item>
+      <title>上个版本没用的改法，这一版还能再试吗？</title>
+      <link>https://github.com/softwarewrighter/X_eTaL-RSI/blob/b41730a94b3acc0c3728a1384bc838bd3205fd41/experiments/26-learning/README.md</link>
+      <guid isPermaLink="true">https://github.com/softwarewrighter/X_eTaL-RSI/blob/b41730a94b3acc0c3728a1384bc838bd3205fd41/experiments/26-learning/README.md</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究者用脚本模拟一个会改写知识库的程序。如果它永远不再试被否决的改法，留出题通过率只有 82%。每当有新改动被采纳，就允许重试旧提案，通过率回到 91%，与完全不记否决记录持平，模拟开销少了 5%。
+为什么读：把“在这个版本上没改善”和“改坏了原来能过的题”分开记。前者很可能随版本失效，这组模拟没有证明同预算能多解题。
+原文发布：2026-12-13 · Software Wrighter Lab · 实验 26
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>Software Wrighter Lab · 实验 26</category>
+    </item>
+    <item>
+      <title>一句“可能是噪声”，让团队搁置了一个想法</title>
+      <link>https://arxiv.org/abs/2612.23467</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.23467</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究人员在同一批训练检查点上测了两组权重，后来却把两组数当成独立实验来分析。FalseLead 把真实研究日志截回 33 个历史时点，让智能体只用当时的证据找错。六套系统里，最好的一套平均每次找出 38.9% 的标注问题，其中也有研究者刻意加入的错误。
+为什么读：把实验结论和支撑它的原始测量放在一起。读图 2 时可以试试，遮住后来的更正，自己能否看出这次比较错在哪儿。
+原文发布：2026-12-14 · arXiv · FalseLead
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>arXiv · FalseLead</category>
+    </item>
+    <item>
+      <title>它说修完又测了一遍，日志里有这次调用吗？</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="true">https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LangChain 的 raven-1 先按问题筛选日志片段，保留原有顺序，再让判定模型回答并指出原始证据。在一个同时检查用户情绪和测试重跑的例子里，输入从 2.33 万个 token 缩到 1400 个，测试调用和结果仍在。
+为什么读：让下一轮能点回原始调用，查清测试有没有执行。这个例子说明怎样取证，尚未验证把证据交给优化器能否改好程序。
+原文发布：2026-12-16 · LangChain Labs
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>LangChain Labs</category>
+    </item>
+    <item>
+      <title>把旧任务按时间排好，还是把经验按适用条件整理？</title>
+      <link>https://arxiv.org/abs/2612.24958</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.24958</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>BoRSI 从多次尝试中提炼共用做法，把支持它的结果和反例一起留下。论文表 5 的 50 个 AppWorld 任务里，只按时间提供原始经历，完成率为 68%。整理后，全部交给模型和按需取用都达到 94%，按需取用少用了 46.8% 的推理 token。
+为什么读：把整理经验和挑选经验拆成两次测试。这组任务里，第二步省了推理开销，完成率没有再提高。
+原文发布：2026-12-15 · arXiv · BoRSI
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>arXiv · BoRSI</category>
+    </item>
+    <item>
+      <title>同一组记忆规则，换到另一个模型上就不涨分了</title>
+      <link>https://arxiv.org/abs/2612.25069</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25069</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>AnchorOpt 从失败轨迹回查该在哪一步干预，比如没查记忆就回答，或写入失败却继续执行。团队冻结从 Granite 学到的 11 条规则，原样装到其他模型上。在 84 道记忆测试题上，Gemma 平均提高 19 个百分点，Qwen 的总成绩没变。
+为什么读：看附录里分项抵消的那几道题。Qwen 在向量检索上少答对两题，在递归摘要上多答对两题，总分看不出这笔交换。
+原文发布：2026-12-15 · arXiv · AnchorOpt
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>arXiv · AnchorOpt</category>
+    </item>
+    <item>
+      <title>只收成功记录，最难查的错误就越来越少见了</title>
+      <link>https://imxwell.com/blog/rsi/</link>
+      <guid isPermaLink="true">https://imxwell.com/blog/rsi/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Wei Xia 举了个例子。单模块和跨模块的故障各 100 个，前者修好了 90 个，后者只修好 10 个。若只拿成功记录教下一轮，跨模块故障在样本里的占比就从一半缩到一成。这是算例，文末给出了换仓库检验改进器的方案。
+为什么读：下次整理训练样本，先把失败和超时的任务按类型数一遍，看看哪些本该优先研究的问题被筛掉了。
+原文发布：2026-12-12 · Wei Xia · Xwell’s Blog
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>Wei Xia · Xwell’s Blog</category>
+    </item>
+    <item>
+      <title>用同一个随机种子重跑，第四条记录就分了岔</title>
+      <link>https://redreamality.com/cn/blog/self-improving-agents-improve-at-improving/</link>
+      <guid isPermaLink="true">https://redreamality.com/cn/blog/self-improving-agents-improve-at-improving/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Remy 从头重跑了一个允许调整自身搜索设置的程序。原始运行和复跑都留下了 12 个改动，却从第四条记录起做出了不同选择。复跑还为节省开销，把连续失败后停手的阈值从 4 次降到 2 次。两种设置在 48 个模拟世界上的得分差异并不明确。
+为什么读：把最终成绩、每次采纳的理由和验证成本一起存档。只看最后留下多少个改动，会漏掉两次搜索走过的不同路径。
+原文发布：2026-12-11 · Remy · 独立复核
+本期：RSI 八条｜上次没走通的路，还要再试吗？
+关键词：放弃复核、经验失效、轨迹取证、跨模型迁移</description>
+      <category>Remy · 独立复核</category>
+    </item>
+    <item>
       <title>取消机票的规则越补越乱，第三轮它把流程拆开了</title>
       <link>https://cresta.com/blog/self-improving-conductor</link>
       <guid isPermaLink="true">https://cresta.com/blog/self-improving-conductor</guid>

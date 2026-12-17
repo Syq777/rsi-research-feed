@@ -8,14 +8,6 @@
     "summary": "arXiv:2612.25122v1 Announce Type: cross Abstract: Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separa…"
   },
   {
-    "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
-    "url": "https://arxiv.org/abs/2612.24958",
-    "date": "2026-12-16T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.24958v1 Announce Type: new Abstract: Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learn…"
-  },
-  {
     "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
     "url": "https://arxiv.org/abs/2612.24873",
     "date": "2026-12-16T05:00:00Z",
@@ -104,14 +96,6 @@
     "summary": "arXiv:2612.23623v1 Announce Type: new Abstract: Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardwa…"
   },
   {
-    "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
-    "url": "https://arxiv.org/abs/2612.23467",
-    "date": "2026-12-16T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.23467v1 Announce Type: new Abstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to che…"
-  },
-  {
     "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
     "url": "https://arxiv.org/abs/2612.23339",
     "date": "2026-12-16T05:00:00Z",
@@ -182,6 +166,22 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2604.16625v3 Announce Type: replace-cross Abstract: Recent large language model (LLM) agents have shown promise in using execution feedback for test-time adaptation. However, robust self-improvement remains far from solved: most approaches still treat each problem instance independently, without accumulating reusable knowledge. This limitation is particularly pronounced in domain-specific l…"
+  },
+  {
+    "title": "我们在哥德巴赫猜想中让M4成为国模最高分",
+    "url": "https://www.minimax.cn/blog/m4-goldbach",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "MiniMax Research",
+    "source_id": "minimax",
+    "summary": "MiniMax 发现，解题智能体有时只试了一条路，就把整道题判成了开放问题。团队改了放弃流程，让另一个 M4 先独立拟一条路线，再看前任的放弃理由。只要找到一条没试过的路，系统就把题连同新思路重新派出去。"
+  },
+  {
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "LangChain Labs",
+    "source_id": "langchain",
+    "summary": "LangChain 的 raven-1 先按问题筛选日志片段，保留原有顺序，再让判定模型回答并指出原始证据。在一个同时检查用户情绪和测试重跑的例子里，输入从 2.33 万个 token 缩到 1400 个，测试调用和结果仍在。"
   },
   {
     "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
@@ -440,6 +440,22 @@
     "summary": "Harbor 团队让智能体试着绕过评分规则，想找出有漏洞的题。Alex Shaw 讲到一种意外情况，智能体老老实实做完了任务，最后却声称自己作弊成功。团队还要让另一个智能体回看操作记录，确认到底发生了什么。"
   },
   {
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.25069",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "arXiv · AnchorOpt",
+    "source_id": "arxiv",
+    "summary": "AnchorOpt 从失败轨迹回查该在哪一步干预，比如没查记忆就回答，或写入失败却继续执行。团队冻结从 Granite 学到的 11 条规则，原样装到其他模型上。在 84 道记忆测试题上，Gemma 平均提高 19 个百分点，Qwen 的总成绩没变。"
+  },
+  {
+    "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+    "url": "https://arxiv.org/abs/2612.24958",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "arXiv · BoRSI",
+    "source_id": "arxiv",
+    "summary": "BoRSI 从多次尝试中提炼共用做法，把支持它的结果和反例一起留下。论文表 5 的 50 个 AppWorld 任务里，只按时间提供原始经历，完成率为 68%。整理后，全部交给模型和按需取用都达到 94%，按需取用少用了 46.8% 的推理 token。"
+  },
+  {
     "title": "Preserving human understanding in the age of superintelligence",
     "url": "https://openai.com/index/preserving-human-understanding",
     "date": "2026-12-14T12:00:00Z",
@@ -568,6 +584,14 @@
     "summary": "DeepSeek 开放 V4.1‑Flash‑1214 权重。官方模型卡报告，输出长度相近时，并行工具调用减少了往返和等待；代码与科研任务也有提升。代码评测使用 Claude Code 框架，部分电脑操作分数来自不同测试子集，不能把整张表直接当成同条件排名。"
   },
   {
+    "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.23467",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "arXiv · FalseLead",
+    "source_id": "arxiv",
+    "summary": "研究人员在同一批训练检查点上测了两组权重，后来却把两组数当成独立实验来分析。FalseLead 把真实研究日志截回 33 个历史时点，让智能体只用当时的证据找错。六套系统里，最好的一套平均每次找出 38.9% 的标注问题，其中也有研究者刻意加入的错误。"
+  },
+  {
     "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
     "url": "https://arxiv.org/abs/2612.21771",
     "date": "2026-12-14T00:00:00Z",
@@ -582,6 +606,14 @@
     "source": "arXiv · RSI-ICD",
     "source_id": "arxiv",
     "summary": "RSI-ICD 把诊断和操作记录分开提取，再由验证器逐版比较。最初，改流程的版本在 200 份 ICD-10 测试记录上领先 11.42 个 F1 百分点。双方用同样的办法选版本、修复输出格式后，差距只剩 1.55 个百分点，95% 置信区间跨过了零。"
+  },
+  {
+    "title": "26 Learning to learn",
+    "url": "https://github.com/softwarewrighter/X_eTaL-RSI/blob/b41730a94b3acc0c3728a1384bc838bd3205fd41/experiments/26-learning/README.md",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "Software Wrighter Lab · 实验 26",
+    "source_id": "software-wrighter",
+    "summary": "研究者用脚本模拟一个会改写知识库的程序。如果它永远不再试被否决的改法，留出题通过率只有 82%。每当有新改动被采纳，就允许重试旧提案，通过率回到 91%，与完全不记否决记录持平，模拟开销少了 5%。"
   },
   {
     "title": "fix(sdk): distinguish model attempts when providers reuse response IDs",
@@ -656,6 +688,14 @@
     "summary": "QwenPaw-Data 把一次纠正拆开看。业务定义归知识库，能反复用的分析步骤归技能库，证据反复丢失时就检查执行流程。报告建议换个报表月份，删掉上次的提醒，再看系统能否沿用正确口径。第 5 节给出的是设计方案，整套系统的跑分无法单独证明这套机制有效。"
   },
   {
+    "title": "Agent 的递归自我改进（RSI）：模型、数据与运行框架",
+    "url": "https://imxwell.com/blog/rsi/",
+    "date": "2026-12-12T00:00:00Z",
+    "source": "Wei Xia · Xwell’s Blog",
+    "source_id": "xwell",
+    "summary": "Wei Xia 举了个例子。单模块和跨模块的故障各 100 个，前者修好了 90 个，后者只修好 10 个。若只拿成功记录教下一轮，跨模块故障在样本里的占比就从一半缩到一成。这是算例，文末给出了换仓库检验改进器的方案。"
+  },
+  {
     "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
     "url": "https://arxiv.org/abs/2612.16674",
     "date": "2026-12-11T05:00:00Z",
@@ -694,6 +734,14 @@
     "source": "Expedia Group · LangChain",
     "source_id": "langchain",
     "summary": "Expedia 按故障类型建小数据集，把开发样本和验收样本分开。同一套检查跑在本地、合并前和线上抽样里。低分轨迹先由人确认，再进入开发集。每次评测还记下代码、模型和提示词版本。"
+  },
+  {
+    "title": "自我改进的 agent 更会改进了吗：分数在涨，改进者本身没怎么变",
+    "url": "https://redreamality.com/cn/blog/self-improving-agents-improve-at-improving/",
+    "date": "2026-12-11T00:00:00Z",
+    "source": "Remy · 独立复核",
+    "source_id": "remy-blog",
+    "summary": "Remy 从头重跑了一个允许调整自身搜索设置的程序。原始运行和复跑都留下了 12 个改动，却从第四条记录起做出了不同选择。复跑还为节省开销，把连续失败后停手的阈值从 4 次降到 2 次。两种设置在 48 个模拟世界上的得分差异并不明确。"
   },
   {
     "title": "Introducing GPT-6.3 Astra",
