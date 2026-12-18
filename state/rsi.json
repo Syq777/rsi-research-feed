@@ -64,30 +64,6 @@
     "summary": "arXiv:2612.25745v1 Announce Type: cross Abstract: Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and…"
   },
   {
-    "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
-    "url": "https://arxiv.org/abs/2612.25716",
-    "date": "2026-12-17T05:00:00Z",
-    "source": "arXiv · cs.CL",
-    "source_id": "arxiv-cl",
-    "summary": "arXiv:2612.25716v1 Announce Type: new Abstract: Agents built on small open LLMs fail on long-horizon interactive tasks, and self-evolving agents try to learn from these failures by verbalized self-diagnosis, which small models do poorly. We present PinPatch, in which executable procedures induced from demonstrations do most of the acting and the LLM is consulted only to decide, repair or finish.…"
-  },
-  {
-    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-    "url": "https://arxiv.org/abs/2612.25663",
-    "date": "2026-12-17T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.25663v1 Announce Type: new Abstract: Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, s…"
-  },
-  {
-    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-    "url": "https://arxiv.org/abs/2612.25282",
-    "date": "2026-12-17T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution…"
-  },
-  {
     "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
     "url": "https://arxiv.org/abs/2612.25198",
     "date": "2026-12-17T05:00:00Z",
@@ -158,6 +134,30 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2607.11079v2 Announce Type: replace Abstract: Existing benchmarks for scientific data analysis evaluate LLMs primarily on code execution or workflow completion, overlooking that scientific analysis serves to support distinct types of scientific claims: hypothesis exploration, statistical inference, mechanistic explanation, each with different assumptions and validity criteria. We introduce…"
+  },
+  {
+    "title": "How Databricks runs 700+ software factories on Omnigent",
+    "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "Databricks · Omnigent",
+    "source_id": "databricks",
+    "summary": "Databricks 的性能优化团队让智能体先查这个服务试过什么。另一套流程定期把跑分变化、验证时拦下的问题、合并和关闭的代码改动放在一起，按原因归类，起草规则修订。工程师批准后，下一轮才会用上。换了编码工具，历史仍跟着用户走。"
+  },
+  {
+    "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "url": "https://latent.space/p/langchain-agents/",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "Latent Space · LangChain",
+    "source_id": "latent-space",
+    "summary": "LangChain 团队谈到，日志能列出写稿时读过的文档，却未必知道草稿有没有被采用。他们给内部销售智能体关联了业务结果。谈到把重复操作写成技能、把轨迹变成评测题，嘉宾也谈到哪些环节还得靠人判断。"
+  },
+  {
+    "title": "28 X_eTaL coding",
+    "url": "https://github.com/softwarewrighter/X_eTaL-RSI/blob/17c66ef60e69fb9606d42c480bdf719c26f0b183/experiments/28-xetal-coding/README.md",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "Software Wrighter · 实验 28",
+    "source_id": "software-wrighter",
+    "summary": "小模型写错函数后，读编译报错和测试结果，给自己留一句提醒。攒下八条后，作者拿 12 道新题各跑两遍。带着提醒，第一次就过的从 3 道变成 4 道。每题都给三次机会，两组通过的却是同样的 4 道，带提醒的那组还多用了五千多个输入 token。"
   },
   {
     "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
@@ -334,6 +334,30 @@
     "source": "LangChain Labs",
     "source_id": "langchain",
     "summary": "LangChain 的 raven-1 先按问题筛选日志片段，保留原有顺序，再让判定模型回答并指出原始证据。在一个同时检查用户情绪和测试重跑的例子里，输入从 2.33 万个 token 缩到 1400 个，测试调用和结果仍在。"
+  },
+  {
+    "title": "TastyBench: Do These Research Ideas Actually Work?",
+    "url": "https://facebookresearch.github.io/RAM/blogs/tastybench/",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "Meta · RAM",
+    "source_id": "meta-ram",
+    "summary": "TastyBench 把五个研究方案交给模型挑，再用统一流程实际跑出的分数核对。看 MLE-bench 这组，Opus 5.5 挑中最高分方案的比例是 47.1%，GPT-5.6 Sol 是 41.3%。算所选方案的平均得分，后者以 0.283 略高于前者的 0.274。"
+  },
+  {
+    "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+    "url": "https://arxiv.org/abs/2612.25716",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "arXiv · PinPatch",
+    "source_id": "arxiv",
+    "summary": "PinPatch 记下每个动作来自哪条示范的哪一步。任务失败后，程序列出换示范、跳过一步等改法，用过去的成败判断先试哪项。修好当前题还得重跑用过这条示范的成功样例，改坏一题就丢掉补丁。"
+  },
+  {
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.25663",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "arXiv · NavRSI",
+    "source_id": "arxiv",
+    "summary": "NavRSI 同时保留几种各有长处的方案，记下改动对成功率、安全和成本的影响。在 用 Qwen3.5-9B 跑 AgentDyn 的案例里，第二轮添加提示，任务效用提高 5.3 个百分点，消耗也涨了。第三轮沿这条路继续改，保住了收益，又省下 15.5% 的 token。"
   },
   {
     "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
@@ -590,6 +614,14 @@
     "source": "Latent Space · Alex Shaw",
     "source_id": "latent-space",
     "summary": "Harbor 团队让智能体试着绕过评分规则，想找出有漏洞的题。Alex Shaw 讲到一种意外情况，智能体老老实实做完了任务，最后却声称自己作弊成功。团队还要让另一个智能体回看操作记录，确认到底发生了什么。"
+  },
+  {
+    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "url": "https://arxiv.org/abs/2612.25282",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "arXiv · RoVeRSI",
+    "source_id": "arxiv",
+    "summary": "RoVeRSI 把一批任务的反馈当作提出改动的线索。下一批任务来了，同一道题带着新规则做一次，去掉再做一次。在模拟银行业务时，反馈掺有错误时，30 个通过初筛的提案最终合入 14 个。取消合并前的复验，只保留事后监控，留出测试得分从 92.70 降到 85.96。"
   },
   {
     "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
@@ -1286,6 +1318,14 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2409.18142v3 Announce Type: replace Abstract: The rapid evolution of Multimodal Large Language Models (MLLMs) has brought substantial advancements in artificial intelligence, significantly enhancing the capability to understand and generate multimodal content. As MLLMs advance toward omni-modal perception, reflective self-improvement, unified synthesis, and autonomous agency, evaluation has…"
+  },
+  {
+    "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+    "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "Databricks · Unity Gateway",
+    "source_id": "databricks",
+    "summary": "Databricks 把工程师的编码会话连同工具调用做成可重跑的任务。每当新模型改变了价格或能力，研究智能体就从现用的模型分派策略出发，搜索下一版。团队说，一轮 40 小时的搜索里，十个方案通过了全部检查，超过了线上版本。"
   },
   {
     "title": "The political economy of multi-agent governance",

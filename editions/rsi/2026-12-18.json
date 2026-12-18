@@ -1,0 +1,238 @@
+{
+  "topic": "rsi",
+  "date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "lead": "智能体做错了一道题，给自己写了条新规矩。要让以后的任务都照办，得拿出什么证据？PinPatch 把过去做对的题再跑一遍，RoVeRSI 等下一批任务来检验，NavRSI 还给暂时更贵的方案留了位置。更难的是判断，系统究竟越来越会挑改法，还是这回碰巧拿到了一批好提案？可以把同一批提案交给两代筛选程序，在相同预算下比一次。",
+  "items": [
+    {
+      "title": "28 X_eTaL coding",
+      "url": "https://github.com/softwarewrighter/X_eTaL-RSI/blob/17c66ef60e69fb9606d42c480bdf719c26f0b183/experiments/28-xetal-coding/README.md",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "Software Wrighter · 实验 28",
+      "source_id": "software-wrighter",
+      "summary": "小模型写错函数后，读编译报错和测试结果，给自己留一句提醒。攒下八条后，作者拿 12 道新题各跑两遍。带着提醒，第一次就过的从 3 道变成 4 道。每题都给三次机会，两组通过的却是同样的 4 道，带提醒的那组还多用了五千多个输入 token。",
+      "headline": "写下八条教训，最后通过的还是那四道题",
+      "why_read": "看作者公开的原始记录，几条提醒甚至写错了。这个小实验只跑了一次，适合借鉴的是把首次通过、最终通过和成本分开记。",
+      "event_id": "xetal-exp28-qwen-lessons",
+      "kind": "research",
+      "score": 5,
+      "reviewed_at": "2026-12-18",
+      "domain": "safety"
+    },
+    {
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "date": "2026-12-15T00:00:00Z",
+      "source": "arXiv · RoVeRSI",
+      "source_id": "arxiv",
+      "summary": "RoVeRSI 把一批任务的反馈当作提出改动的线索。下一批任务来了，同一道题带着新规则做一次，去掉再做一次。在模拟银行业务时，反馈掺有错误时，30 个通过初筛的提案最终合入 14 个。取消合并前的复验，只保留事后监控，留出测试得分从 92.70 降到 85.96。",
+      "headline": "把改法放一放，等下一批任务来验",
+      "why_read": "看表 2 的另一列。反馈干净时，取消复验反而高了 1.13 分。值得先量一量自己的反馈里有多少错，再决定要等几批。",
+      "event_id": "roversi-rolling-feedback-2612-25282",
+      "kind": "paper",
+      "score": 5,
+      "reviewed_at": "2026-12-18",
+      "domain": "methods"
+    },
+    {
+      "title": "How Databricks runs 700+ software factories on Omnigent",
+      "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "Databricks · Omnigent",
+      "source_id": "databricks",
+      "summary": "Databricks 的性能优化团队让智能体先查这个服务试过什么。另一套流程定期把跑分变化、验证时拦下的问题、合并和关闭的代码改动放在一起，按原因归类，起草规则修订。工程师批准后，下一轮才会用上。换了编码工具，历史仍跟着用户走。",
+      "headline": "改一个服务的办法，什么时候能变成团队规则？",
+      "why_read": "可以把单个服务的尝试记录和全团队通用的规则分开存。文中的对照测了整套记忆的效果，单独加一道审批能带来多少收益还不清楚。",
+      "event_id": "omnigent-factory-outer-loop-20261217",
+      "kind": "engineering",
+      "score": 4.91,
+      "reviewed_at": "2026-12-18",
+      "domain": "industry"
+    },
+    {
+      "title": "TastyBench: Do These Research Ideas Actually Work?",
+      "url": "https://facebookresearch.github.io/RAM/blogs/tastybench/",
+      "date": "2026-12-16T00:00:00Z",
+      "source": "Meta · RAM",
+      "source_id": "meta-ram",
+      "summary": "TastyBench 把五个研究方案交给模型挑，再用统一流程实际跑出的分数核对。看 MLE-bench 这组，Opus 5.5 挑中最高分方案的比例是 47.1%，GPT-5.6 Sol 是 41.3%。算所选方案的平均得分，后者以 0.283 略高于前者的 0.274。",
+      "headline": "最常挑中第一名的模型，平均得分却低了",
+      "why_read": "给挑选改动的程序单独出考卷。把同一批提案交给新旧两版，除了看谁挑中冠军，还看选错时离最佳结果差多远。",
+      "event_id": "meta-tastybench-selection-20261216",
+      "kind": "assessment",
+      "score": 4.9,
+      "reviewed_at": "2026-12-18",
+      "domain": "science"
+    },
+    {
+      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+      "url": "https://arxiv.org/abs/2612.25716",
+      "date": "2026-12-16T00:00:00Z",
+      "source": "arXiv · PinPatch",
+      "source_id": "arxiv",
+      "summary": "PinPatch 记下每个动作来自哪条示范的哪一步。任务失败后，程序列出换示范、跳过一步等改法，用过去的成败判断先试哪项。修好当前题还得重跑用过这条示范的成功样例，改坏一题就丢掉补丁。",
+      "headline": "让程序试着删一步，再把做对过的题跑一遍",
+      "why_read": "图 4 里有 293 道新题。给 199 次回放，按失败线索排序和随机排序都做对了 121 道。给到 796 次，前者以 128 比 126 略占上风。",
+      "event_id": "pinpatch-procedure-replay-2612-25716",
+      "kind": "paper",
+      "score": 4.85,
+      "reviewed_at": "2026-12-18",
+      "domain": "engineering"
+    },
+    {
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "Latent Space · LangChain",
+      "source_id": "latent-space",
+      "summary": "LangChain 团队谈到，日志能列出写稿时读过的文档，却未必知道草稿有没有被采用。他们给内部销售智能体关联了业务结果。谈到把重复操作写成技能、把轨迹变成评测题，嘉宾也谈到哪些环节还得靠人判断。",
+      "headline": "稿子写完了，后来有人发出去吗？",
+      "why_read": "从第 45 分钟听起。给数据助手选反馈时，可以追踪分析结论有没有被采用，再抽查没被采用的原因，别把一次沉默直接记成负分。",
+      "event_id": "latent-space-langchain-outcomes-20261217",
+      "kind": "podcast",
+      "score": 4.76,
+      "reviewed_at": "2026-12-18",
+      "domain": "perspectives"
+    },
+    {
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25663",
+      "date": "2026-12-16T00:00:00Z",
+      "source": "arXiv · NavRSI",
+      "source_id": "arxiv",
+      "summary": "NavRSI 同时保留几种各有长处的方案，记下改动对成功率、安全和成本的影响。在 用 Qwen3.5-9B 跑 AgentDyn 的案例里，第二轮添加提示，任务效用提高 5.3 个百分点，消耗也涨了。第三轮沿这条路继续改，保住了收益，又省下 15.5% 的 token。",
+      "headline": "更准却更贵的版本，先留一轮",
+      "why_read": "读图 5 时可以想想，若第二轮只按成本淘汰，这条路还会不会留下。各组搜索预算相同，这个改进顺序只在其中一个案例里观察到。",
+      "event_id": "navrsi-pareto-hooks-2612-25663",
+      "kind": "paper",
+      "score": 4.65,
+      "reviewed_at": "2026-12-18",
+      "domain": "methods"
+    },
+    {
+      "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+      "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+      "date": "2026-12-09T00:00:00Z",
+      "source": "Databricks · Unity Gateway",
+      "source_id": "databricks",
+      "summary": "Databricks 把工程师的编码会话连同工具调用做成可重跑的任务。每当新模型改变了价格或能力，研究智能体就从现用的模型分派策略出发，搜索下一版。团队说，一轮 40 小时的搜索里，十个方案通过了全部检查，超过了线上版本。",
+      "headline": "模型一换，过去那张分派表还划算吗？",
+      "why_read": "文中还提到智能体修过自己的评测工具。若要判断分派策略究竟好了多少，可以固定一份旧评分器，让新旧策略都回去考一次。",
+      "event_id": "databricks-unity-routing-20261209",
+      "kind": "engineering",
+      "score": 4.7,
+      "reviewed_at": "2026-12-18",
+      "domain": "industry"
+    }
+  ],
+  "name": "RSI 八条｜这条新规则，能进下一版吗？",
+  "keywords": [
+    "滚动验证",
+    "旧题回放",
+    "提案筛选",
+    "多目标搜索"
+  ],
+  "coverage": {
+    "sources_attempted": 191,
+    "sources_readable": 164,
+    "sources_total": 200,
+    "candidates_compared": 48,
+    "candidates_read": 21,
+    "poll": "research/polls/2026-12-18-rsi.json"
+  },
+  "weekly_focus": {
+    "week": "2026-W51",
+    "focus_domains": [
+      "methods",
+      "safety"
+    ],
+    "reviewed_at": "2026-12-18",
+    "reason": "近七天共 4 期 38 条，工程 13 条、方法 10 条、评测安全 6 条，论文 12 篇。11 月 26 日以来还不足四周。本周继续看研究方法与评测安全，今天重点比较一条改动如何通过验收，也看企业如何用真实任务复查效果。"
+  },
+  "reading_history": {
+    "issues_7d": 4,
+    "items_7d": 38,
+    "kinds_7d": {
+      "engineering": 12,
+      "research": 6,
+      "paper": 12,
+      "perspective": 2,
+      "assessment": 3,
+      "podcast": 3
+    },
+    "domains_7d": {
+      "science": 3,
+      "methods": 10,
+      "safety": 6,
+      "engineering": 13,
+      "perspectives": 4,
+      "industry": 2
+    },
+    "sources_7d": {
+      "minimax": 1,
+      "software-wrighter": 2,
+      "arxiv": 10,
+      "langchain": 3,
+      "xwell": 1,
+      "remy-blog": 1,
+      "cresta": 1,
+      "qwenpaw-data": 1,
+      "anthropic-research": 2,
+      "llamaindex": 1,
+      "sakana": 1,
+      "latent-space": 2,
+      "openhands-sdk": 2,
+      "openai-codex": 1,
+      "claude-agent-sdk": 1,
+      "pydantic-ai": 1,
+      "deepseek": 1,
+      "openai-news": 2,
+      "cognitive-revolution": 1,
+      "nous-research": 1,
+      "epoch-ai": 1,
+      "interconnects": 1
+    },
+    "domains_28d": {
+      "science": 24,
+      "methods": 32,
+      "safety": 27,
+      "engineering": 39,
+      "perspectives": 19,
+      "industry": 17
+    },
+    "weeks": {
+      "2026-W48": {
+        "industry": 3,
+        "methods": 5,
+        "science": 5,
+        "engineering": 8,
+        "safety": 5,
+        "perspectives": 4
+      },
+      "2026-W49": {
+        "safety": 10,
+        "methods": 11,
+        "engineering": 9,
+        "perspectives": 7,
+        "industry": 7,
+        "science": 6
+      },
+      "2026-W50": {
+        "science": 10,
+        "safety": 6,
+        "engineering": 9,
+        "industry": 5,
+        "methods": 6,
+        "perspectives": 4
+      },
+      "2026-W51": {
+        "science": 3,
+        "methods": 10,
+        "safety": 6,
+        "engineering": 13,
+        "perspectives": 4,
+        "industry": 2
+      }
+    }
+  }
+}
