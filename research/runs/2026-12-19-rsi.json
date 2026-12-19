@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "status": "in_progress",
+  "objective": "12 月 19 日 RSI 每日精选与 RSS 上线核验",
+  "completed": [
+    "同步到 dc9b99d，今日尚无期刊。近七天 5 期 46 条，工程领域 14、方法 12、安全 7、观点 5、科研 4、产业 4，论文 15。11 月 26 日以来有 17 期，尚不足四周。12 月 2 日已做月度审计。",
+    "191 个动态入口全部尝试，162 个返回可读页面或列表，22 个需浏览器，6 个受限，1 个部分付费。9 个无地址。机器初筛 12,558 条链接记录，命中 1,395 条，其中 451 条网址昨日未见，含导航与重复项。",
+    "来源复核覆盖 200 项，指纹校验通过。比较 49 个候选，11 篇查原文方法、结果或项目记录，19 篇核读摘要，19 篇从列表、日期或片段排除。入围 10 条，含论文 3 篇。9 个原始页直接访问成功，1 个 GitHub 网页超时，已通过固定提交的原文件和 GitHub 接口核对。",
+    "已生成 12 月 19 日《RSI 十条｜让智能体改流程，哪些地方不能动？》。3 条工程、3 篇论文、2 条研究记录、2 条独立评测。研究笔记注明模拟、复算与真实工作记录的区别。",
+    "37 项测试通过。update.py 的 9 个归档入口成功，check_daily 本地检查为 10 条。逐项核对首页、当期与上期互链、关键词、周重点、10 对摘要和推荐理由、RSS 顺序、近七天去重、276 项来源表及其中 200 项当日记录。"
+  ],
+  "evidence": [
+    "topics/rsi-harness.json",
+    "research/source-audits/2026-12-02-rsi.json",
+    "research/polls/2026-12-19-rsi.json",
+    "research/reviews/2026-12-19-rsi.json",
+    "weeks/2026-W51-rsi.json",
+    "editorial/rsi.json",
+    "editions/rsi/2026-12-19.json",
+    "research/2026-12-19-rsi.md",
+    "public/issues/2026-12-19.html",
+    "public/feed.xml",
+    "public/sources.html",
+    "public/sources.csv"
+  ],
+  "stage": "verified_local",
+  "next": "推送本轮文件，跟踪 Pages 部署并用实际 GET 和 check_daily --live 验证。"
+}

@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>同一条失败记录，哪部分该改代码，哪部分该教模型？</title>
+      <link>https://www.shlab.org.cn/news/5444328</link>
+      <guid isPermaLink="true">https://www.shlab.org.cn/news/5444328</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>上海 AI 实验室在 SafeRSI 里把错误分流。权限、数据流和状态管理有缺口，就修改执行规则和检查程序。模型理解错了目标，就把这段经历转成训练样本。每轮更新都要检查安全性和正常任务表现，新发现的错误再交给下一轮。
+为什么读：改提示词之前，先用原始记录回放一次，看看哪道检查本该拦住这次错误。团队同时改了模型、执行流程和运行时防护，两轮后的提升还不能归给其中一项。
+原文发布：2026-12-15 · 上海人工智能实验室 · 书生·玄鉴
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>上海人工智能实验室 · 书生·玄鉴</category>
+    </item>
+    <item>
+      <title>只记下赢过上一版的经验，成绩变好了吗？</title>
+      <link>https://arxiv.org/abs/2612.29132</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29132</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Recurva 团队用办公任务做了一个对照。智能体每次改完流程，一组照单全收这次的经验，另一组只在新版本赢过旧版时才记下来。后者留下了 20 条中的 11 条，测试平均得分从 0.675 到 0.684。差值的置信区间跨过零，胜负未定。
+为什么读：图 11 里，留下的 11 条经验中有 7 条的涨幅还在一次测量的波动范围内。可以先把没改过的版本多跑几遍，看看分数自己会动多少。
+原文发布：2026-12-17 · arXiv · Recurva
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>arXiv · Recurva</category>
+    </item>
+    <item>
+      <title>团队都在试同一种办法时，改一改奖励怎么分</title>
+      <link>https://arxiv.org/abs/2612.28492</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28492</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>AMMA 让一个智能体决定各组能拿到多少试验机会、谁能看到前人的经验、成果算谁的。每轮先写定规则，看到结果后只能改下一轮。在 KuaiRec 推荐任务上，按反馈调整规则的组平均 AUC 为 0.8668，按固定日程调整的组为 0.8499。
+为什么读：在同一数据集上，研究者还试了把机会平均分给每组。五种改动里，这一项让成绩掉得最多，适合拿来检查自己的探索预算是怎么分的。
+原文发布：2026-12-16 · arXiv · AMMA
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>arXiv · AMMA</category>
+    </item>
+    <item>
+      <title>智能体替你做的关键决定，有几件你知道？</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>OpenAI 请 94 位研究人员回答关于自己近期 Codex 会话的问题。那些被当事人评为最重要的决定，扣除跳过和不确定等回答后，三选一答对率为 51%。在这些关键决定中，Codex 只有 60% 在最后回复里提到了。
+为什么读：下一轮交给人审核时，可以单列谁改过样本范围、指标和停止条件。研究者没提出异议，也可能只是没看到改动。
+原文发布：2026-12-18 · OpenAI · 研究团队
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>OpenAI · 研究团队</category>
+    </item>
+    <item>
+      <title>只准改重试次数，就别让它顺手换掉评审标准</title>
+      <link>https://arxiv.org/abs/2612.28472</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28472</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Assayer 在上一个版本里写明，下一版能改哪些地方。作者把同一道代码修复题的两份模型回答记录，分别交给原流程和多一次重试的流程回放。新流程确实能在两次评审失败后再试一次，但对每份记录，两个版本最后都作出了相同的放行决定。
+为什么读：图 5 里连续出现的三个版本其实是兄弟分支。看每次修改时应当和它真正继承的版本比，才能分清究竟是哪一步变了。
+原文发布：2026-12-15 · arXiv · Assayer
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>arXiv · Assayer</category>
+    </item>
+    <item>
+      <title>十次失败，可能有十个互不相干的原因</title>
+      <link>https://news.sulat.com/2026/12/10/warp-self-improving-factory/</link>
+      <guid isPermaLink="true">https://news.sulat.com/2026/12/10/warp-self-improving-factory/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>JP Caparas 手写了几组失败记录，让五个模型提修改建议。碰到没有共同原因的那两组，49 次有效回答里有 45 次仍建议动手。加上“至少两次失败有同一个根因，并列出记录编号”的要求后，50 次里还有 22 次提了修改。
+为什么读：给改进器留一组本来就不该合并处理的案例，看它会不会硬找规律。这里测的是模型提案，没有实际运行 Warp 的整套流程。
+原文发布：2026-12-10 · Sulat · JP Caparas
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>Sulat · JP Caparas</category>
+    </item>
+    <item>
+      <title>从 0.94 涨到 0.97，究竟是哪几题变了？</title>
+      <link>https://news.sulat.com/2026/12/19/warp-agent-evals/</link>
+      <guid isPermaLink="true">https://news.sulat.com/2026/12/19/warp-agent-evals/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>JP Caparas 重算了 Warp 公开示例里的 11 道题。加了代码评审的流程赢两题、输一题，另外八题打平。每种配置每题只跑一次，把这三题的得失相抵，新流程总共多拿了 0.34 分。
+为什么读：把两版逐题打平、变好和变坏的数量列出来。作者另做的波动模拟有额外假设，不能当作真实复跑的结果。
+原文发布：2026-12-19 · Sulat · JP Caparas
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>Sulat · JP Caparas</category>
+    </item>
+    <item>
+      <title>学会了破损退款的特例，普通工单却分错了</title>
+      <link>https://github.com/GaryTang32/RSI/blob/1698c52249b662a10063f418d35fce4a319a641d/docs/methods/skillopt/implementation.md</link>
+      <guid isPermaLink="true">https://github.com/GaryTang32/RSI/blob/1698c52249b662a10063f418d35fce4a319a641d/docs/methods/skillopt/implementation.md</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一组模拟客服工单藏了六条例外，评分只告诉模型正确部门。两种优化方法都把留出集平均准确率从 72.7% 提到 93% 以上。GEPA 的三个版本里却有两个把例外用得太宽，普通工单的准确率从 100% 降到 93% 和 90%。
+为什么读：把普通单和例外单分开看，才能看出谁替总分付了代价。两种方法的实际尝试次数不同，平均分差异也不显著。
+原文发布：2026-12-14 · GaryTang32 · RSI 实验记录
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>GaryTang32 · RSI 实验记录</category>
+    </item>
+    <item>
+      <title>改流程的智能体，不能是唯一的记账人</title>
+      <link>https://metr.org/blog/2026-12-17-hawk/</link>
+      <guid isPermaLink="true">https://metr.org/blog/2026-12-17-hawk/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>METR 介绍长任务评测平台 Hawk 正在推进的网关设计。模型请求经过任务进程外的网关，由平台直接记录。任务自己报上来的分数、工具结果也留存，但可信度单独标记。两种记录能在同一处对照。
+为什么读：要判断新流程是否真的省了调用，可以先看哪几笔开销由外部独立记录。文章讲的是评测设计，尚未测它能让改进速度提高多少。
+原文发布：2026-12-17 · METR · Hawk
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>METR · Hawk</category>
+    </item>
+    <item>
+      <title>先别改评审规则，原样跑两遍</title>
+      <link>https://code.claude.com/docs/en/eval-builder</link>
+      <guid isPermaLink="true">https://code.claude.com/docs/en/eval-builder</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Claude Code 的 /eval-builder 从仓库里找出引入缺陷的代码改动，再配上相似的正常改动。官方文档建议先固定模型、原样跑两次，再加一条评审规则。出过错的样本达到 20 个后，工具会保留约三分之一，只展示这部分的总分。
+为什么读：同时跟踪漏掉的缺陷和正常改动收到的无用评论。功能处于付费订阅测试阶段，规则仍要人来合并。
+原文发布：2026-12-14 · Anthropic · Claude Code 文档
+本期：RSI 十条｜让智能体改流程，哪些地方不能动？
+关键词：失败归因、修改权限、经验筛选、独立计分</description>
+      <category>Anthropic · Claude Code 文档</category>
+    </item>
+    <item>
       <title>写下八条教训，最后通过的还是那四道题</title>
       <link>https://github.com/softwarewrighter/X_eTaL-RSI/blob/17c66ef60e69fb9606d42c480bdf719c26f0b183/experiments/28-xetal-coding/README.md</link>
       <guid isPermaLink="true">https://github.com/softwarewrighter/X_eTaL-RSI/blob/17c66ef60e69fb9606d42c480bdf719c26f0b183/experiments/28-xetal-coding/README.md</guid>

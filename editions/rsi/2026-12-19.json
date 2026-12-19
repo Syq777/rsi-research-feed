@@ -1,0 +1,270 @@
+{
+  "topic": "rsi",
+  "date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "lead": "十次失败摆在面前，智能体很容易给所有任务再添一条规矩。可这十次真是同一个原因吗？今天看三种做法。Assayer 让上一版写明下一版能改哪里，AMMA 允许改奖励和试验机会的分配，但当轮规则提前锁定。Recurva 则把“什么经验值得留下”单独拿出来做对照。要知道系统有没有越来越会改，得给两套改法相同的起点和预算，再拿它们没见过的任务独立打分。",
+  "items": [
+    {
+      "title": "护航亿级业务！书生·玄鉴（AgentDoG）升级，构建自进化智能体安全屏障",
+      "url": "https://www.shlab.org.cn/news/5444328",
+      "date": "2026-12-15T00:00:00Z",
+      "source": "上海人工智能实验室 · 书生·玄鉴",
+      "source_id": "shlab",
+      "summary": "上海 AI 实验室在 SafeRSI 里把错误分流。权限、数据流和状态管理有缺口，就修改执行规则和检查程序。模型理解错了目标，就把这段经历转成训练样本。每轮更新都要检查安全性和正常任务表现，新发现的错误再交给下一轮。",
+      "headline": "同一条失败记录，哪部分该改代码，哪部分该教模型？",
+      "why_read": "改提示词之前，先用原始记录回放一次，看看哪道检查本该拦住这次错误。团队同时改了模型、执行流程和运行时防护，两轮后的提升还不能归给其中一项。",
+      "event_id": "shlab-agentdog2-safersi-joint-training",
+      "kind": "engineering",
+      "score": 5,
+      "reviewed_at": "2026-12-19",
+      "domain": "engineering"
+    },
+    {
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://arxiv.org/abs/2612.29132",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "arXiv · Recurva",
+      "source_id": "arxiv",
+      "summary": "Recurva 团队用办公任务做了一个对照。智能体每次改完流程，一组照单全收这次的经验，另一组只在新版本赢过旧版时才记下来。后者留下了 20 条中的 11 条，测试平均得分从 0.675 到 0.684。差值的置信区间跨过零，胜负未定。",
+      "headline": "只记下赢过上一版的经验，成绩变好了吗？",
+      "why_read": "图 11 里，留下的 11 条经验中有 7 条的涨幅还在一次测量的波动范围内。可以先把没改过的版本多跑几遍，看看分数自己会动多少。",
+      "event_id": "recurva-workbuddy-outer-retention",
+      "kind": "paper",
+      "score": 5,
+      "reviewed_at": "2026-12-19",
+      "domain": "methods"
+    },
+    {
+      "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE",
+      "url": "https://arxiv.org/abs/2612.28492",
+      "date": "2026-12-16T00:00:00Z",
+      "source": "arXiv · AMMA",
+      "source_id": "arxiv",
+      "summary": "AMMA 让一个智能体决定各组能拿到多少试验机会、谁能看到前人的经验、成果算谁的。每轮先写定规则，看到结果后只能改下一轮。在 KuaiRec 推荐任务上，按反馈调整规则的组平均 AUC 为 0.8668，按固定日程调整的组为 0.8499。",
+      "headline": "团队都在试同一种办法时，改一改奖励怎么分",
+      "why_read": "在同一数据集上，研究者还试了把机会平均分给每组。五种改动里，这一项让成绩掉得最多，适合拿来检查自己的探索预算是怎么分的。",
+      "event_id": "amma-collective-search-round-commitment",
+      "kind": "paper",
+      "score": 4.96,
+      "reviewed_at": "2026-12-19",
+      "domain": "science"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18T00:00:00Z",
+      "source": "OpenAI · 研究团队",
+      "source_id": "openai-news",
+      "summary": "OpenAI 请 94 位研究人员回答关于自己近期 Codex 会话的问题。那些被当事人评为最重要的决定，扣除跳过和不确定等回答后，三选一答对率为 51%。在这些关键决定中，Codex 只有 60% 在最后回复里提到了。",
+      "headline": "智能体替你做的关键决定，有几件你知道？",
+      "why_read": "下一轮交给人审核时，可以单列谁改过样本范围、指标和停止条件。研究者没提出异议，也可能只是没看到改动。",
+      "event_id": "openai-research-oversight-decisions-20261218",
+      "kind": "research",
+      "score": 4.84,
+      "reviewed_at": "2026-12-19",
+      "domain": "perspectives"
+    },
+    {
+      "title": "Assayer: A Self-Applicable Graph Format for Evolving Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.28472",
+      "date": "2026-12-15T00:00:00Z",
+      "source": "arXiv · Assayer",
+      "source_id": "arxiv",
+      "summary": "Assayer 在上一个版本里写明，下一版能改哪些地方。作者把同一道代码修复题的两份模型回答记录，分别交给原流程和多一次重试的流程回放。新流程确实能在两次评审失败后再试一次，但对每份记录，两个版本最后都作出了相同的放行决定。",
+      "headline": "只准改重试次数，就别让它顺手换掉评审标准",
+      "why_read": "图 5 里连续出现的三个版本其实是兄弟分支。看每次修改时应当和它真正继承的版本比，才能分清究竟是哪一步变了。",
+      "event_id": "assayer-iter-edit-surface-cross-replay",
+      "kind": "paper",
+      "score": 4.82,
+      "reviewed_at": "2026-12-19",
+      "domain": "engineering"
+    },
+    {
+      "title": "Warp’s self-improving software factory",
+      "url": "https://news.sulat.com/2026/12/10/warp-self-improving-factory/",
+      "date": "2026-12-10T00:00:00Z",
+      "source": "Sulat · JP Caparas",
+      "source_id": "sulat",
+      "summary": "JP Caparas 手写了几组失败记录，让五个模型提修改建议。碰到没有共同原因的那两组，49 次有效回答里有 45 次仍建议动手。加上“至少两次失败有同一个根因，并列出记录编号”的要求后，50 次里还有 22 次提了修改。",
+      "headline": "十次失败，可能有十个互不相干的原因",
+      "why_read": "给改进器留一组本来就不该合并处理的案例，看它会不会硬找规律。这里测的是模型提案，没有实际运行 Warp 的整套流程。",
+      "event_id": "sulat-warp-failure-clusters-20261210",
+      "kind": "assessment",
+      "score": 4.99,
+      "reviewed_at": "2026-12-19",
+      "domain": "safety"
+    },
+    {
+      "title": "Ben Holmes on getting serious about evals",
+      "url": "https://news.sulat.com/2026/12/19/warp-agent-evals/",
+      "date": "2026-12-19T00:00:00Z",
+      "source": "Sulat · JP Caparas",
+      "source_id": "sulat",
+      "summary": "JP Caparas 重算了 Warp 公开示例里的 11 道题。加了代码评审的流程赢两题、输一题，另外八题打平。每种配置每题只跑一次，把这三题的得失相抵，新流程总共多拿了 0.34 分。",
+      "headline": "从 0.94 涨到 0.97，究竟是哪几题变了？",
+      "why_read": "把两版逐题打平、变好和变坏的数量列出来。作者另做的波动模拟有额外假设，不能当作真实复跑的结果。",
+      "event_id": "sulat-warp-paired-report-20261219",
+      "kind": "assessment",
+      "score": 4.55,
+      "reviewed_at": "2026-12-19",
+      "domain": "safety"
+    },
+    {
+      "title": "SkillOpt vs GEPA on a harder task, three seeds each",
+      "url": "https://github.com/GaryTang32/RSI/blob/1698c52249b662a10063f418d35fce4a319a641d/docs/methods/skillopt/implementation.md",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "GaryTang32 · RSI 实验记录",
+      "source_id": "garytang-rsi",
+      "summary": "一组模拟客服工单藏了六条例外，评分只告诉模型正确部门。两种优化方法都把留出集平均准确率从 72.7% 提到 93% 以上。GEPA 的三个版本里却有两个把例外用得太宽，普通工单的准确率从 100% 降到 93% 和 90%。",
+      "headline": "学会了破损退款的特例，普通工单却分错了",
+      "why_read": "把普通单和例外单分开看，才能看出谁替总分付了代价。两种方法的实际尝试次数不同，平均分差异也不显著。",
+      "event_id": "garytang-skillopt-gepa-hard-tickets",
+      "kind": "research",
+      "score": 4.71,
+      "reviewed_at": "2026-12-19",
+      "domain": "industry"
+    },
+    {
+      "title": "Open-Source Agent Evaluation Platform",
+      "url": "https://metr.org/blog/2026-12-17-hawk/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "METR · Hawk",
+      "source_id": "metr",
+      "summary": "METR 介绍长任务评测平台 Hawk 正在推进的网关设计。模型请求经过任务进程外的网关，由平台直接记录。任务自己报上来的分数、工具结果也留存，但可信度单独标记。两种记录能在同一处对照。",
+      "headline": "改流程的智能体，不能是唯一的记账人",
+      "why_read": "要判断新流程是否真的省了调用，可以先看哪几笔开销由外部独立记录。文章讲的是评测设计，尚未测它能让改进速度提高多少。",
+      "event_id": "metr-hawk-gateway-evidence-20261217",
+      "kind": "engineering",
+      "score": 4.6,
+      "reviewed_at": "2026-12-19",
+      "domain": "safety"
+    },
+    {
+      "title": "Test and tune code review with /eval-builder",
+      "url": "https://code.claude.com/docs/en/eval-builder",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "Anthropic · Claude Code 文档",
+      "source_id": "claude-code",
+      "summary": "Claude Code 的 /eval-builder 从仓库里找出引入缺陷的代码改动，再配上相似的正常改动。官方文档建议先固定模型、原样跑两次，再加一条评审规则。出过错的样本达到 20 个后，工具会保留约三分之一，只展示这部分的总分。",
+      "headline": "先别改评审规则，原样跑两遍",
+      "why_read": "同时跟踪漏掉的缺陷和正常改动收到的无用评论。功能处于付费订阅测试阶段，规则仍要人来合并。",
+      "event_id": "claude-code-eval-builder-review-holdout-2-1-347",
+      "kind": "engineering",
+      "score": 4.59,
+      "reviewed_at": "2026-12-19",
+      "domain": "engineering"
+    }
+  ],
+  "name": "RSI 十条｜让智能体改流程，哪些地方不能动？",
+  "keywords": [
+    "失败归因",
+    "修改权限",
+    "经验筛选",
+    "独立计分"
+  ],
+  "coverage": {
+    "sources_attempted": 191,
+    "sources_readable": 162,
+    "sources_total": 200,
+    "candidates_compared": 49,
+    "candidates_read": 30,
+    "poll": "research/polls/2026-12-19-rsi.json"
+  },
+  "weekly_focus": {
+    "week": "2026-W51",
+    "focus_domains": [
+      "methods",
+      "safety"
+    ],
+    "reviewed_at": "2026-12-19",
+    "reason": "近七天 5 期共 46 条，工程 14 条、研究方法 12 条、评测安全 7 条，论文 15 篇。11 月 26 日以来的记录尚不足四周。本周继续看研究方法与评测安全。今天有团队把修改权限写进流程，也有人直接比较两种筛选经验的规则，适合放在一起看谁能改、谁来验。"
+  },
+  "reading_history": {
+    "issues_7d": 5,
+    "items_7d": 46,
+    "kinds_7d": {
+      "research": 7,
+      "paper": 15,
+      "engineering": 14,
+      "assessment": 4,
+      "podcast": 4,
+      "perspective": 2
+    },
+    "domains_7d": {
+      "safety": 7,
+      "methods": 12,
+      "industry": 4,
+      "science": 4,
+      "engineering": 14,
+      "perspectives": 5
+    },
+    "sources_7d": {
+      "software-wrighter": 3,
+      "arxiv": 13,
+      "databricks": 2,
+      "meta-ram": 1,
+      "latent-space": 3,
+      "minimax": 1,
+      "langchain": 3,
+      "xwell": 1,
+      "remy-blog": 1,
+      "cresta": 1,
+      "qwenpaw-data": 1,
+      "anthropic-research": 2,
+      "llamaindex": 1,
+      "sakana": 1,
+      "openhands-sdk": 2,
+      "openai-codex": 1,
+      "claude-agent-sdk": 1,
+      "pydantic-ai": 1,
+      "deepseek": 1,
+      "openai-news": 2,
+      "cognitive-revolution": 1,
+      "nous-research": 1,
+      "epoch-ai": 1,
+      "interconnects": 1
+    },
+    "domains_28d": {
+      "safety": 28,
+      "methods": 34,
+      "industry": 19,
+      "science": 25,
+      "engineering": 40,
+      "perspectives": 20
+    },
+    "weeks": {
+      "2026-W48": {
+        "industry": 3,
+        "methods": 5,
+        "science": 5,
+        "engineering": 8,
+        "safety": 5,
+        "perspectives": 4
+      },
+      "2026-W49": {
+        "safety": 10,
+        "methods": 11,
+        "engineering": 9,
+        "perspectives": 7,
+        "industry": 7,
+        "science": 6
+      },
+      "2026-W50": {
+        "science": 10,
+        "safety": 6,
+        "engineering": 9,
+        "industry": 5,
+        "methods": 6,
+        "perspectives": 4
+      },
+      "2026-W51": {
+        "safety": 7,
+        "methods": 12,
+        "industry": 4,
+        "science": 4,
+        "engineering": 14,
+        "perspectives": 5
+      }
+    }
+  }
+}
