@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>修改记录按问题归档，真比按时间排更好吗？</title>
+      <link>https://news.sulat.com/2026/12/17/self-improvement-memory/</link>
+      <guid isPermaLink="true">https://news.sulat.com/2026/12/17/self-improvement-memory/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>JP Caparas 让模拟程序记下每次修改的理由、预期和结果。一版按问题归组，一版按时间排列。前者平均多得 0.049 分，环境规律反过来后却少了 0.147 分。去掉对近期结果的偏重，两版在 6,144 对模拟路径上的选择完全相同。
+为什么读：试新记忆结构时，让旧版也能读到同样的原始记录，才分得清收益来自整理方式，还是来自更看重近期反馈。
+原文发布：2026-12-17 · Sulat · JP Caparas
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>Sulat · JP Caparas</category>
+    </item>
+    <item>
+      <title>通用技能里的一段例子，也会把别的项目带偏</title>
+      <link>https://arxiv.org/abs/2612.28888</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28888</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>EvoGraph 给技能标上适用仓库，修改前还会查旧版本。用 Qwen3.6-27B 做 SWE-bench Pro 时，不限范围时，407 次技能调用里有 341 次混入了其他项目的专用知识。加上限制后，441 次调用里只剩 17 次，全部来自三条通用技能里的项目示例。
+为什么读：审查共享规则时把示例单独拿出来看，尤其要查示例中的接口、表名和默认值是否只在一个项目里成立。
+原文发布：2026-12-17 · arXiv · EvoGraph
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>arXiv · EvoGraph</category>
+    </item>
+    <item>
+      <title>报告引错文件，下次能不能让它停下来？</title>
+      <link>https://github.com/slab1/mira/commit/31f47c6dc1971802f618bdd10b934dd53def5c64</link>
+      <guid isPermaLink="true">https://github.com/slab1/mira/commit/31f47c6dc1971802f618bdd10b934dd53def5c64</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Mira 的测试放入一份模拟的仓库审查记录，文件引用没核对，事实和猜测也没分开。系统据此提出一条新规，证据没核实就不能把任务记成完成。它把原始记录和旧版流程一起交给审核人，自己无权批准。
+为什么读：可以把失败变成下一轮能执行的检查，再用新样本统计误拦了多少正确报告。项目目前只展示了这套流程的测试。
+原文发布：2026-12-19 · Mira · 项目提交
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>Mira · 项目提交</category>
+    </item>
+    <item>
+      <title>总漏掉时间条件，eBay 把正反例写进查询工具</title>
+      <link>https://arxiv.org/abs/2612.21382</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.21382</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>eBay 的排障智能体常漏掉时间分区条件，结果扫了整张表。值班工程师挑出失败记录，开发智能体把正确和错误的写法放进工具说明，工程师审核后上线。前后两段日志里，漏写条件的查询从 75% 降到 5%。
+为什么读：如果多个任务都在同一个工具上犯错，可以先改工具入口。这里统计的是查询有没有带条件，业务答案对不对还要另验。
+原文发布：2026-12-14 · arXiv · eBay AIRun
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>arXiv · eBay AIRun</category>
+    </item>
+    <item>
+      <title>同样看过 60 局，为什么查记录不如读笔记？</title>
+      <link>https://www.ampup.ai/blog/search-is-not-learning</link>
+      <guid isPermaLink="true">https://www.ampup.ai/blog/search-is-not-learning</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>AmpUp 把做对和做错的过程放在一起，让模型写出哪些步骤管用、在什么条件下会失败。两组智能体都拿到 60 局家务游戏的练习经验，再挑战 134 个新关卡。直接搜索旧记录的一组通过了 82.8%，读笔记的一组通过了 97.8%。
+为什么读：可以试着把失败条件也写进技能，但这组实验还改变了何时给提示，不能把全部差距归给笔记本身。
+原文发布：2026-12-11 · AmpUp · Rahul Goel
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>AmpUp · Rahul Goel</category>
+    </item>
+    <item>
+      <title>第一版和第五版都能做，中间三版却全失败了</title>
+      <link>https://arxiv.org/abs/2612.29296</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29296</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>TENET 团队用模拟机械臂回放五代程序。两条升级路线的起点和终点完全相同，一条只在最后要求保住原来会的动作，另一条每次交接都要求保住这些动作。在使用 140 亿参数模型的那组实验中，首尾都能完成的 3,770 项任务里，中途失败过的从 419 项减到 7 项。
+为什么读：把每一版都拉出来重测，别只比首尾。论文还发现，更严格地保护旧能力会牺牲一部分最终通过率。
+原文发布：2026-12-17 · arXiv · TENET
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>arXiv · TENET</category>
+    </item>
+    <item>
+      <title>第一次见到一张表，能借上次的填法吗？</title>
+      <link>https://github.com/notlsz/placetta/blob/5ba79184776c8a473939e16092cebd453a0e40d5/docs/SELF-IMPROVEMENT.md</link>
+      <guid isPermaLink="true">https://github.com/notlsz/placetta/blob/5ba79184776c8a473939e16092cebd453a0e40d5/docs/SELF-IMPROVEMENT.md</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Odelia 遇到没填过的许可申请，会从办过的同类表单里借步骤。团队把匹配规则放到 1,433 张表上检查，发现了四处误配。比如场地说明里的英文 space，开头三个字母就让系统选中了水疗店的模板。
+为什么读：迁移经验前，先拿全部业务名称检查它会被派到哪里。团队把四个误配都写进测试，跨网站的办理成功率还没有对照数据。
+原文发布：2026-12-09 · Placetta · Odelia 项目记录
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>Placetta · Odelia 项目记录</category>
+    </item>
+    <item>
+      <title>一个月没用的技能，下次还找得到吗？</title>
+      <link>https://github.com/mollykitten/molly/blob/0f5bb3ba422fc3487644b27a19d4fa75b939084b/packages/plugin-molly-learn/README.md</link>
+      <guid isPermaLink="true">https://github.com/mollykitten/molly/blob/0f5bb3ba422fc3487644b27a19d4fa75b939084b/packages/plugin-molly-learn/README.md</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Molly 会记下每项技能最近一次是什么时候调用或修改的。按默认设置，闲置 14 天会被标出来，30 天后先留快照再归档。固定或锁定的技能保留原位，归档的也能恢复。
+为什么读：月末结账这种低频任务容易被误判，给它留一道恢复入口，再用下一个结账周期测试这条清理规则。
+原文发布：2026-12-16 · Molly · 学习插件
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>Molly · 学习插件</category>
+    </item>
+    <item>
+      <title>表里有三个价格字段，昨天的笔记还能指对吗？</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="true">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Hatchery 让智能体连续做 40 次数据库任务，中途迁移表结构，价格列变成了三个。在能查原始记录的基础上，每轮再整理一份笔记，Sonnet 5.5 的平均得分从 0.407 升到 0.634，Opus 5.5 却从 0.768 变成了 0.757。
+为什么读：换模型时，保留日志、撤掉整理笔记这一步再跑一遍，就能判断原先那道工序还值不值得留。
+原文发布：2026-12-02 · Hatchery · Arjun Kumar
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>Hatchery · Arjun Kumar</category>
+    </item>
+    <item>
+      <title>去掉查数技能，再把同一批请求跑一遍</title>
+      <link>https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/</link>
+      <guid isPermaLink="true">https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Uber 让智能体随手报告工具哪里不好用，维护者把同类问题放在一起修。团队还把真实请求各跑两次，一次带技能，一次不带。测试一项数仓查询技能时，带技能的答案赢了 87% 的盲评，不带技能时工具报错次数是原来的六倍。
+为什么读：把“这条技能有没有用”和“收集报错能否让技能持续变好”拆开验，这里的盲评只回答了前一个问题。
+原文发布：2026-11-23 · Uber Engineering
+本期：RSI 十条｜上次踩过的坑，该记成一条规矩吗？
+关键词：原始日志、经验提炼、适用范围、逐版回放</description>
+      <category>Uber Engineering</category>
+    </item>
+    <item>
       <title>同一条失败记录，哪部分该改代码，哪部分该教模型？</title>
       <link>https://www.shlab.org.cn/news/5444328</link>
       <guid isPermaLink="true">https://www.shlab.org.cn/news/5444328</guid>

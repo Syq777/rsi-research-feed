@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-20",
+  "method": "normal public GET via curl, same access boundaries; retry original fetch and parse errors once",
+  "first_attempts": [
+    {
+      "source_id": "s-f7a436a39e71",
+      "name": "arXiv",
+      "requested_url": "https://arxiv.org/",
+      "checked_at": "2026-12-20T01:24:03.935247+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "name": "alphaXiv",
+      "requested_url": "https://www.alphaxiv.org/",
+      "checked_at": "2026-12-20T01:24:03.935572+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-e96e727970ad",
+      "name": "OpenReview",
+      "requested_url": "https://openreview.net/",
+      "checked_at": "2026-12-20T01:24:03.935640+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "name": "ICLR",
+      "requested_url": "https://iclr.cc/",
+      "checked_at": "2026-12-20T01:24:03.935692+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-e90d6734a44f",
+      "name": "NeurIPS",
+      "requested_url": "https://neurips.cc/",
+      "checked_at": "2026-12-20T01:24:03.935731+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "name": "ICML",
+      "requested_url": "https://icml.cc/",
+      "checked_at": "2026-12-20T01:24:03.935773+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "name": "ICLR 2026 RSI Workshop",
+      "requested_url": "https://recursive-workshop.github.io/",
+      "checked_at": "2026-12-20T01:24:03.935834+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-33ceb59c0853",
+      "name": "UBC · Jeff Clune Lab",
+      "requested_url": "https://www.cs.ubc.ca/people/jeff-clune",
+      "checked_at": "2026-12-20T01:41:39.589771+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "source_id": "s-daf64c76e563",
+      "name": "UCL · DARK",
+      "requested_url": "https://ucldark.com/",
+      "checked_at": "2026-12-20T01:42:11.603559+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-e9aaa7b5e18f",
+      "name": "OpenAI Research",
+      "requested_url": "https://openai.com/research/",
+      "checked_at": "2026-12-20T01:42:11.857797+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-1b6229ca02e0",
+      "name": "OpenAI 新闻与发布",
+      "requested_url": "https://openai.com/news/rss.xml",
+      "checked_at": "2026-12-20T01:42:11.895015+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-550749f2f032",
+      "name": "OpenAI 开发者博客",
+      "requested_url": "https://developers.openai.com/blog/",
+      "checked_at": "2026-12-20T01:42:42.627214+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-f771d4f56ad4",
+      "name": "Anthropic Research",
+      "requested_url": "https://www.anthropic.com/research",
+      "checked_at": "2026-12-20T01:42:43.925068+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-f6aa679babd7",
+      "name": "Anthropic News",
+      "requested_url": "https://www.anthropic.com/news",
+      "checked_at": "2026-12-20T01:42:44.808148+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-ef6b5e14751c",
+      "name": "Google DeepMind 开放式学习研究",
+      "requested_url": "https://rockt.ai/",
+      "checked_at": "2026-12-20T01:43:15.783001+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "name": "Google DeepMind Model Cards",
+      "requested_url": "https://deepmind.google/models/model-cards/",
+      "checked_at": "2026-12-20T01:43:16.540857+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "name": "Meta AI / FAIR / Meta Superintelligence Labs",
+      "requested_url": "https://ai.meta.com/research/",
+      "checked_at": "2026-12-20T01:43:17.057991+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "name": "LangChain Blog",
+      "requested_url": "https://blog.langchain.com/",
+      "checked_at": "2026-12-20T01:43:46.978469+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-3ccc18a956ca",
+      "name": "LlamaIndex Blog",
+      "requested_url": "https://www.llamaindex.ai/blog",
+      "checked_at": "2026-12-20T01:43:48.624282+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-e2bc2874ac4f",
+      "name": "Sakana AI",
+      "requested_url": "https://sakana.ai/feed.xml",
+      "checked_at": "2026-12-20T01:43:48.646900+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "name": "Safe Superintelligence（SSI）",
+      "requested_url": "https://ssi.inc/",
+      "checked_at": "2026-12-20T01:44:21.620500+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "name": "Thinking Machines Lab · Connectionism",
+      "requested_url": "https://thinkingmachines.ai/blog/",
+      "checked_at": "2026-12-20T01:44:21.824516+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "name": "Reflection AI",
+      "requested_url": "https://reflection.ai/",
+      "checked_at": "2026-12-20T01:44:22.025678+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "name": "OpenHands / All Hands AI",
+      "requested_url": "https://openhands.dev/",
+      "checked_at": "2026-12-20T01:44:52.681737+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "name": "Factory",
+      "requested_url": "https://factory.com/",
+      "checked_at": "2026-12-20T01:44:52.919133+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "name": "Augment Code",
+      "requested_url": "https://www.augmentcode.com/",
+      "checked_at": "2026-12-20T01:44:53.357966+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "name": "Replit Agent",
+      "requested_url": "https://replit.com/products/agent",
+      "checked_at": "2026-12-20T01:44:53.628171+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "name": "Prime Intellect",
+      "requested_url": "https://www.primeintellect.ai/",
+      "checked_at": "2026-12-20T01:44:54.010780+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error _ssl.c:1064: The handshake operation timed out>"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "name": "Nous Research",
+      "requested_url": "https://nousresearch.com/",
+      "checked_at": "2026-12-20T01:44:54.136845+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "name": "EleutherAI",
+      "requested_url": "https://github.com/EleutherAI",
+      "checked_at": "2026-12-20T01:44:54.389372+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "name": "Imbue",
+      "requested_url": "https://imbue.com/",
+      "checked_at": "2026-12-20T02:01:06.531372+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [Errno 32] Broken pipe>"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "name": "Adept",
+      "requested_url": "https://www.adept.ai/blog",
+      "checked_at": "2026-12-20T02:01:06.782124+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "name": "DeepSeek",
+      "requested_url": "https://github.com/deepseek-ai",
+      "checked_at": "2026-12-20T02:01:07.062354+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-2e634843eaaa",
+      "name": "Goodfire",
+      "requested_url": "https://www.goodfire.com/",
+      "checked_at": "2026-12-20T02:01:49.454254+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "name": "Alignment Research Center（ARC）",
+      "requested_url": "https://www.alignment.org/",
+      "checked_at": "2026-12-20T02:01:49.469944+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "source_id": "s-4adb6125d392",
+      "name": "LessWrong",
+      "requested_url": "https://www.lesswrong.com/",
+      "checked_at": "2026-12-20T02:01:49.489046+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "name": "Metaculus",
+      "requested_url": "https://www.metaculus.com/",
+      "checked_at": "2026-12-20T02:06:04.939829+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "name": "arXiv · cs.AI",
+      "requested_url": "https://rss.arxiv.org/rss/cs.AI",
+      "checked_at": "2026-12-20T02:06:15.422972+00:00",
+      "links": [],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.AI",
+      "content_type": "application/rss+xml",
+      "sha256": "c077aeda35dbc91435f146d13205d321fca35782de04bcaca099c2474d0f9c86",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "name": "arXiv · cs.LG",
+      "requested_url": "https://rss.arxiv.org/rss/cs.LG",
+      "checked_at": "2026-12-20T02:06:15.788494+00:00",
+      "links": [],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.LG",
+      "content_type": "application/rss+xml",
+      "sha256": "1e577ebcb51077bbba9a242ae06ccb59300fab08f567963090fe907771d84c02",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "name": "arXiv · cs.CL",
+      "requested_url": "https://rss.arxiv.org/rss/cs.CL",
+      "checked_at": "2026-12-20T02:06:15.812780+00:00",
+      "links": [],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.CL",
+      "content_type": "application/rss+xml",
+      "sha256": "e06d9f89dfb08cfaa1d7a3c05253eb428ed45e8571625fa5ff5dee3495be9b77",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-a509b1342753",
+      "name": "arXiv · cs.MA",
+      "requested_url": "https://rss.arxiv.org/rss/cs.MA",
+      "checked_at": "2026-12-20T02:06:16.807969+00:00",
+      "links": [],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.MA",
+      "content_type": "application/rss+xml",
+      "sha256": "6aaaa73ca8f59017bc67f38719d33b27eca81dc2fa0af976a4f1907e82d3767f",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-a97bbaf008b8",
+      "name": "arXiv · cs.SE",
+      "requested_url": "https://rss.arxiv.org/rss/cs.SE",
+      "checked_at": "2026-12-20T02:06:17.268829+00:00",
+      "links": [],
+      "http_status": 200,
+      "final_url": "https://rss.arxiv.org/rss/cs.SE",
+      "content_type": "application/rss+xml",
+      "sha256": "dc14d83824984faa5928fbcf79aaecbda501d2eaa367a31ce769f5e9279354c3",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    }
+  ],
+  "retry_outcomes": [
+    {
+      "source_id": "s-f7a436a39e71",
+      "name": "arXiv",
+      "checked_at": "2026-12-20T02:06:53.857456+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 172 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "name": "alphaXiv",
+      "checked_at": "2026-12-20T02:06:53.857692+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 57 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-e96e727970ad",
+      "name": "OpenReview",
+      "checked_at": "2026-12-20T02:06:53.857765+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 1120 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "name": "ICLR",
+      "checked_at": "2026-12-20T02:06:53.857838+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 27 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-e90d6734a44f",
+      "name": "NeurIPS",
+      "checked_at": "2026-12-20T02:06:53.857881+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 118 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "name": "ICML",
+      "checked_at": "2026-12-20T02:06:54.590723+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 52 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "name": "ICLR 2026 RSI Workshop",
+      "checked_at": "2026-12-20T02:06:55.438846+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 11 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-33ceb59c0853",
+      "name": "UBC · Jeff Clune Lab",
+      "checked_at": "2026-12-20T02:06:55.543942+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 242 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-daf64c76e563",
+      "name": "UCL · DARK",
+      "checked_at": "2026-12-20T02:06:55.663277+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 21 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-e9aaa7b5e18f",
+      "name": "OpenAI Research",
+      "checked_at": "2026-12-20T02:06:56.016641+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 51 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-1b6229ca02e0",
+      "name": "OpenAI 新闻与发布",
+      "checked_at": "2026-12-20T02:06:56.372923+00:00",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，1481 条；原文访问仍需逐篇核对"
+    },
+    {
+      "source_id": "s-550749f2f032",
+      "name": "OpenAI 开发者博客",
+      "checked_at": "2026-12-20T02:06:56.831853+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22006 milliseconds\n"
+    },
+    {
+      "source_id": "s-f771d4f56ad4",
+      "name": "Anthropic Research",
+      "checked_at": "2026-12-20T02:06:57.252843+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 30 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-f6aa679babd7",
+      "name": "Anthropic News",
+      "checked_at": "2026-12-20T02:06:57.263239+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 38 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-ef6b5e14751c",
+      "name": "Google DeepMind 开放式学习研究",
+      "checked_at": "2026-12-20T02:06:58.139899+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 278 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "name": "Google DeepMind Model Cards",
+      "checked_at": "2026-12-20T02:06:58.550135+00:00",
+      "status": "error",
+      "detail": "OSError: curl 35: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to deepmind.google:443 \n"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "name": "Meta AI / FAIR / Meta Superintelligence Labs",
+      "checked_at": "2026-12-20T02:06:58.688057+00:00",
+      "status": "error",
+      "detail": "OSError: curl 35: curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "name": "LangChain Blog",
+      "checked_at": "2026-12-20T02:06:58.805304+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 43 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-3ccc18a956ca",
+      "name": "LlamaIndex Blog",
+      "checked_at": "2026-12-20T02:06:59.527524+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 472 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-e2bc2874ac4f",
+      "name": "Sakana AI",
+      "checked_at": "2026-12-20T02:06:59.961036+00:00",
+      "status": "readable",
+      "detail": "RSS/Atom 可解析，10 条；原文访问仍需逐篇核对"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "name": "Safe Superintelligence（SSI）",
+      "checked_at": "2026-12-20T02:07:01.095255+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22006 milliseconds\n"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "name": "Thinking Machines Lab · Connectionism",
+      "checked_at": "2026-12-20T02:07:01.192400+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 18 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "name": "Reflection AI",
+      "checked_at": "2026-12-20T02:07:07.676487+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 16 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "name": "OpenHands / All Hands AI",
+      "checked_at": "2026-12-20T02:07:10.022202+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 13 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "name": "Factory",
+      "checked_at": "2026-12-20T02:07:11.884601+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 24 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "name": "Augment Code",
+      "checked_at": "2026-12-20T02:07:12.743640+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 32 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "name": "Replit Agent",
+      "checked_at": "2026-12-20T02:07:13.257074+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "name": "Prime Intellect",
+      "checked_at": "2026-12-20T02:07:13.691074+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 46 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "name": "Nous Research",
+      "checked_at": "2026-12-20T02:07:14.012869+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 27 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "name": "EleutherAI",
+      "checked_at": "2026-12-20T02:07:14.218071+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 57 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "name": "Imbue",
+      "checked_at": "2026-12-20T02:07:14.846909+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 17 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "name": "Adept",
+      "checked_at": "2026-12-20T02:07:15.702552+00:00",
+      "status": "blocked",
+      "detail": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "name": "DeepSeek",
+      "checked_at": "2026-12-20T02:07:16.519457+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 54 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-2e634843eaaa",
+      "name": "Goodfire",
+      "checked_at": "2026-12-20T02:07:16.954271+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 6 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "name": "Alignment Research Center（ARC）",
+      "checked_at": "2026-12-20T02:07:17.578340+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 16 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-4adb6125d392",
+      "name": "LessWrong",
+      "checked_at": "2026-12-20T02:07:17.892839+00:00",
+      "status": "blocked",
+      "detail": "HTTP 429；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "name": "Metaculus",
+      "checked_at": "2026-12-20T02:07:18.219804+00:00",
+      "status": "error",
+      "detail": "OSError: curl 7: curl: (7) Failed to connect to www.metaculus.com port 443 after 18 ms: Couldn't connect to server\n"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "name": "arXiv · cs.AI",
+      "checked_at": "2026-12-20T02:07:18.255425+00:00",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "name": "arXiv · cs.LG",
+      "checked_at": "2026-12-20T02:07:18.467441+00:00",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "name": "arXiv · cs.CL",
+      "checked_at": "2026-12-20T02:07:18.773278+00:00",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-a509b1342753",
+      "name": "arXiv · cs.MA",
+      "checked_at": "2026-12-20T02:07:18.848105+00:00",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    },
+    {
+      "source_id": "s-a97bbaf008b8",
+      "name": "arXiv · cs.SE",
+      "checked_at": "2026-12-20T02:07:18.993766+00:00",
+      "status": "error",
+      "detail": "ValueError: feed parsed but has no usable entries"
+    }
+  ]
+}

@@ -27,13 +27,13 @@
     "id": "metr",
     "name": "METR",
     "status": "ok",
-    "detail": "匹配 53 条，过滤 61 条，无效 0 条"
+    "detail": "匹配 53 条，过滤 62 条，无效 0 条"
   },
   {
     "id": "interconnects",
     "name": "Interconnects",
     "status": "ok",
-    "detail": "匹配 6 条，过滤 14 条，无效 0 条"
+    "detail": "匹配 5 条，过滤 15 条，无效 0 条"
   },
   {
     "id": "openai-news",

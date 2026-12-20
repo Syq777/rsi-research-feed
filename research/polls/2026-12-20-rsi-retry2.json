@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-20",
+  "method": "normal public GET via curl, same access boundaries; retry original fetch and parse errors once",
+  "first_attempts": [
+    {
+      "source_id": "s-550749f2f032",
+      "name": "OpenAI 开发者博客",
+      "requested_url": "https://developers.openai.com/blog/",
+      "checked_at": "2026-12-20T02:06:56.831853+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22006 milliseconds\n"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "name": "Google DeepMind Model Cards",
+      "requested_url": "https://deepmind.google/models/model-cards/",
+      "checked_at": "2026-12-20T02:06:58.550135+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 35: curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to deepmind.google:443 \n"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "name": "Meta AI / FAIR / Meta Superintelligence Labs",
+      "requested_url": "https://ai.meta.com/research/",
+      "checked_at": "2026-12-20T02:06:58.688057+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 35: curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "name": "Safe Superintelligence（SSI）",
+      "requested_url": "https://ssi.inc/",
+      "checked_at": "2026-12-20T02:07:01.095255+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22006 milliseconds\n"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "name": "Metaculus",
+      "requested_url": "https://www.metaculus.com/",
+      "checked_at": "2026-12-20T02:07:18.219804+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 7: curl: (7) Failed to connect to www.metaculus.com port 443 after 18 ms: Couldn't connect to server\n"
+    }
+  ],
+  "retry_outcomes": [
+    {
+      "source_id": "s-550749f2f032",
+      "name": "OpenAI 开发者博客",
+      "checked_at": "2026-12-20T02:08:09.585574+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22006 milliseconds\n"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "name": "Google DeepMind Model Cards",
+      "checked_at": "2026-12-20T02:08:09.585790+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 110 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "name": "Meta AI / FAIR / Meta Superintelligence Labs",
+      "checked_at": "2026-12-20T02:08:21.894276+00:00",
+      "status": "error",
+      "detail": "OSError: curl 35: curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "name": "Safe Superintelligence（SSI）",
+      "checked_at": "2026-12-20T02:08:21.940548+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 22005 milliseconds\n"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "name": "Metaculus",
+      "checked_at": "2026-12-20T02:08:31.602883+00:00",
+      "status": "error",
+      "detail": "OSError: curl 7: curl: (7) Failed to connect to www.metaculus.com port 443 after 19 ms: Couldn't connect to server\n"
+    }
+  ]
+}
