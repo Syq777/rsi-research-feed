@@ -1,13 +1,14 @@
 {
   "date": "2026-12-20",
-  "status": "in_progress",
+  "status": "completed",
   "objective": "12 月 20 日 RSI 每日精选与 RSS 上线核验",
   "completed": [
     "快进至 592426f，12 月 19 日已上线，今日尚无期刊。近七天 6 期 56 条，工程 17、方法 13、安全 10、观点 6、产业和科研各 5，含论文 18 篇。11 月 26 日至今共 18 期，未满四周。月度审计已于 12 月 2 日完成。",
     "已尝试 191 个动态入口并记录 9 个无地址项目。42 项异常复查后对 5 个网络错误再试一次，最终 155 个页面或列表可读，22 个需浏览器，4 个受限，1 个部分付费，9 个出错。10,812 条链接按题名初筛命中 948 条，其中 6 个网址昨日未见。五路 arXiv 订阅均未解析出可用条目，另查 12 月 14 至 18 日公开列表共 4,143 个记录，按编号合并得 3,162 篇。",
     "200 项逐源复核已与最终轮询指纹核对。比较 60 个候选，24 个按日期、列表或片段排除，23 个至少核过摘要，13 个查阅原文方法、结果或项目记录。入选 10 条，3 篇论文。所有入选原链接均已用 GET 取回，Hatchery 超时后重试成功。",
     "已生成《RSI 十条｜上次踩过的坑，该记成一条规矩吗？》。4 条工程、3 篇论文、2 条研究、1 条独立评测。笔记区分作者实验、模拟和未执行的 Data Agent 试验。",
-    "37 项测试通过。update.py 归档增加 9 条，5 份 arXiv RSS 当次为空，按公开近期列表补查。check_daily 本地验证 10 条，另核对首页、往期互链、周重点、关键词、逐条摘要和推荐理由、七天去重、186 条 RSS 的前 10 项与 276 项来源表。"
+    "37 项测试通过。update.py 归档增加 9 条，5 份 arXiv RSS 当次为空，按公开近期列表补查。check_daily 本地验证 10 条，另核对首页、往期互链、周重点、关键词、逐条摘要和推荐理由、七天去重、186 条 RSS 的前 10 项与 276 项来源表。",
+    "提交 d7d1648 的 Actions 构建与 Pages 部署成功，check_daily --live 验证 12 月 20 日首页、期刊和 RSS 十条一致。另经 GET 核对关键词、导读、全部摘要与推荐理由、周重点、往期互链、186 条 RSS 中的本期顺序以及 276 项来源 HTML 与 CSV。未把补查结果覆盖到 RSS 的访问状态。"
   ],
   "evidence": [
     "topics/rsi-harness.json",
@@ -25,6 +26,19 @@
     "public/sources.html",
     "public/sources.csv"
   ],
-  "stage": "verified_local",
-  "next": "提交本次编辑、轮询和构建文件，跟踪对应 Pages 部署，再核验线上页面与 RSS。"
+  "stage": "published",
+  "next": "北京时间 12 月 21 日按新一周的覆盖情况更新周重点，轮询全部动态入口，复查五路 arXiv 订阅及网络错误。",
+  "completed_at": "2026-12-20T02:22:13.322962+00:00",
+  "publication": {
+    "commit": "d7d1648aba9165721ced2dbc8e4055875f7692e4",
+    "workflow_run_id": 50569824394,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/50569824394",
+    "conclusion": "success",
+    "site_url": "https://syq777.github.io/rsi-research-feed/",
+    "live_check": {
+      "date": "2026-12-20",
+      "items": 10,
+      "verified": "live"
+    }
+  }
 }
