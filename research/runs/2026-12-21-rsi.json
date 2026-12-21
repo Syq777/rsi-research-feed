@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "status": "in_progress",
+  "objective": "12 月 21 日 RSI 每日精选与 RSS 上线核验",
+  "completed": [
+    "已同步至 20e98b9，昨日已上线，今日尚无期刊。balance.py 七日窗口内 6 期 56 条，工程 15、方法 14、安全 10、产业 8、自动科研 5、观点 4，含论文 19 篇。11 月 26 日以来 19 期尚未覆盖完整四周。12 月 2 日已做月度审计。",
+    "已尝试 191 个动态入口，另记 9 项无地址。24 项抓取或解析异常复查后，再试 6 项网络错误。最终 155 个可读页面或列表、23 个需浏览器、5 个受限、1 个部分付费，7 个错误中 5 个是 arXiv RSS 没有可用记录。另查五类公开近期列表，12 月 14 至 18 日共 4,143 条，合并得 3,162 篇。动态池 10,376 条链接记录命中 975 条，8 条命中网址昨日未见，包含导航与重复。",
+    "已校验轮询指纹和 200 项来源记录，比较 41 个候选。12 项仅据列表或页面初筛，18 项核过摘要，11 项核对原文、实验表或项目记录。入选 10 项均有原文依据，含 3 篇论文。另查三个重点索引的提交，未发现窗口内新实验。",
+    "已生成《RSI 十条｜下一次试验，还押第一名吗？》及研究笔记，含 3 篇工程、2 篇研究观察、1 篇观点、1 篇评测和 3 篇论文。W52 优先看自动科研与观点访谈。",
+    "37 项单元测试通过。update.py 九条归档订阅均刷新成功。check_daily 本地核对 10 条。额外核对首页、期刊、往期互链、周重点、关键词、逐条概要与推荐理由、RSS 顺序和 276 项来源（200 项当日记录），七日未重复。"
+  ],
+  "evidence": [
+    "topics/rsi-harness.json",
+    "research/source-audits/2026-12-02-rsi.json",
+    "research/polls/2026-12-21-rsi.json",
+    "research/polls/2026-12-21-rsi-retries.json",
+    "research/polls/2026-12-21-rsi-retry2.json",
+    "research/reviews/2026-12-21-rsi.json",
+    "weeks/2026-W52-rsi.json",
+    "editorial/rsi.json",
+    "editions/rsi/2026-12-21.json",
+    "research/2026-12-21-rsi.md",
+    "public/index.html",
+    "public/issues/2026-12-21.html",
+    "public/feed.xml",
+    "public/sources.html",
+    "public/sources.csv"
+  ],
+  "stage": "verified_local",
+  "next": "将本轮内容推送 main，核验 Actions、Pages 及线上首页、期刊和 RSS。"
+}

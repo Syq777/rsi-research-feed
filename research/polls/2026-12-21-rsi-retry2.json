@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-21",
+  "method": "normal public GET via curl, same access boundaries; retry original fetch and parse errors once",
+  "first_attempts": [
+    {
+      "source_id": "s-311cc97d144a",
+      "name": "DeepMind Safety Research",
+      "requested_url": "https://deepmindsafetyresearch.medium.com/",
+      "checked_at": "2026-12-21T03:42:42.555517+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 26970 milliseconds\n"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "name": "Reflection AI",
+      "requested_url": "https://reflection.ai/",
+      "checked_at": "2026-12-21T03:42:43.498018+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Operation timed out after 26692 milliseconds with 51959 bytes received\n"
+    },
+    {
+      "source_id": "s-a0cb29f6eb62",
+      "name": "Edison Scientific",
+      "requested_url": "https://edisonscientific.com/",
+      "checked_at": "2026-12-21T03:42:43.575794+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 26585 milliseconds\n"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "name": "Periodic Labs",
+      "requested_url": "https://periodic.com/",
+      "checked_at": "2026-12-21T03:42:43.710520+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Operation timed out after 26418 milliseconds with 4735 out of 187845 bytes received\n"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "name": "Imbue",
+      "requested_url": "https://imbue.com/",
+      "checked_at": "2026-12-21T03:42:44.273622+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Resolving timed out after 25141 milliseconds\n"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "name": "Transluce",
+      "requested_url": "https://transluce.org/",
+      "checked_at": "2026-12-21T03:43:10.173172+00:00",
+      "links": [],
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 33953 milliseconds\n"
+    }
+  ],
+  "retry_outcomes": [
+    {
+      "source_id": "s-311cc97d144a",
+      "name": "DeepMind Safety Research",
+      "checked_at": "2026-12-21T05:00:44.615644+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Connection timed out after 29974 milliseconds\n"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "name": "Reflection AI",
+      "checked_at": "2026-12-21T05:00:44.615837+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 16 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-a0cb29f6eb62",
+      "name": "Edison Scientific",
+      "checked_at": "2026-12-21T05:00:47.728494+00:00",
+      "status": "error",
+      "detail": "OSError: curl 28: curl: (28) Operation timed out after 26748 milliseconds with 0 bytes received\n"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "name": "Periodic Labs",
+      "checked_at": "2026-12-21T05:01:14.493034+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 3 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "name": "Imbue",
+      "checked_at": "2026-12-21T05:01:14.600995+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 17 个链接；不等于全部全文免费"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "name": "Transluce",
+      "checked_at": "2026-12-21T05:01:15.322863+00:00",
+      "status": "readable",
+      "detail": "公开页面可读，提取 24 个链接；不等于全部全文免费"
+    }
+  ]
+}
