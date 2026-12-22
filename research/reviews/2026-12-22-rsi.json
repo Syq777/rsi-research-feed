@@ -1,0 +1,1683 @@
+{
+  "date": "2026-12-22",
+  "poll_sha256": "4a52f9488672632ea0031da60b2377593e2db04fae9dbc88b053702c2b7c0265",
+  "method": "全量动态入口标题初筛，另查五类 arXiv 近期列表、原作者文章、公开项目及提交。标题匹配包括导航、重复及旧记录，不计为精读。按论文编号、网址和事件复核重复。listing 为列表或页面初筛，abstract 为首版日期与摘要，full_text 为核对原文、实验表或项目修改记录，未独立复现实验。比较系统如何识别已失效的经验、撤下规则后怎样复测与回退，以及能否随模型和环境迁移。",
+  "title_screen_regex": "\\brsi\\b|self[- ]?(?:improv|evol|modif|edit|adapt)|harness|scaffold|feedback|transfer|revision|regression|workflow|agent(?:ic|s)?\\b|verifi(?:er|cation)|automat(?:ed|ing) research|tool.use|memory|experience|evol(?:v|ution)|skill|trajectory|reflection|递归|自我?(?:进化|改进)|智能体|自演化|反馈|回归|迁移|轨迹|反思|记忆|评测|benchmar[k]|self[- ]?(?:correct|repair)|replay|distill|adaptation|自优化|实验|评估|迭代|自主研究|continual|model.upgrade|meta.learning|改错|反例|长程|持续学习|generaliz|retain|forgetting|遗忘|复用|修正|retention|autoresearch|auto.research|ablation|experiment|hypotheses|research automation|exploration|科研|对照|消融|假设|rollback|negative transfer|agentic learning|policy drift|self-revision|纠错|回滚",
+  "arxiv_recent_lists": [
+    {
+      "url": "https://arxiv.org/list/cs.MA/recent?show=2000",
+      "records": 101,
+      "matches": 77
+    },
+    {
+      "url": "https://arxiv.org/list/cs.SE/recent?show=2000",
+      "records": 232,
+      "matches": 111
+    },
+    {
+      "url": "https://arxiv.org/list/cs.AI/recent?show=2000",
+      "records": 1572,
+      "matches": 613
+    },
+    {
+      "url": "https://arxiv.org/list/cs.CL/recent?show=2000",
+      "records": 692,
+      "matches": 218
+    },
+    {
+      "url": "https://arxiv.org/list/cs.LG/recent?show=2000",
+      "records": 1584,
+      "matches": 351
+    }
+  ],
+  "source_reviews": [
+    {
+      "source_id": "s-f7a436a39e71",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 172 条链接，标题匹配 6 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-ad5732584a03",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 67 条链接，标题匹配 14 条。由此入口归入比较 2 项。"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 59 条链接，标题匹配 8 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-e96e727970ad",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 1131 条链接，标题匹配 22 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 27 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-e90d6734a44f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 118 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 52 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 11 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-190b4feefbfa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 111 条链接，标题匹配 62 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-33ceb59c0853",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 242 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-5933e6517025",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-daf64c76e563",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 21 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7ed875f54272",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 1 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b26298387c40",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 39 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-06cb5867b294",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-e9aaa7b5e18f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 51 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-1b6229ca02e0",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 1486 条链接，标题匹配 154 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-ab2ba528fbe2",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 57 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-550749f2f032",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 490 条链接，标题匹配 55 条。由此入口归入比较 2 项。"
+    },
+    {
+      "source_id": "s-d8329decb32e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 465 条链接，标题匹配 41 条。由此入口归入比较 1 项。"
+    },
+    {
+      "source_id": "s-5a0dfd8f30f9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 64 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-f771d4f56ad4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 30 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-f6aa679babd7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 37 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d03e3ca2752c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 29 条链接，标题匹配 11 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b22de837fa43",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 56 条链接，标题匹配 19 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a9d95f65cf92",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 64 条链接，标题匹配 6 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-5b3723c52c73",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 29 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-cab059b2c56d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 26 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-afe1e125f3ba",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 24 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d9e1cadbab88",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 70 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-2207a7330a3d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 77 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-311cc97d144a",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-ef6b5e14751c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 278 条链接，标题匹配 32 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d3be19a673e5",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 22 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-cde363f9a897",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 17 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-4be93a3979d1",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 143 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-2eda91556133",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 163 条链接，标题匹配 11 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-86e00abd227a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 33 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 43 条链接，标题匹配 15 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-3ccc18a956ca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 473 条链接，标题匹配 86 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-e2bc2874ac4f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 10 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-dd2f6b8d4cf9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 12 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-354afe0e8a79",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 59 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-f180ba1e0e3e",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-e05f46769900",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 9 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b49b5e8d9733",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 9 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d0a9b3c9bf15",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 1 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-168d9005b12c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 19 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 18 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 16 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-aaa9f319c2db",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 12 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-dcfcaed725f8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 6 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-fb6754b7450f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 13 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a0cb29f6eb62",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 8 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 3 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-dbd3a3c9bf23",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 21 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-9e51f08fce44",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 113 条链接，标题匹配 32 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-9c0885bdb370",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 51 条链接，标题匹配 11 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 14 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 24 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 32 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 28 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 47 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 27 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 57 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-00debe4964dc",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 14 条链接，标题匹配 6 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 17 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 54 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-e072728811bd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 56 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-832d381eaaae",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 6 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-681b242d3bd4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 2 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7707bd122b25",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 6 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-609aff46b0fe",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 20 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-273015bf8390",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-f33a282a1420",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-b68e6d5c5760",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 6 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a8490bcca260",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-867297f7506f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 112 条链接，标题匹配 9 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-509faa7f213e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 81 条链接，标题匹配 6 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d554ca3fc8b9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 30 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-802e41b754b2",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-dafc05254991",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 70 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-3e861c9aa69d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 31 条链接，标题匹配 14 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b8a2c7ed1492",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-3df031d4934b",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 60 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-177851808a66",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-d02cc6446087",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 33 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-987c4c108091",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 13 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-4d4e9ba1cdb5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 68 条链接，标题匹配 7 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-bd5d270af6aa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 13 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-06dffcab1a70",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-140f23203b8d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 42 条链接，标题匹配 8 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-02cc831ea783",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 10 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-ea497e9bceb5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 19 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b65d50a29383",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 3 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7415557509fb",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 153 条链接，标题匹配 8 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d82a766e54b7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 5 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-12fc9b95b1aa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 48 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-8f91e6300772",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 83 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d34868c4eaec",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-444754767fa8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 15 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-69cd3c05e368",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-6d94b2f94e91",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 20 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-617cd37dbdae",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-b245e6dd56ff",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 5 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b3eec02ad0c7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 354 条链接，标题匹配 19 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-55feb116c6bd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 35 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-665de4e83343",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读补查公开访谈，直接讨论 RSI 的旧对谈已超窗口。"
+    },
+    {
+      "source_id": "s-744dec9d5016",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 16 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-6ff94f2496d5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 8 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-272e4f6b8663",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 8 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-3a2f3e9c1247",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 17 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-38f97247d22b",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-ee55121d3d3e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 11 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-24b6d5364626",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 20 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-8f4106bb8117",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 19 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-5831aa6a6e05",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 115 条链接，标题匹配 17 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a6067768775e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 10 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-248d550054b4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 68 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a2fdd037b6b6",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 69 条链接，标题匹配 9 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-ccc69641ceab",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 14 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-0ef381ab95ef",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 14 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-fa382fb9ee0a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 15 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7cd006253da2",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 33 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a6464e1ed6b9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 23 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 24 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-2e634843eaaa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 6 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 16 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-4adb6125d392",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 44 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-972a30f2fd9e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 60 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-02a89491acca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 10 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-fe0187725920",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 100 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-9609c6ed163f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 17 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-9bf4014ab413",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-56c5734bc746",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 36 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b029bfc231e6",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 43 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-933c9d84b5ff",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 1 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-cf709a60227b",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 78 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-f3dc86fbe8e9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 20 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-a1f487f91d46",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-5a8cbfa3b392",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 6 条链接，标题匹配 2 条。页面存在订阅提示，全文权限逐项判断。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-efa84fcedb52",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 32 条链接，标题匹配 4 条。由此入口归入比较 2 项。"
+    },
+    {
+      "source_id": "s-25f86381b889",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-79387586eda3",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-0072d33a29df",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 51 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-cb3eafa4e1d0",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 48 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b98ae424f5a9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 129 条链接，标题匹配 12 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-cd5dfc8cdc10",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 17 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-c52afc57280a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 26 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-78bc9cc5cebe",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 23 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-495540ddca51",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费"
+    },
+    {
+      "source_id": "s-2ff23cbcbf3f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 52 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-261f420bbfa9",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-62c2a329a22a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 67 条链接，标题匹配 7 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-eee13eca07bf",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 15 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-254f4055f59d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 45 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-8ec1c016a93e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 15 条链接，标题匹配 6 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-980942803d23",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 15 条链接，标题匹配 10 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-98737b0208e8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 22 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-8d9cd89f2458",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 41 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-2c5e040e2b68",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 59 条链接，标题匹配 10 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-9757073cb1a1",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 71 条链接，标题匹配 13 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d9d91ddaaf0e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 60 条链接，标题匹配 3 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-5a912a127782",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 50 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7a4ff89d4bb3",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 109 条链接，标题匹配 24 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-dbf67288790e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 74 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-ec09337b4f24",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 61 条链接，标题匹配 2 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-d8b5b41bf681",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 84 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-7d6f1a46e985",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 62 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a8fa271caf75",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 86 条链接，标题匹配 1 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-b5a44c85aa77",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 109 条链接，标题匹配 7 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-14191e0e7f5e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 64 条链接，标题匹配 4 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-6cd0ce857bda",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读另查机构公开网站，不能据此确认社交账号上全部更新。"
+    },
+    {
+      "source_id": "s-7d81328a5f42",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读另查机构公开网站，不能据此确认社交账号上全部更新。"
+    },
+    {
+      "source_id": "s-7521b344741a",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读另查机构公开网站，不能据此确认社交账号上全部更新。"
+    },
+    {
+      "source_id": "s-2d31489c5410",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读"
+    },
+    {
+      "source_id": "s-e86c6559775d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 49 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-4d2d026d3cca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 9 条链接，标题匹配 0 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-07229557604a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 49 条链接，标题匹配 5 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-9981a4cadf3c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 45 条链接，标题匹配 10 条。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-c86300435f63",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-890b807a1061",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-760d8fbfaebc",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-0a208deca226",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-38383beb0977",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "decision": "candidates",
+      "method": "listing_keyword_screen_and_public_list",
+      "note": "公开入口提取 399 条链接，标题匹配 156 条。 另查 https://arxiv.org/list/cs.AI/recent?show=2000 共 1572 条，题名及相邻元数据命中 613 条，含交叉列出。由此入口归入比较 9 项。"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "decision": "candidates",
+      "method": "listing_keyword_screen_and_public_list",
+      "note": "公开入口提取 422 条链接，标题匹配 93 条。 另查 https://arxiv.org/list/cs.LG/recent?show=2000 共 1584 条，题名及相邻元数据命中 351 条，含交叉列出。由此入口归入比较 2 项。"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen_and_public_list",
+      "note": "公开入口提取 161 条链接，标题匹配 55 条。 另查 https://arxiv.org/list/cs.CL/recent?show=2000 共 692 条，题名及相邻元数据命中 218 条，含交叉列出。由此入口归入比较 2 项。"
+    },
+    {
+      "source_id": "s-b4da21ddd392",
+      "decision": "unavailable",
+      "method": "manual_unconfigured",
+      "note": "无固定公开地址；需补充具体入口或人工线索"
+    },
+    {
+      "source_id": "s-d9cfe2b81d1e",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 26 条链接，标题匹配 14 条。另核对 Sakana 项目页，入口未见新增网址，AutoSim 已收录。由此入口归入比较 2 项。"
+    },
+    {
+      "source_id": "s-9dea7a1dbf43",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 73 条链接，标题匹配 12 条。另核公开仓库提交，最近一笔为 11 月 13 日，未见本期窗口内新实验。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-4b72e43e78bf",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 63 条链接，标题匹配 4 条。另核公开仓库提交，最近一笔为 11 月 4 日，未见本期窗口内新实验。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-98339732db9d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开入口提取 77 条链接，标题匹配 16 条。另核公开仓库提交，最近一笔为 11 月 5 日，未见本期窗口内新实验。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a509b1342753",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen_and_public_list",
+      "note": "公开入口提取 26 条链接，标题匹配 20 条。 另查 https://arxiv.org/list/cs.MA/recent?show=2000 共 101 条，题名及相邻元数据命中 77 条，含交叉列出。初筛未另列候选。"
+    },
+    {
+      "source_id": "s-a97bbaf008b8",
+      "decision": "candidates",
+      "method": "listing_keyword_screen_and_public_list",
+      "note": "公开入口提取 50 条链接，标题匹配 29 条。 另查 https://arxiv.org/list/cs.SE/recent?show=2000 共 232 条，题名及相邻元数据命中 111 条，含交叉列出。由此入口归入比较 4 项。"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "What I Took from Google’s Harness² for My Self-Improving AI Agent Setup",
+      "url": "https://blog.voina.org/harness2-ideas-self-improving-ai-agent-setup-evidence-lessons-probes/",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "作者每周让 Sonnet 阅读近两周有出处的纠错记录，提出至多两条常驻规则并配测试。Haiku 按行为标准判分，有改善且无回退才推荐，人批准后把规则和用例带入下一轮。首轮发现测试少加载了项目说明。样本很小，不能推出长期收益。",
+      "discovered_via": "web_search",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30014",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "学习型编辑器根据旧轨迹改执行程序，奖励同时看原任务与编辑器看不到的另一批任务。程序保留下来，策略再用新旧程序训练。论文图 4 记录分阶段波动，表 2 对照单边、顺序和交替训练。需要能更新模型权重，不能据此推断固定 API 模型会自行适应。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+      "url": "https://arxiv.org/abs/2612.30884",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "模型从新对话抽取事实，写入器区分补充、替换和冲突，并按事件时间约束替换。旧版本和指向现值的链接留给后续检索。两周线上 A/B 每组抽取 200 个回访账号，专家不知道分组，复核预标注的回复。分组后才抽回访样本，结果只描述这个群体，写入策略本身没有自我更新。",
+      "discovered_via": "s-1191d2e9306f",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Add 3-layer interactive transcript capture and fresh-session recall eval",
+      "url": "https://github.com/garrytan/g-harness-evals/commit/b20c1273dc33af57e3dbe0eff6817bbfd27490fc",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "项目维护者把用户更正写成可复现的对话样例，检查捕获、存储、检索、成规和下一次会话的模拟动作。显式替换关系决定哪些指令有效。新会话比较生效、缺失、已替代和管道实际生成的记忆。末端是确定性模拟，不是线上模型行为或长期学习成绩。",
+      "discovered_via": "github_search",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "六个团队讲述选模型与改默认设置的做法。Factory 在内部任务上比较质量和消耗并调整默认推理强度，Deloitte 还统计人工复核与修正时间。选择由团队完成，结果随任务而异，未检验自动改进器。",
+      "discovered_via": "web_search",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Patterns for building persistent agents",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "作者设计工作时记临时笔记、夜间由新会话合并的流程。智能体按日期和出处核实更正，冲突保留待查，目标文件写入确认后才删对应临时记录。示例没有对照立即写入和延迟写入的实际错误率。",
+      "discovered_via": "web_search",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "feat(experience): default P0/P1 switches on with opt-out and ablation metrics",
+      "url": "https://github.com/pittcat/s2t-memory/commit/1c393d43723d90ee57f171b35253dfc873ede132",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "项目将用户改字区分为可靠术语、撤回、改意图、改数字等类别，按学习规则筛选可持久化映射。维护者逐项开关上下文与学习机制，保存合成配对回放及验收报告。试验覆盖模拟修改次数，真实用户长期收益未验证。",
+      "discovered_via": "github_search",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+      "url": "https://arxiv.org/abs/2612.23635",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "研究者保持任务和技能文本一致，只换底层工作环境。在 25 对任务上比较无提示泄漏的条件探查与执行指导，修正序列化和预算记录问题后重测。保留下来的是可重放的正反用例，没有训练自动退役策略。主要假设未获支持。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "feat: canary retirement rules and toolkit-maintenance-v1 proposes one safe deletion",
+      "url": "https://github.com/jthorare/agentic-workflow/commit/164d3678e3c000f1f8ff3c3308be42ec8925278f",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "程序先检查引用、使用记录与测试覆盖，智能体每轮最多起草一处删除，负责人批准后小范围试跑。流程保留旧版本和回归样例，按符合条件的运行与纠正率决定采纳或恢复。核对的是实现和说明，没有真实删除成功率。",
+      "discovered_via": "github_search",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "模型升级后，怎样判断一个 Agent Skill 可以退役？",
+      "url": "https://vibekk.com/archives/agent-skill-retirement-after-model-upgrade-cn",
+      "reviewed_at": "2026-12-22",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "作者自拟月末结账案例，把当前技能去留与模型升级归因拆成两种对照。按选中行和总额验收，由人决定保留、删减或转移到查询器，给下一轮保留原版和开关。取的是作者独立设计的边界题，不复报上周选过的 Uber 数据，文中没有给出该业务的运行结果。",
+      "discovered_via": "web_search",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Learning Dynamics for Feedback-Aware Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.30693",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "研究每轮更新怎样改变下一轮监督材料，适合继续追问改进器如何分配预算。本期集中比较什么时候应撤下旧经验。",
+      "discovered_via": "s-ff10e47e85d5",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow",
+      "url": "https://arxiv.org/abs/2612.30126",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "共享设备上的排队与资源复用能减少耗时，未检验哪类经验值得保留。",
+      "discovered_via": "s-ff10e47e85d5",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "用脚本复现上下文压缩反复丢资料的循环，是执行器故障分析。本文没有给出按业务变化更新经验有效期的机制。",
+      "discovered_via": "s-a97bbaf008b8",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+      "url": "https://arxiv.org/abs/2612.30186",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "把隐含意图蒸馏进模型，未见相反证据出现后如何清退旧偏好的对照。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+      "url": "https://arxiv.org/abs/2612.30917",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "跨职业技能的审查责任与适用范围很重要，摘要侧重生态调查，缺少自动选择和回退的试验。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "环境配对对照很接近本期，SkillSkepticBench 更直接固定技能文本来检验是否该调用，并给出了复验失败的细节。",
+      "discovered_via": "s-a97bbaf008b8",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://arxiv.org/abs/2612.10994",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "由学习者能力指导出题，比较的是终端任务训练成效，离旧技能失效与替换机制稍远。",
+      "discovered_via": "s-ad5732584a03",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://arxiv.org/abs/2612.20556",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "检查执行框架的形式约束，重心是预防历史错误，未给出旧规则能否撤下的分组实测。",
+      "discovered_via": "s-ad5732584a03",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+      "url": "https://arxiv.org/abs/2612.29131",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "按工具使用短板调整合成训练数据，未比较当原有技能适用条件改变时应保留还是替换。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://arxiv.org/abs/2612.29005",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "侧重视觉检测器和分批工作流的演化，未单独验证先前规则随着环境改变是否失效。",
+      "discovered_via": "s-1191d2e9306f",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks",
+      "url": "https://arxiv.org/abs/2612.29579",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "硬件基准的验收程序也会出错，适合讨论怎样校准评测器，本次不从检查程序修复推断递归改进。",
+      "discovered_via": "s-a97bbaf008b8",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.30697",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "观察指令遵从性标记能否预测任务失误，更适合讨论怎样定位问题，未验证减少旧提示的效果。",
+      "discovered_via": "s-a97bbaf008b8",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+      "url": "https://arxiv.org/abs/2612.27692",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "任务特征驱动技能检索，贴近数据分析。和今天入选的反事实任务对相比，摘要没有单独呈现技能不该被调用时的结果。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+      "url": "https://arxiv.org/abs/2612.19209",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "有跨分布回退检查，留作比较怎样约束改进器的备选。今天优先给出同技能、不同条件的反向测试。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+      "url": "https://arxiv.org/abs/2612.20695",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "聚焦样本选择和训练成本，不能用少花令牌回答该不该撤掉一条规则。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.25122",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "实体环境里的练习和技能迁移值得继续查，本期选了可直接复用到文字工作流上的对照。",
+      "discovered_via": "s-4317c649bc1b",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Dec 21 Web-based agent collaboration with dots Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms. General",
+      "url": "https://developers.openai.com/blog/webmcp-with-dots",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "开发者文章介绍网站怎样与代理交换信息，列表没显示从失败到跨任务改进的反馈。",
+      "discovered_via": "s-550749f2f032",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Dec 11 Evaluating and tuning GPT-Live conversations with Audio Understanding How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents. Audio",
+      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "评估语音对话，与本期判断特定旧技能该退役的关系偏弱。",
+      "discovered_via": "s-550749f2f032",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "url": "https://www.qbitai.com/2026/12/518289.html",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "用户留存和端侧多智能体架构不是经验保留成效，没看到控制模型版本的去留对照。",
+      "discovered_via": "s-efa84fcedb52",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "url": "https://www.qbitai.com/2026/12/518286.html",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "二手新闻讨论长程目标偏移，不以异常行为直接论证系统自我改进。",
+      "discovered_via": "s-efa84fcedb52",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "AutoSim: Agents that write simulators from data An agentic system that writes numerical simulation programs as source code and refines them against data, providing an interpretable and automatic way to model data.",
+      "url": "https://pub.sakana.ai/autosim/",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "此前已收录模拟器发现实验，今天未见新的比较。",
+      "discovered_via": "s-d9cfe2b81d1e"
+    },
+    {
+      "title": "Automated Discovery of Faster Algorithms for Least Squares A framework that uses LLM-guided evolution to discover least-squares algorithms tailored to a family of problems, up to 2× faster than optimized baselines.",
+      "url": "https://pub.sakana.ai/auto-disco-ls/",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "为具体问题分布优化最小二乘算法，未提供本期所需的旧规则有效性对照。",
+      "discovered_via": "s-d9cfe2b81d1e"
+    },
+    {
+      "title": "Replay an agent evaluation",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement/readme",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "原作者示例区分丢失评分和任务没通过。只回放已有评分，本期选了会切换历史状态再查实际动作的评测实现。",
+      "discovered_via": "s-d8329decb32e",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "模型升级一代，脚手架该做一次减法审计",
+      "url": "https://boaoai.cn/news/2026-12-21-agent-harness-subtraction-audit/",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "给每条预设标引入日期和适用模型，区分可删项和必须保留的约束。有用的实践建议，与本期具体的月结边界实验重复，没有自家客户实测。",
+      "discovered_via": "web_search",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "refactor(s_self-evolution): drop bias buckets, rule-count maxes and dead config",
+      "url": "https://github.com/xg-gh-25/SwarmAI/commit/0329bdf0df3c1de3c05b8038d772b2f550f22a95",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "项目去掉了写在操作说明里的闲置天数门槛，改为检查代码是否已接管该要求。与本期试删对照接近，优先选了具有明确回退判断的实现。",
+      "discovered_via": "github_search",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Split reusable i-see-n review skill from code-review-page and ablate redundant prompts (#28)",
+      "url": "https://github.com/IceCodeNew/skills/commit/694fd9ad558cd4a2ff9158f2a3ba7e04d4b49c53",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "拆分代码审核技能并缩短文字，提交描述不足以证明去掉技能后真实任务质量不降。",
+      "discovered_via": "github_search",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "KCE-016: implement offline skill evolution, deterministic eval, and rollback",
+      "url": "https://github.com/norainc/BrainDock/commit/b769f4d39a2a69a1586ae51c7a7d88b6d9e8fdc4",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "离线演化与可回滚实现，今天优先展示回放对照和真实流量验收给出不同判断的情形。",
+      "discovered_via": "github_search",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "feat(server): skill-evolution candidate lifecycle (stage 3)",
+      "url": "https://github.com/slab1/mira/commit/99913631b6179413b62cba99988186924966a2d6",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "同项目先前已入选。本次提交只处理登记与批准，没有挂上实际加载流程，不据此推断新行为已生效。",
+      "discovered_via": "github_search",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "skill-vault v1: mechanism-level skill library with admission, routing, retirement, eval",
+      "url": "https://github.com/erick-hj010/skill-vault/commit/e31c24d117460cd9a665ddbb13c7eb3b09b7364b",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "准入与退役规则具备原型，命令测试通过还不足以判断退休前后真实任务的差别。",
+      "discovered_via": "github_search",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Self-Improving Memory: Meta-Optimization and Harness Distillation for Continual Learning Agents",
+      "url": "https://facebookresearch.github.io/RAM/blogs/self_improving_memory/",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "12 月 20 日有更新，但公开发布分支 11 月中旬已存在同题正文。本期不把页面更新时间当首发。",
+      "discovered_via": "web_search"
+    },
+    {
+      "title": "Building Persistent Agents",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "已有往期记录。本期查阅同一团队 19 日另文里处理冲突的具体例子。",
+      "discovered_via": "web_search",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Measuring Agent Skills: Run It With, Run It Without, Print the Noise",
+      "url": "https://aiengineeringfromscratch.com/blog/measuring-agent-skills",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "技能开关实验的二次整理，与近期读过的原始案例重复，优先可直接检验的文章。",
+      "discovered_via": "web_search",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Making AI Agent Skills Easier to Move to Other Environments: Organizing Dependencies Outside SKILL.md",
+      "url": "https://note.com/ebiguma/n/n555ed70c73bd?hl=en",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "依赖清单有利于技能迁移，仅从可安装性看不出迁移后是否还应调用。",
+      "discovered_via": "web_search",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Self-improving skills",
+      "url": "https://www.perplexity.ai/en-GB/hub/blog/self-improving-skills",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "核对原站英文版文末引用，首发 11 月 18 日，已超 30 天。",
+      "discovered_via": "web_search",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "AI researchers debate how close we are to recursive self-improvement",
+      "url": "https://www.dwarkesh.com/p/john-beren-charlie",
+      "reviewed_at": "2026-12-22",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "公开检索显示三个月前的访谈，仅作线索，不冒充新进展。",
+      "discovered_via": "web_search"
+    }
+  ]
+}

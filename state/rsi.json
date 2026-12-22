@@ -144,6 +144,30 @@
     "summary": "arXiv:2604.13828v2 Announce Type: replace Abstract: User simulators are essential for the scalable training and evaluation of interactive AI systems. However, existing approaches often rely on shallow user profiling, struggle to maintain persona consistency over long interactions, and are largely limited to English or single-domain settings. We present MUSE, a multi-domain Chinese user simulation…"
   },
   {
+    "title": "feat(experience): default P0/P1 switches on with opt-out and ablation metrics",
+    "url": "https://github.com/pittcat/s2t-memory/commit/1c393d43723d90ee57f171b35253dfc873ede132",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "pittcat · s2t-memory",
+    "source_id": "s2t-memory",
+    "summary": "s2t-memory 把术语纠正和临时改主意分开处理。改数字、改否定词、换个说法，都不能直接教给下一次听写。项目把学习规则、项目词库和会话提示分别做成开关，用合成样本回放，观察哪些改动减少了手改，哪些容易学错。"
+  },
+  {
+    "title": "Add 3-layer interactive transcript capture and fresh-session recall eval",
+    "url": "https://github.com/garrytan/g-harness-evals/commit/b20c1273dc33af57e3dbe0eff6817bbfd27490fc",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "Garry Tan · g-harness-evals",
+    "source_id": "g-harness-evals",
+    "summary": "g-harness-evals 顺着一条用户更正往下查，先看它有没有被记下来，再看新会话读到它后怎么做。作者给模拟部署任务准备了三组对照，分别对应旧要求仍生效、没有这条要求、后来又改了要求。末端用固定程序模拟，没测真人使用时的表现。"
+  },
+  {
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "date": "2026-12-19T00:00:00Z",
+    "source": "LangChain · Nathan Drezner",
+    "source_id": "langchain",
+    "summary": "LangChain 的示例让助手白天随手记，夜间另开会话整理。能从日期和出处确认的更正才写进长期记忆。判断不了的留在原处。即使整理完，也只删已经写入成功的那几条，免得抹掉别的会话刚记下的内容。"
+  },
+  {
     "title": "Ben Holmes on getting serious about evals",
     "url": "https://news.sulat.com/2026/12/19/warp-agent-evals/",
     "date": "2026-12-19T00:00:00Z",
@@ -352,6 +376,22 @@
     "summary": "在一组合成题中，程序要从输入输出倒推出一串操作。先试训练题里常见的操作，解题率从 25% 升到 30.42%。原版只要把搜索预算放宽到约两倍，就达到 40.83%。这组题也用来选方案，成绩还得在新题上复验。"
   },
   {
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "url": "https://arxiv.org/abs/2612.30884",
+    "date": "2026-12-18T00:00:00Z",
+    "source": "arXiv",
+    "source_id": "arxiv-cl",
+    "summary": "广告主说起旧账号时，客服还得靠它找到当年的广告。团队让写入程序区分“又开了一个”和“已经换成另一个”。换号后旧记录仍可查，并指向新账号。两周 A/B 测试中，抽查的回访客户回复里，把旧信息当现状的比例从 11.4% 降到 2.3%。"
+  },
+  {
+    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.30014",
+    "date": "2026-12-18T00:00:00Z",
+    "source": "arXiv",
+    "source_id": "arxiv-ai",
+    "summary": "DuetHarness 让编辑器改流程，再让模型用新旧流程一起训练。在 WebShop 验证集上，十次改流程有八次成功率下降，十次训练模型有九次回升。最后的测试中，交替更新成功率为 46%，先改完流程再训练模型为 40%。"
+  },
+  {
     "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
     "url": "https://arxiv.org/abs/2612.26858",
     "date": "2026-12-17T05:00:00Z",
@@ -510,6 +550,22 @@
     "source": "Software Wrighter · 实验 28",
     "source_id": "software-wrighter",
     "summary": "小模型写错函数后，读编译报错和测试结果，给自己留一句提醒。攒下八条后，作者拿 12 道新题各跑两遍。带着提醒，第一次就过的从 3 道变成 4 道。每题都给三次机会，两组通过的却是同样的 4 道，带提醒的那组还多用了五千多个输入 token。"
+  },
+  {
+    "title": "feat: canary retirement rules and toolkit-maintenance-v1 proposes one safe deletion",
+    "url": "https://github.com/jthorare/agentic-workflow/commit/164d3678e3c000f1f8ff3c3308be42ec8925278f",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "jthorare · agentic-workflow",
+    "source_id": "agentic-workflow",
+    "summary": "这个开源项目让智能体每次只提议删一项。负责人同意试用后，凑够 30 次相关运行才比较纠正率，变差就退回旧版。过了 30 天还没凑够，或者没有旧版可比，就交给人判断。这是代码里的规定，作者没报告线上效果。"
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "Anthropic · Sara Mote",
+    "source_id": "anthropic-eval-teams",
+    "summary": "Factory 过去默认用高推理强度。团队报告，新版 Opus 5.5 用中档就能达到旧版 Opus 5 高档的质量，输出令牌少了 20% 至 25%。德勤还会把人花在复核和返工上的时间算进去。"
   },
   {
     "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
@@ -1064,6 +1120,14 @@
     "summary": "五套科研智能体自己挑结果上报，报告中有 18% 至 66% 的结论是错的。研究者让它们先登记候选，再用探索时没见过的数据统一复核，错误占比降到 1.3% 以内。代价是其中四套系统报出的真发现也少了。"
   },
   {
+    "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+    "url": "https://arxiv.org/abs/2612.23635",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "arXiv",
+    "source_id": "arxiv-ai",
+    "summary": "SkillSkepticBench 把任务说明和技能原文都固定住，只换掉决定方法是否适用的条件。研究者拿其中 25 对任务复测，没能确认先探查条件比只提供执行指导更好。修正实验程序后，早先看到的两种办法叠加的优势也没重现。"
+  },
+  {
     "title": "Preserving human understanding in the age of superintelligence",
     "url": "https://openai.com/index/preserving-human-understanding",
     "date": "2026-12-14T12:00:00Z",
@@ -1206,6 +1270,14 @@
     "source": "Anthropic · Claude Code 文档",
     "source_id": "claude-code",
     "summary": "Claude Code 的 /eval-builder 从仓库里找出引入缺陷的代码改动，再配上相似的正常改动。官方文档建议先固定模型、原样跑两次，再加一条评审规则。出过错的样本达到 20 个后，工具会保留约三分之一，只展示这部分的总分。"
+  },
+  {
+    "title": "What I Took from Google’s Harness² for My Self-Improving AI Agent Setup",
+    "url": "https://blog.voina.org/harness2-ideas-self-improving-ai-agent-setup-evidence-lessons-probes/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "George Valentin Voina",
+    "source_id": "voina",
+    "summary": "Voina 用五道旧题检查助手能否遵守约定。助手在账单确认这题上越了界。作者追查发现，测试没带上项目里已有的说明。补回文件，五题全过。作者另测了一条新提醒，也没看到得分变化。"
   },
   {
     "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
@@ -2998,6 +3070,14 @@
     "source": "Bessemer Venture Partners · Ora",
     "source_id": "bessemer",
     "summary": "Bessemer 介绍其投资的 Ora：识别智能体的访问意图，提供适合搜索或交易的交互入口，并记录任务在哪一步失败。文章勾勒网站基础设施的新方向；效率数字来自投资方介绍，没有独立验证。"
+  },
+  {
+    "title": "模型升级后，怎样判断一个 Agent Skill 可以退役？",
+    "url": "https://vibekk.com/archives/agent-skill-retirement-after-model-upgrade-cn",
+    "date": "2026-12-02T00:00:00Z",
+    "source": "KK Blog",
+    "source_id": "vibekk",
+    "summary": "KK 设了一道题。月底 18 点结账，17 点 59 分那笔归本月，18 点整那笔归下月。关掉技能再跑，逐行核对选中了哪些记录。如果还想知道是不是模型升级带来的变化，就把新旧模型各开关一次技能，用同一把尺子打分。"
   },
   {
     "title": "Momentic builds software tests that adapt as products change",
