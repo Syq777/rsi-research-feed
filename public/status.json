@@ -3,19 +3,19 @@
     "id": "arxiv-ai",
     "name": "arXiv · cs.AI",
     "status": "ok",
-    "detail": "匹配 16 条，过滤 383 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-lg",
     "name": "arXiv · cs.LG",
     "status": "ok",
-    "detail": "匹配 7 条，过滤 415 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-cl",
     "name": "arXiv · cs.CL",
     "status": "ok",
-    "detail": "匹配 4 条，过滤 157 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "sakana",
@@ -39,18 +39,18 @@
     "id": "openai-news",
     "name": "OpenAI News",
     "status": "ok",
-    "detail": "匹配 8 条，过滤 1478 条，无效 0 条"
+    "detail": "匹配 8 条，过滤 1479 条，无效 0 条"
   },
   {
     "id": "arxiv-ma",
     "name": "arXiv · cs.MA",
     "status": "ok",
-    "detail": "匹配 2 条，过滤 24 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-se",
     "name": "arXiv · cs.SE",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 50 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   }
 ]
