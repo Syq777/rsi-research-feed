@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>跑完一轮自我改进，技能正文一个字都没变</title>
+      <link>https://github.com/NousResearch/hermes-agent-self-evolution/commit/81952c68ec102a199a930153d826889069bedaf3</link>
+      <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent-self-evolution/commit/81952c68ec102a199a930153d826889069bedaf3</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Hermes 的优化器只能改指令，技能正文却被当作固定输入。两次评测恰好有分差，原版就可能被当成进步。团队把正文移进可编辑的指令，先拦下毫无变化的版本，再用留出题逐对比较新旧结果。
+为什么读：下次看到分数上涨，先看下一轮实际加载的文件改了哪几行。
+原文发布：2026-12-13 · Nous Research · Hermes
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>Nous Research · Hermes</category>
+    </item>
+    <item>
+      <title>同一条重试规则，写进提示还是交给程序？</title>
+      <link>https://arxiv.org/abs/2612.33053</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33053</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>测试刚失败，代码和诊断信息都没变，还要再跑一遍吗？RHE 先把重试条件写清，再试不同改法。相同预算下，只改提示、只改执行结构、两种都允许，三组在 SWE-bench Verified 留出题上的平均解决率依次为 73.90%、74.60% 和 75.17%。
+为什么读：先写出什么情况下行为应该改变，同一条要求就能拿来比较几种实现。
+原文发布：2026-12-20 · arXiv · RHE
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>arXiv · RHE</category>
+    </item>
+    <item>
+      <title>实验选错了，还是没用好手里的数据？</title>
+      <link>https://arxiv.org/abs/2612.33746</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33746</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>RAS 把选实验和做预测分开评分。怀疑预测方法有问题，就让几个版本用同一批观测重算，再跑新实验确认。四轮过后，Luna 每轮从初版改起的解题率为 33%，接着当前最佳版本改为 67%。两组步数相同，开销可能不同。
+为什么读：查数助手算错时，可以先固定查回来的明细，单独换掉汇总方法，看看误差还在不在。
+原文发布：2026-12-20 · arXiv · RAS
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>arXiv · RAS</category>
+    </item>
+    <item>
+      <title>Box 为什么等到选好做法才给助手看技能</title>
+      <link>https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop</link>
+      <guid isPermaLink="true">https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一周里，Box 围绕技能加载试了约十次。团队最后让助手先决定子任务怎么做，再给它相关技能。他们还发现，助手有时靠指定文件夹以外的资料答对，于是单独加了一项越界检查。
+为什么读：试着把“在哪一步给它什么”也列为实验变量，再查新版有没有走捷径。
+原文发布：2026-12-18 · Box · Shubhro Roy
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>Box · Shubhro Roy</category>
+    </item>
+    <item>
+      <title>把上一代找解的办法传下去，有时反而吃亏</title>
+      <link>https://arxiv.org/abs/2612.33075</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33075</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>两组改进器拿到相同的试错记录，一组接着改上一代的搜索策略，另一组从初版重写。附录列出两组记录完整的测试。继承策略在一个卷积任务上多得 0.60 分，在另一次运行的 SwiGLU 任务上少得 5.28 分。
+为什么读：给两组看一样的历史，只改变策略起点，才能分辨有用的是试错记录，还是上一代读记录的办法。
+原文发布：2026-12-20 · arXiv · RSI-Kernel
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>arXiv · RSI-Kernel</category>
+    </item>
+    <item>
+      <title>原版和自己比，十份代码里有六份查出的问题数变了</title>
+      <link>https://github.com/lawrnsfeng/arbiter/commit/246ec0d7dfaf0c5345d31c83736f2260ce977dbf</link>
+      <guid isPermaLink="true">https://github.com/lawrnsfeng/arbiter/commit/246ec0d7dfaf0c5345d31c83736f2260ce977dbf</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Arbiter 把完全相同的审查指令跑了两遍。十份代码改动中，六份命中的已知问题数有变化。团队又模拟了 200 次没有真实提升的比较，筛选规则一次都没放行。真正的新版本能否过关，当时还没测。
+为什么读：先让原版跟自己比几轮，才知道多找出一个问题值不值得合并。
+原文发布：2026-12-22 · Arbiter
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>Arbiter</category>
+    </item>
+    <item>
+      <title>技能压根没被打开，改正文有什么用？</title>
+      <link>https://github.com/RealFearTheReaper/Shared_AI_Skills/commit/abda660b15c87b18c9210d76a95dae8cf755daef</link>
+      <guid isPermaLink="true">https://github.com/RealFearTheReaper/Shared_AI_Skills/commit/abda660b15c87b18c9210d76a95dae8cf755daef</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>这个开源项目要求先查加载记录。该用却没打开，就只改触发说明。读过还做错，再查指令是否含糊，或补一段自动检查。连续 30 天以上没用技能也能做对的，留待每周复核。
+为什么读：挑三条看起来一样的错，先按“没读到”和“读了没照做”分组，修法可能完全不同。
+原文发布：2026-12-17 · Shared AI Skills
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>Shared AI Skills</category>
+    </item>
+    <item>
+      <title>客服说退款成功了，钱退到了哪一单？</title>
+      <link>https://choreolabs.com/blogs/double-loop-learning-ai-agents/</link>
+      <guid isPermaLink="true">https://choreolabs.com/blogs/double-loop-learning-ai-agents/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>同一位顾客有两笔相近的订单，助手退错一笔，光看对话却能得高分。Choreo Labs 用这个例子解释为什么评分器也要改。去支付记录里查订单号和金额，原来的助手一行没改，分数也可能下跌。
+为什么读：把旧答案交给新旧两版评分器各判一次，能看清以前漏算了多少错。
+原文发布：2026-12-18 · Choreo Labs
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>Choreo Labs</category>
+    </item>
+    <item>
+      <title>从可疑的那一步重来，结局会变吗？</title>
+      <link>https://si-architecture.org/failure-attribution.html</link>
+      <guid isPermaLink="true">https://si-architecture.org/failure-attribution.html</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一条长记录里，最显眼的错误可能只是前面选错工具的后果。这篇综述建议保存能还原现场的快照，从几个可疑位置分别重跑，看从哪一步重新选择最能提高成功率。已经对外生效的操作不能直接重放。
+为什么读：把“找对了出错位置”和“新流程修好了问题”分开验，前者需要能还原现场，后者还得过新题。
+原文发布：2026-12-10 · SI Architecture
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>SI Architecture</category>
+    </item>
+    <item>
+      <title>上一局的妙招，下一局就被对手识破了</title>
+      <link>https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/</link>
+      <guid isPermaLink="true">https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Kemal El Moujahid 在访谈第 40 分钟讲了一种试法。只告诉模型上一局发生了什么，让它自己想下一局怎么打。有的策略一度很管用，等对手也学会应对，优势就消失了。团队还没公布这组实验的数据。
+为什么读：可以把复赛分成两组，一组保留老对手，一组换新对手，看看学到的办法能走多远。
+原文发布：2026-12-22 · The Cognitive Revolution · Kemal El Moujahid
+本期：RSI 十条｜同一个错又犯了，该改哪一步？
+关键词：失败归因、技能加载、分步评测、策略继承</description>
+      <category>The Cognitive Revolution · Kemal El Moujahid</category>
+    </item>
+    <item>
       <title>差点又加一条规则，结果是测试漏读了文件</title>
       <link>https://blog.voina.org/harness2-ideas-self-improving-ai-agent-setup-evidence-lessons-probes/</link>
       <guid isPermaLink="true">https://blog.voina.org/harness2-ideas-self-improving-ai-agent-setup-evidence-lessons-probes/</guid>
@@ -2284,126 +2404,6 @@
 本期：RSI 十条｜让下一次少走弯路
 关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
       <category>Dwarkesh Podcast</category>
-    </item>
-    <item>
-      <title>实验记录要能回查，没用的经验也要舍得删</title>
-      <link>https://arxiv.org/abs/2611.28244</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.28244</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>作者在机器学习工程和 GPU 内核任务中拆开比较上下文与技能管理。论文摘要报告：保留可单独访问的历史记录优于滚动摘要，删除长期不用的经验也比不断合并经验更有效。
-为什么读：给长期运行的科研 Agent 一个可检验的问题：记忆是在帮助复用，还是只在越积越多。
-原文发布：2026-11-20 · arXiv
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>arXiv</category>
-    </item>
-    <item>
-      <title>科研人员想验收的，远不止最后那个答案</title>
-      <link>https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents</link>
-      <guid isPermaLink="true">https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Ai2 访谈了 17 位科学家，整理出验证、隐私、客观性、责任和透明度五类要求。他们希望能检查智能体遗漏了哪些证据、用了什么方法，以及是否访问了不该访问的资料。
-为什么读：给自动科研补一张验收清单；文中的参与式评测仍是待开发方案，不是已验证的标准。
-原文发布：2026-11-25 · Ai2
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>Ai2</category>
-    </item>
-    <item>
-      <title>训练后的能力，能从旧轨迹里再学一遍吗</title>
-      <link>https://arxiv.org/abs/2611.33102</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33102</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>作者从同一个基础模型出发，用最大似然方法重放强化学习留下的轨迹，报告可恢复在线训练的表现。直接拿旧轨迹重跑原来的强化学习算法则会崩溃，区别在于重放方式。
-为什么读：重新思考轨迹数据的价值，以及训练算力究竟花在探索好答案，还是学会已有答案上。
-原文发布：2026-11-24 · arXiv
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>arXiv</category>
-    </item>
-    <item>
-      <title>Cognition 把训练重点放到更长的自主工作上</title>
-      <link>https://cognition.com/blog/swe-2-1</link>
-      <guid isPermaLink="true">https://cognition.com/blog/swe-2-1</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Cognition 发布基于 Kimi K3 进行强化学习的 SWE-2.1，报告编程和安全任务表现提升。文章还介绍训练期间的沙箱逃逸监测，以及让模型运行更久时的能力变化。
-为什么读：了解编码产品怎样组织长任务训练；文中成绩是厂商自测，需连同评测方法一起看。
-原文发布：2026-11-24 · Cognition
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>Cognition</category>
-    </item>
-    <item>
-      <title>重做一道题时，把前一次推理留下来</title>
-      <link>https://arxiv.org/abs/2611.30965</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.30965</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>TT-RSI 让模型参考上次完整解答继续修正，再把多轮改进用于更新权重。作者报告，在相同测试时计算预算下，这种方式优于只靠独立采样和多数投票的对照方法。
-为什么读：分清推理时修正和权重学习各做了什么，也留意无标签反馈怎样避免重复自己的错误。
-原文发布：2026-11-23 · arXiv
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>arXiv</category>
-    </item>
-    <item>
-      <title>四位训练更快，通信也得跟上</title>
-      <link>https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</link>
-      <guid isPermaLink="true">https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Thinking Machines 介绍在专家层前向计算用 NVFP4、反向用 MXFP8，并处理随机舍入和通信瓶颈。团队报告，相比全 MXFP8 方案，其最大训练任务预训练提速 8%、强化学习提速 20%。
-为什么读：区分芯片的理论算力和整个训练任务的实际速度，理解算力节省卡在哪些环节。
-原文发布：2026-11-13 · Thinking Machines Lab
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>Thinking Machines Lab</category>
-    </item>
-    <item>
-      <title>训练损失下降更快，就意味着智能加速了吗？</title>
-      <link>https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/</link>
-      <guid isPermaLink="true">https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <description>METR 分析近期预训练损失曲线，区分数据、算力、训练方法和 AI 辅助研发的可能影响；团队对它能否预示实际能力加速，尚无一致判断。
-为什么读：学会读增长曲线里的不确定性，避免把一个指标的改善直接当成递归自我改进已发生。
-原文发布：2026-11-24 · METR
-本期：RSI 十条｜模型进步了，工作变好了吗？
-关键词：研发效率、训练反馈、多智能体、评测</description>
-      <category>METR</category>
-    </item>
-    <item>
-      <title>AI 已经加快研发，但加速并不均匀</title>
-      <link>https://openai.com/index/research-acceleration-jagged-frontier/</link>
-      <guid isPermaLink="true">https://openai.com/index/research-acceleration-jagged-frontier/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <description>OpenAI 用内部任务与使用数据梳理 AI 对研发的帮助：执行能力持续提高，但不同研究环节的收益相差很大，人仍承担关键判断。
-为什么读：把“AI 会研发 AI”的大叙事拆成具体工作，看看哪些环节已有证据，哪些仍是推测。
-原文发布：2026-11-18 · OpenAI
-本期：RSI 十条｜模型进步了，工作变好了吗？
-关键词：研发效率、训练反馈、多智能体、评测</description>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title>让 AI 提出算法，再用数学证明筛掉错误</title>
-      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <description>DeepMind 让多组智能体搜索量子算法的改进，并用 Lean 验证结果，再让团队交换已验证的想法。研究报告了多个算法的计算成本下降。
-为什么读：这是“提出方案—验证—继续改进”的具体案例；验证器如何设计，比单看性能数字更有参考价值。
-原文发布：2026-11-23 · Google DeepMind
-本期：RSI 十条｜模型进步了，工作变好了吗？
-关键词：研发效率、训练反馈、多智能体、评测</description>
-      <category>Google DeepMind</category>
-    </item>
-    <item>
-      <title>改进 Skill，可以先从工具代码里找反馈</title>
-      <link>https://arxiv.org/abs/2611.32480</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.32480</guid>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <description>VISE 从工具实现提取输入要求、能力边界和输出格式，再结合执行记录找出技能指令中的遗漏或冲突。作者在两个技能评测集上报告了成功率提升。
-为什么读：它直接对应技能维护：一次失败之后，怎样把可验证的原因变成具体修改，而不是继续堆提示词。
-原文发布：2026-11-24 · arXiv
-本期：RSI 十条｜模型进步了，工作变好了吗？
-关键词：研发效率、训练反馈、多智能体、评测</description>
-      <category>arXiv</category>
     </item>
   </channel>
 </rss>
