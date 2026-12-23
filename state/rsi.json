@@ -1,5 +1,45 @@
 [
   {
+    "title": "Isothermal Policy Gradients: Eliminating Cross-Task Mode-Sharpening Collapse in Continual LLM Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.34288",
+    "date": "2026-12-23T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.34288v1 Announce Type: new Abstract: Sequential reinforcement learning with verifiable rewards (RLVR) can cause large language models to forget earlier tasks and lose exploration capacity on unseen domains. Across four models from the Qwen2.5 and Llama-3.2 families (1.5B to 7B parameters), we find that fixed-prefix token-level entropy gradients align across arithmetic search, grade-sch…"
+  },
+  {
+    "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
+    "url": "https://arxiv.org/abs/2612.34105",
+    "date": "2026-12-23T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.34105v1 Announce Type: cross Abstract: Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training data, and a four- to eight-hour active-work b…"
+  },
+  {
+    "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents",
+    "url": "https://arxiv.org/abs/2612.32082",
+    "date": "2026-12-23T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.32082v1 Announce Type: new Abstract: Agent self-evolution has garnered increasing attention, where LLM agents improve their policies by extracting and internalizing reusable skills from their own interactions. However, we find that current methods can exhibit \\emph{evolutionary stagnation}, where policy improvement gradually diminishes over successive evolution rounds as skill-extracti…"
+  },
+  {
+    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "url": "https://arxiv.org/abs/2612.25794",
+    "date": "2026-12-23T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.25794v2 Announce Type: replace Abstract: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering choi…"
+  },
+  {
+    "title": "RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization",
+    "url": "https://arxiv.org/abs/2612.01483",
+    "date": "2026-12-23T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.01483v3 Announce Type: replace Abstract: Distribution Matching Distillation (DMD) compresses multi-step diffusion models into deterministic few-step generators, yet optimizing black-box rewards remains challenging: scalar evaluations of final samples do not specify the target distribution or marginal velocity field required by DMD. We propose RISE-DMD (Reward-Improved Self-Evolving Dis…"
+  },
+  {
     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
     "date": "2026-12-22T08:00:00Z",
@@ -70,22 +110,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.34776v1 Announce Type: cross Abstract: End-to-end driving models rely heavily on large datasets but make limited use of their own planning experience. Can they continue to improve without collecting new driving data? AutoRSI is a framework for recursive selfimprovement in end-to-end autonomous driving. Its Future Motion Encoder (FME) maps current observations to a representation of fut…"
-  },
-  {
-    "title": "Isothermal Policy Gradients: Eliminating Cross-Task Mode-Sharpening Collapse in Continual LLM Self-Improvement",
-    "url": "https://arxiv.org/abs/2612.34288",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.34288v1 Announce Type: new Abstract: Sequential reinforcement learning with verifiable rewards (RLVR) can cause large language models to forget earlier tasks and lose exploration capacity on unseen domains. Across four models from the Qwen2.5 and Llama-3.2 families (1.5B to 7B parameters), we find that fixed-prefix token-level entropy gradients align across arithmetic search, grade-sch…"
-  },
-  {
-    "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
-    "url": "https://arxiv.org/abs/2612.34105",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.34105v1 Announce Type: cross Abstract: Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training data, and a four- to eight-hour active-work b…"
   },
   {
     "title": "MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning",
@@ -232,14 +256,6 @@
     "summary": "arXiv:2612.32086v1 Announce Type: new Abstract: Large language model (LLM) multi-agent simulations enable computational study of emergent norms, division of labor, and spontaneous order, yet existing sandboxes stall over long horizons due to reactive loops, confounded memories, and text-only evaluation. We introduce OrdersLab, a multi-generational social evolution framework inside an institutiona…"
   },
   {
-    "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents",
-    "url": "https://arxiv.org/abs/2612.32082",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.32082v1 Announce Type: new Abstract: Agent self-evolution has garnered increasing attention, where LLM agents improve their policies by extracting and internalizing reusable skills from their own interactions. However, we find that current methods can exhibit \\emph{evolutionary stagnation}, where policy improvement gradually diminishes over successive evolution rounds as skill-extracti…"
-  },
-  {
     "title": "WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR",
     "url": "https://arxiv.org/abs/2612.32032",
     "date": "2026-12-22T05:00:00Z",
@@ -288,14 +304,6 @@
     "summary": "arXiv:2612.31572v1 Announce Type: new Abstract: AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is trustworthy only under a hidden premise, namely that the baselines received the same search effort as the method. The loop makes this premise fragile. It…"
   },
   {
-    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
-    "url": "https://arxiv.org/abs/2612.25794",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.25794v2 Announce Type: replace Abstract: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering choi…"
-  },
-  {
     "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
     "url": "https://arxiv.org/abs/2612.20375",
     "date": "2026-12-22T05:00:00Z",
@@ -326,14 +334,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.02337v3 Announce Type: replace Abstract: AI developers increasingly market frontier systems on research, self-improvement, and scientific discovery, yet almost no benchmark awards credit for an answer nobody held before the run started. To measure this discovery-measurement gap, we apply Benchmarks' First Exam (BFE 1.1) -- a 13-level scale (L0-L12) across four structural bands organize…"
-  },
-  {
-    "title": "RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization",
-    "url": "https://arxiv.org/abs/2612.01483",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.01483v3 Announce Type: replace Abstract: Distribution Matching Distillation (DMD) compresses multi-step diffusion models into deterministic few-step generators, yet optimizing black-box rewards remains challenging: scalar evaluations of final samples do not specify the target distribution or marginal velocity field required by DMD. We propose RISE-DMD (Reward-Improved Self-Evolving Dis…"
   },
   {
     "title": "CytoCoScientist: Double-Loop RSI by Evolving and Auditing Autonomous Biological Research",

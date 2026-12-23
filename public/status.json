@@ -3,7 +3,7 @@
     "id": "arxiv-ai",
     "name": "arXiv · cs.AI",
     "status": "ok",
-    "detail": "匹配 45 条，过滤 865 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-lg",
@@ -15,7 +15,7 @@
     "id": "arxiv-cl",
     "name": "arXiv · cs.CL",
     "status": "ok",
-    "detail": "匹配 13 条，过滤 406 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "sakana",
@@ -45,12 +45,12 @@
     "id": "arxiv-ma",
     "name": "arXiv · cs.MA",
     "status": "ok",
-    "detail": "匹配 3 条，过滤 60 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-se",
     "name": "arXiv · cs.SE",
     "status": "ok",
-    "detail": "匹配 4 条，过滤 136 条，无效 0 条"
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   }
 ]
