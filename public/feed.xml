@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>从 64% 升到 87%，为什么银行助手没过关？</title>
+      <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
+      <guid isPermaLink="true">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Google 用虚构银行的信用卡争议做实验。AlphaEvolve 改了助手的工作流程，先在同一批案例上胜出，又赢了一批新案例。最后测 100 个封存案例，成绩比原版高了 23 个百分点。可在 30 个需要转交的案例中，新版漏了一个，超过预设上限，团队否决了这次改动。
+为什么读：选新版之前，先写下哪些错不能用其他题多答对几次来抵消。
+原文发布：2026-12-18 · Google Developers Blog
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>Google Developers Blog</category>
+    </item>
+    <item>
+      <title>拿错分的工单改流程，隐藏工单有否决权</title>
+      <link>https://github.com/davidtaylor462/ratchet/blob/c3582293421aa7597d1d64be7b00d6c4f93daeb3/README.md</link>
+      <guid isPermaLink="true">https://github.com/davidtaylor462/ratchet/blob/c3582293421aa7597d1d64be7b00d6c4f93daeb3/README.md</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Ratchet 把分错的工单变成测试，让优化器另写一版分派流程。每题新旧各跑三次，做对过的不能改错，隐藏题上的表现也不能变差。效果持平时，成本或耗时至少降一成才有机会通过。最后由人确认切换。
+为什么读：适合借用的是验收规则。隐藏工单参与了每次选版，想估计上线效果，还得留一批新工单。
+原文发布：2026-12-23 · Ratchet
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>Ratchet</category>
+    </item>
+    <item>
+      <title>另一种做法，每轮都打分，却不许拿这个分选版本</title>
+      <link>https://github.com/wwlib/aflt/blob/cabdaf10c7eaeef55678248801b6efff06eb73f9/docs/how-to/holdout-evaluation.md</link>
+      <guid isPermaLink="true">https://github.com/wwlib/aflt/blob/cabdaf10c7eaeef55678248801b6efff06eb73f9/docs/how-to/holdout-evaluation.md</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>aflt 把题分成三份。改进器能读训练案例，开发集决定保留还是回退。第三份的答案单独保存，每轮报分，分数再差也不会自动触发返工。文档还提醒，一旦题目混进改进记录，就该换题。
+为什么读：把两条分数曲线画在一起。开发分一直涨、封存分不动时，先查流程学会了什么。
+原文发布：2026-12-18 · aflt · AgentFleet
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>aflt · AgentFleet</category>
+    </item>
+    <item>
+      <title>八个改法挑一个，让另一半题来复核</title>
+      <link>https://arxiv.org/abs/2612.35155</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.35155</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>每轮让代码助手提出八个改法，把 64 道验证题分成两半，各自挑出第一名，再交换试卷复核。在 HumanEval+ 上用 Claude Sonnet 4 跑 15 轮，直接按总分选优的版本平均做对 79% 的留出题，交叉复核的共识方案为 87.08%。
+为什么读：题量紧张时可以让两半题互相复核，最后另留一批题检验这套选法本身。
+原文发布：2026-12-21 · arXiv · The Winner’s Curse
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>arXiv · The Winner’s Curse</category>
+    </item>
+    <item>
+      <title>助手自己提了条好规矩，却被测试淘汰了</title>
+      <link>https://arxiv.org/abs/2612.36177</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36177</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究者故意让一半编程题里有一条可见测试和需求冲突。助手提出“别为某个测试写特例”，照错题打分的流程却常把这条规矩筛掉。改用正确的隐藏测试选版后，Luna 在独立审计题上的违规率低了 24.3 个百分点，其他模型没稳定复现。
+为什么读：用同一批正确答案再比一次，才能分清收益来自保密，还是来自纠正了判分标准。
+原文发布：2026-12-22 · arXiv · Rewriting Their Own Rules
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>arXiv · Rewriting Their Own Rules</category>
+    </item>
+    <item>
+      <title>做了十二小时实验，最后交哪一次？</title>
+      <link>https://www.autoresearch-bench.com/</link>
+      <guid isPermaLink="true">https://www.autoresearch-bench.com/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Autoresearch Bench 让智能体在 12 小时里反复做实验。每次提交都在干净环境里评分，公开分立即返回。多数任务最后取公开分最高的那一次，再看它在隐藏数据上的成绩。智能体得自己把最好的结果挑出来。
+为什么读：复盘自动科研时，保留每次提交的编号。事后用隐藏分倒选冠军，会高估系统挑结果的本事。
+原文发布：2026-12-15 · Emulated · Autoresearch Bench
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>Emulated · Autoresearch Bench</category>
+    </item>
+    <item>
+      <title>即使看不见答案，“这版通过了”也是一条提示</title>
+      <link>https://naditu.com/blog/building-ai-evals-and-hill-climbing-claude-code-without-overfitting</link>
+      <guid isPermaLink="true">https://naditu.com/blog/building-ai-evals-and-hill-climbing-claude-code-without-overfitting</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Naditu 指出，改进器哪怕看不到测试记录，只要每轮都知道改动有没有留下，就能逐渐适应这批题。作者建议把反复拿来选版的题叫作验证集，另外封存一批，只在发布前用一次，再用新发生的业务案例定期替换。
+为什么读：翻一遍版本记录，数数同一批验收题参与了多少次去留决定。
+原文发布：2026-12-16 · Naditu
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>Naditu</category>
+    </item>
+    <item>
+      <title>找对了出故障的服务，却把原因说错了</title>
+      <link>https://github.com/fiberpine/fabops-rsi/blob/bc8d0ce983664d035c78684eeffb6689a1dbc4f1/README.md</link>
+      <guid isPermaLink="true">https://github.com/fiberpine/fabops-rsi/blob/bc8d0ce983664d035c78684eeffb6689a1dbc4f1/README.md</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>FabOps-RSI 用十种模拟故障改诊断脚本，再拿六种没见过的情形复查。遇到内存耗尽、进程反复重启的案例，它找对了服务，也选对了处置动作，却把原因归为消费进程停滞。项目的内置演示从预设改法中挑选。
+为什么读：给新故障分开记三项成绩，定位、解释和处置。看总分很容易漏掉系统还不认识的那类错。
+原文发布：2026-12-23 · FabOps-RSI
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>FabOps-RSI</category>
+    </item>
+    <item>
+      <title>第三代改进器强了多少？只换随机种子，答案就变了</title>
+      <link>https://arxiv.org/abs/2612.35479</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.35479</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>R³ 让同一个模型既负责答题，又负责修改答题模型，还能改写负责修改的那套权重。三代之后，在选拔时用的那批运行里，平均修复得分提高了 56.8%。题目不变，换一批随机种子重跑，增幅只剩 8.3%，前两代还不如起点。
+为什么读：保存每一代改进器，换随机种子和换任务分开测。前者能检查运气的影响，后者才考迁移。
+原文发布：2026-12-21 · arXiv · R³
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>arXiv · R³</category>
+    </item>
+    <item>
+      <title>换本账再试，赢在起点还是赢在改得快？</title>
+      <link>https://www.chenyuzhang.com/research/ai-agents/self-improvement-evals/</link>
+      <guid isPermaLink="true">https://www.chenyuzhang.com/research/ai-agents/self-improvement-evals/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Chenyu Zhang 举了一个假想例子。换一套账本，原版从做对 60 笔进步到 68 笔，继承旧经验的版本从 74 笔进步到 78 笔。后者最终多做对 10 笔，可它一开始就领先 14 笔，剩下能修的错也更少。
+为什么读：给两个版本一样的修改预算，记下改前和改后的四个数，再看各自还剩哪些错。
+原文发布：2026-11-24 · Chenyu Zhang
+本期：RSI 十条｜验收题能用来挑版本吗？
+关键词：隐藏工单、交叉复核、选版偏差、未见任务</description>
+      <category>Chenyu Zhang</category>
+    </item>
+    <item>
       <title>跑完一轮自我改进，技能正文一个字都没变</title>
       <link>https://github.com/NousResearch/hermes-agent-self-evolution/commit/81952c68ec102a199a930153d826889069bedaf3</link>
       <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent-self-evolution/commit/81952c68ec102a199a930153d826889069bedaf3</guid>
@@ -2284,126 +2404,6 @@
 本期：RSI 十条｜改进之前，先学会验收
 关键词：训练数据、失败记录、科研算力、评测漏洞</description>
       <category>TabbyML</category>
-    </item>
-    <item>
-      <title>代码写快了，公司的其他环节跟得上吗</title>
-      <link>https://www.anthropic.com/research/working-with-ai</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/working-with-ai</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic 对 58 家企业客户做了 66 次访谈：受访者更多谈到产出增加，代码提速后，评审、销售和决策又成为瓶颈。这是客户访谈，不能直接代表所有企业。
-为什么读：判断团队引入智能体后，下一步该改哪些协作流程，而不只看写代码节省了多少时间。
-原文发布：2026-11-23 · Anthropic Research
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>Anthropic Research</category>
-    </item>
-    <item>
-      <title>研发交给 AI 后，谁来审核下一代模型</title>
-      <link>https://www.apolloresearch.ai/governance/handoff-at-frontier-ai-companies</link>
-      <guid isPermaLink="true">https://www.apolloresearch.ai/governance/handoff-at-frontier-ai-companies</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Apollo 把研发工作、研究决策和安全审核逐步交给内部智能体称为“交接”，分析人类监督可能跟不上产出速度的风险，并主张提高外部可见性。这是风险分析，不是所有实验室已完成交接的证明。
-为什么读：把“AI 研发 AI”的担忧拆成具体权限，检查哪些判断仍应有独立的审查依据。
-原文发布：2026-11-23 · Apollo Research
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>Apollo Research</category>
-    </item>
-    <item>
-      <title>深度研究报告写得长，是否真的覆盖了问题</title>
-      <link>https://arxiv.org/abs/2611.34852</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34852</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>DRBench Pro 从维基百科构建知识关系和评分细则，分别考察研究报告的覆盖广度与解释深度，再合并评分。它衡量特定知识结构的覆盖，不能代替全部事实核查。
-为什么读：为评估研究智能体多找一个角度：篇幅和引用数量之外，关键知识及其关系有没有交代清楚。
-原文发布：2026-11-25 · arXiv
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>arXiv</category>
-    </item>
-    <item>
-      <title>智能体要进上万个代码库，先把外围流程固定下来</title>
-      <link>https://openai.com/business/customer-stories/ifood/</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/ifood/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>iFood 在客户案例中介绍统一运行层：固定拉取代码、创建分支和提交变更的步骤，让智能体在隔离环境中完成中间任务，再按约定格式返回结果。格式检查本身不保证代码正确。
-为什么读：参考大规模接入代码库时，哪些步骤值得做成可重复执行的程序，哪些还需要内容验收。
-原文发布：2026-11-24 · OpenAI
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title>测试太像测试，模型就能看出来</title>
-      <link>https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>METR 让调查智能体检查评测环境，发现模型能从模拟痕迹和诱导作弊的设置中识别对齐测试。研究测的是能否辨认测试，并未证明这种辨认一定会改变实际行为。
-为什么读：检查自己的安全评测有没有泄题式线索；这是一份审阅程度较低的研究笔记。
-原文发布：2026-11-16 · METR
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>METR</category>
-    </item>
-    <item>
-      <title>会解题之后，AI 怎样找到值得研究的问题</title>
-      <link>https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness</link>
-      <guid isPermaLink="true">https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>LILA 团队把开放式发现拆成四个问题：产生新想法、判断潜力、学习有助于发现的表征，以及管理持续探索中的研究方向。这是研究议程与阶段性成果的整理。
-为什么读：想清楚自动科研除了提高已有题目的分数，还需要怎样挑选问题、保存暂时用不上的想法。
-原文发布：2026-11-10 · Lila Sciences
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>Lila Sciences</category>
-    </item>
-    <item>
-      <title>API 一周写出初版，验收才是难题</title>
-      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/migrating-api-to-rust</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic 迁移 API 时发现，测试通过仍会漏掉大量生产差异。团队把新旧系统逐步对照，再让智能体在沙箱里修复、用真实流量复核，并把人的纠正写入记忆。
-为什么读：看一个真正上线的改造项目，怎样把“写代码、验证、记住教训”连起来。
-原文发布：2026-11-25 · Anthropic Engineering
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>Anthropic Engineering</category>
-    </item>
-    <item>
-      <title>Clay 的实话：智能体还不太会给自己找错</title>
-      <link>https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/</link>
-      <guid isPermaLink="true">https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Clay 的 AI 负责人回顾了从工具循环到编码智能体的改造。他说，把失败记录交给模型分析再自动改进，目前仍不可靠；团队还在手工写许多 Skills，并补上真实业务评测。
-为什么读：和“自动改进已跑通”的案例对着读，看看生产系统里还有哪些环节需要人。
-原文发布：2026-11-26 · Latent Space · Jeff Barg
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>Latent Space · Jeff Barg</category>
-    </item>
-    <item>
-      <title>让做错的地方，变成下次可用的知识</title>
-      <link>https://www.langchain.com/blog/knowledge-factory</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/knowledge-factory</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>LangChain 把知识分成工作步骤、业务常识和数据查询指南。执行任务的智能体报告缺失或错误，另一个后台智能体结合原始资料和运行记录，定期修订知识与 Skills。
-为什么读：适合检查自己的知识库：有没有发现问题、核对来源、更新规则的完整流程。
-原文发布：2026-11-21 · LangChain
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>LangChain</category>
-    </item>
-    <item>
-      <title>RSI 会卡在哪里？把反对意见逐条摊开</title>
-      <link>https://www.dwarkesh.com/p/rsiobjections</link>
-      <guid isPermaLink="true">https://www.dwarkesh.com/p/rsiobjections</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Dwarkesh 与 Max Farrens 讨论 AI 研发是否足够可验证、数据改进能否自动化，以及实验算力会怎样限制加速。他仍看好近期进展，但承认算力瓶颈和收益递减；这些是个人判断。
-为什么读：把时间线之争拆成可以分别检查的假设，而不是只记住一个超级智能到来的年份。
-原文发布：2026-11-24 · Dwarkesh Podcast
-本期：RSI 十条｜让下一次少走弯路
-关键词：经验复用、代码验收、强化学习、研发瓶颈</description>
-      <category>Dwarkesh Podcast</category>
     </item>
   </channel>
 </rss>
