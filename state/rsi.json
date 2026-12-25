@@ -72,14 +72,6 @@
     "summary": "arXiv:2612.35248v2 Announce Type: replace Abstract: Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central question is whether training on the selected examples improves performance on independent problems. We introduce EVERA, a data-free self-evolution fra…"
   },
   {
-    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
-    "url": "https://arxiv.org/abs/2612.10785",
-    "date": "2026-12-24T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.10785v3 Announce Type: replace Abstract: Large language model agents can now complete many scientific tasks independently. Whether they can also improve their research methods through practice, as human scientists do, remains an open question. Existing benchmarks rarely separate optimizing a scientific solution from improving the research process. We introduce RSI4S-Bench, which turns…"
-  },
-  {
     "title": "SWE-Growth: Teacher-Guided Adaptive Self-Play for Software Engineering Agents",
     "url": "https://arxiv.org/abs/2611.23876",
     "date": "2026-12-24T05:00:00Z",
@@ -376,12 +368,28 @@
     "summary": "FabOps-RSI 用十种模拟故障改诊断脚本，再拿六种没见过的情形复查。遇到内存耗尽、进程反复重启的案例，它找对了服务，也选对了处置动作，却把原因归为消费进程停滞。项目的内置演示从预设改法中挑选。"
   },
   {
+    "title": "9 · Research & benchmarks",
+    "url": "https://github.com/dsqstudio/khudi/blob/903dca4ea0934514af344e7afc0582cdad3f82ef/docs/09-research.md",
+    "date": "2026-12-23T00:00:00Z",
+    "source": "Khudi",
+    "source_id": "khudi",
+    "summary": "Khudi 同时换了审核任务和模型。从头开始、只带技能、另带问题清单、带完整记录，四组最后在六个新案例上全拿满分。回测五个旧案例，四组得分依次为 0%、90%、80% 和 80%。样本很小，完整记录也没赢过单带技能。"
+  },
+  {
     "title": "ratchet",
     "url": "https://github.com/davidtaylor462/ratchet/blob/c3582293421aa7597d1d64be7b00d6c4f93daeb3/README.md",
     "date": "2026-12-23T00:00:00Z",
     "source": "Ratchet",
     "source_id": "ratchet",
     "summary": "Ratchet 把分错的工单变成测试，让优化器另写一版分派流程。每题新旧各跑三次，做对过的不能改错，隐藏题上的表现也不能变差。效果持平时，成本或耗时至少降一成才有机会通过。最后由人确认切换。"
+  },
+  {
+    "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+    "url": "https://arxiv.org/abs/2612.38409",
+    "date": "2026-12-23T00:00:00Z",
+    "source": "arXiv · Agent Memory",
+    "source_id": "arxiv-cl",
+    "summary": "研究者模拟了一次迁表。85,987 条评论保留了年月，却丢了精确到日的时间戳。旧经验仍指向时间戳。六个失败案例中，助手只看查询结果重试，修好了两例。让助手看到每列有多少条有效记录，它修好了五例，其中四例准确划清了影响范围。"
   },
   {
     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -752,6 +760,14 @@
     "summary": "Kemal El Moujahid 在访谈第 40 分钟讲了一种试法。只告诉模型上一局发生了什么，让它自己想下一局怎么打。有的策略一度很管用，等对手也学会应对，优势就消失了。团队还没公布这组实验的数据。"
   },
   {
+    "title": "AI Model Portability: How to Build Workflows So You Can Swap the Model",
+    "url": "https://resources.rework.com/libraries/ai-agents/ai-model-portability",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "Rework · Victor Hoang",
+    "source_id": "rework-victor-hoang",
+    "summary": "Victor Hoang 举了个假想例子。200 张工单里，总准确率从 92% 降到 89%。拆开看，40 张退款单原来分对 37 张，现在只对 28 张，其他工单倒多对了 3 张。他建议先保留退款单的旧处理路线。"
+  },
+  {
     "title": "feat(evolve): self-improvement loop for agent briefs, eval provenance, splits, record/replay (#37)",
     "url": "https://github.com/lawrnsfeng/arbiter/commit/246ec0d7dfaf0c5345d31c83736f2260ce977dbf",
     "date": "2026-12-22T00:00:00Z",
@@ -944,12 +960,36 @@
     "summary": "每轮让代码助手提出八个改法，把 64 道验证题分成两半，各自挑出第一名，再交换试卷复核。在 HumanEval+ 上用 Claude Sonnet 4 跑 15 轮，直接按总分选优的版本平均做对 79% 的留出题，交叉复核的共识方案为 87.08%。"
   },
   {
+    "title": "基于 SkillOpt 的 Agent Harness 自进化与元评测",
+    "url": "https://github.com/zidongmachine/SkillOpt-Harness/blob/c1d0a3907c530e246b0e2f388c1f3e87eaf6a304/README.md",
+    "date": "2026-12-20T00:00:00Z",
+    "source": "SkillOpt-Harness",
+    "source_id": "zidong-skillopt",
+    "summary": "Codex 看小模型分错的工单，每次只改一行手册。有一组还会根据前几轮的失败修改编辑建议。拿这版手册和初版比，1,120 道留出题中，1.5B 模型净多答对 24 题，4B 模型净少答对 8 题。两组差异都可能来自波动。"
+  },
+  {
+    "title": "Harness 都弃了，还在用上个时代的 SKILL?",
+    "url": "https://blog.johnsonlee.io/2026/12/20/what-to-keep-after-a-model-upgrade/",
+    "date": "2026-12-20T00:00:00Z",
+    "source": "Johnson Lee",
+    "source_id": "johnson-lee",
+    "summary": "Johnson Lee 想查模型升级后少了多少返工，才发现 25 个已关闭任务的首次验收结果和成本都是空的。他提出用同一批记录重测三组助手，一组给工具和提醒，一组只给提醒，一组两样都不给。"
+  },
+  {
     "title": "Recursive Autonomous Science through Self-Improving Agent Harnessing",
     "url": "https://arxiv.org/abs/2612.33746",
     "date": "2026-12-20T00:00:00Z",
     "source": "arXiv · RAS",
     "source_id": "arxiv-ai",
     "summary": "RAS 把选实验和做预测分开评分。怀疑预测方法有问题，就让几个版本用同一批观测重算，再跑新实验确认。四轮过后，Luna 每轮从初版改起的解题率为 33%，接着当前最佳版本改为 67%。两组步数相同，开销可能不同。"
+  },
+  {
+    "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+    "url": "https://arxiv.org/abs/2612.33451",
+    "date": "2026-12-20T00:00:00Z",
+    "source": "arXiv · Harness Transferability",
+    "source_id": "arxiv-se",
+    "summary": "一篇梳理 35 项研究的综述发现，比较对象很要紧。其中一项实验换模型后，沿用旧流程再优化，四个领域里只有一个胜过从初版重新优化。连同问题、改法和结果一起带走，并继续更新记录，四个领域才都领先。"
   },
   {
     "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
@@ -1358,6 +1398,14 @@
     "source": "Latent Space · LangChain",
     "source_id": "latent-space",
     "summary": "LangChain 团队谈到，日志能列出写稿时读过的文档，却未必知道草稿有没有被采用。他们给内部销售智能体关联了业务结果。谈到把重复操作写成技能、把轨迹变成评测题，嘉宾也谈到哪些环节还得靠人判断。"
+  },
+  {
+    "title": "A Better Harness Can Unlock Smaller Models",
+    "url": "https://huggingface.co/blog/adaptionlabs/a-better-harness-can-unlock-smaller-models",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "Adaption Labs",
+    "source_id": "adaption-labs",
+    "summary": "Adaption Labs 发现，助手有时连文件都没写出来。团队限制单次读入量，改进报错提示，结束前检查交付物。140 个留出任务上，Qwen 的逐项达标率从 67.10% 升到 85.92%。再用成功记录训练，升到 88.03%。"
   },
   {
     "title": "28 X_eTaL coding",
@@ -2214,6 +2262,14 @@
     "source": "Wei Xia · Xwell’s Blog",
     "source_id": "xwell",
     "summary": "Wei Xia 举了个例子。单模块和跨模块的故障各 100 个，前者修好了 90 个，后者只修好 10 个。若只拿成功记录教下一轮，跨模块故障在样本里的占比就从一半缩到一成。这是算例，文末给出了换仓库检验改进器的方案。"
+  },
+  {
+    "title": "The improvement memory",
+    "url": "https://github.com/xmartlabs/sdlc-ml-python-harness-lab/blob/6729bc8449848d63e7c8cedd13e76ec053dbfecb/docs/harness-lifecycle/improvement-memory.md",
+    "date": "2026-12-12T00:00:00Z",
+    "source": "Xmartlabs",
+    "source_id": "xmartlabs-hep",
+    "summary": "Xmartlabs 把没通过的改法也存下来，要求下次提案前先读。程序读完仍重复了被否决的主意。团队回头才发现，记录里没写原版一行不改、重新跑一遍就能好转多少。"
   },
   {
     "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
@@ -3256,6 +3312,14 @@
     "summary": "Multiply Labs 创始人谈个性化细胞治疗的制造：大量操作可以确定性编程，学习主要补复杂操作的长尾。访谈比较视频示范与遥操作的数据取舍，也区分制造成本降低和患者实际支付价格；效果与前景来自受访者陈述。"
   },
   {
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Hugging Face",
+    "source_id": "hf-harness-adapters",
+    "summary": "Hugging Face 给 Inkling 2 Mini 训练了一套适应 Pi 工具的额外权重。每次限一小时，89 道题各试三次，至少成功一次的比例从 56.2% 升到 70.8%。放宽到四小时，原版追到接近的通过率，但适配版解决相同任务仍少用了 22% 的工具调用。"
+  },
+  {
     "title": "fix(condenser): stop repeating summary-only condensation",
     "url": "https://github.com/OpenHands/software-agent-sdk/pull/7376",
     "date": "2026-12-07T00:00:00Z",
@@ -3278,6 +3342,14 @@
     "source": "Epoch AI · Benjamin Ou",
     "source_id": "epoch-ai",
     "summary": "Epoch 比较模型直接玩两局与先练八局、再计分两局的表现。部分新模型明显受益，改进与发现目标、整理笔记和压缩上下文后重读笔记有关。模型权重没有更新；这主要衡量可记录知识的积累，21 个目标的上限也限制了对照空间。"
+  },
+  {
+    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+    "url": "https://arxiv.org/abs/2612.10785",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "arXiv · RSI4S-Bench",
+    "source_id": "arxiv-ai",
+    "summary": "北大团队让科研助手把做实验的程序、负责复盘的程序和研究笔记一起交给下一项任务。每次都让同一模型另外从初版开始做。六种下游设置、八个模型，共 48 组比较，完整继承的版本赢了 19 组。"
   },
   {
     "title": "The unreasonable effectiveness of ticketing systems for agents",

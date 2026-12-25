@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-25",
+  "status": "in_progress",
+  "objective": "12 月 25 日 RSI 每日精选与 RSS 上线核验",
+  "completed": [
+    "同步至 2595d6d，未发现当日期刊。七日窗口已有 6 期 60 条，工程 15、方法 12、安全 10、观点 9、产业 8、科研 6，论文 18。近 28 天 206 条，部分日期缺刊。核对六领域各 20 个重点来源和 12 月 2 日全池审计。",
+    "已尝试全部 191 个动态入口，另列 9 个无地址项。163 个取得可读页面或列表，24 个需浏览器，3 个受限，1 个部分付费。12,469 条链接记录中 1,529 条命中标题初筛，昨日未见 476 条，涉及 330 个网址。五类 arXiv 近期目录 4,414 项，按编号合并 3,340 篇。Sakana Publications 27 个链接无新增，三处重点仓库最近提交仍在 11 月。",
+    "来源检查 200 条，绑定当日轮询指纹。按实际取舍依据比较 53 项，20 项查原文、28 项查摘要、1 项查访谈文字稿、4 项按列表排除。选十项，三篇论文，入选均查原文。复核 FT-Eval 引用的 SIM 表 6 和 RSI4S 新修订版表 E.4。",
+    "《RSI 十条｜换了模型，旧手册和试错记录带哪个？》已由 digest.py 生成。工程 3、论文 3、研究文章 2、观点 2。研究笔记对比直接复用与继续优化，另列尚未运行的查数助手实验。",
+    "37 项测试通过。update.py 九个订阅入口成功，候选库新增 9 条。check_daily 本地十条通过，交叉核验首页与期刊、RSS 前十条原文顺序和全部摘要与推荐理由、周重点、往期互链、来源表 276 项（今日检查 200 项）。"
+  ],
+  "evidence": [
+    "topics/rsi-harness.json",
+    "weeks/2026-W52-rsi.json",
+    "research/source-audits/2026-12-02-rsi.json",
+    "research/polls/2026-12-25-rsi.json",
+    "research/reviews/2026-12-25-rsi.json",
+    "editorial/rsi.json",
+    "editions/rsi/2026-12-25.json",
+    "research/2026-12-25-rsi.md",
+    "public/issues/2026-12-25.html",
+    "public/index.html",
+    "public/feed.xml",
+    "public/sources.html",
+    "public/sources.csv"
+  ],
+  "stage": "verified_local",
+  "next": "仅提交本期文件，推送 main，等待对应 Pages 部署并实测线上。"
+}

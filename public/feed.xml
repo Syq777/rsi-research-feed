@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>改了十轮的工单手册，换个模型还好用吗？</title>
+      <link>https://github.com/zidongmachine/SkillOpt-Harness/blob/c1d0a3907c530e246b0e2f388c1f3e87eaf6a304/README.md</link>
+      <guid isPermaLink="true">https://github.com/zidongmachine/SkillOpt-Harness/blob/c1d0a3907c530e246b0e2f388c1f3e87eaf6a304/README.md</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Codex 看小模型分错的工单，每次只改一行手册。有一组还会根据前几轮的失败修改编辑建议。拿这版手册和初版比，1,120 道留出题中，1.5B 模型净多答对 24 题，4B 模型净少答对 8 题。两组差异都可能来自波动。
+为什么读：把修好的和改坏的题分开数。4B 模型在 SQL 上多对 5 题，在工具故障恢复题上却少对 9 题。
+原文发布：2026-12-20 · SkillOpt-Harness
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>SkillOpt-Harness</category>
+    </item>
+    <item>
+      <title>只搬走最后一版，还是连失败记录一起搬？</title>
+      <link>https://arxiv.org/abs/2612.33451</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33451</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一篇梳理 35 项研究的综述发现，比较对象很要紧。其中一项实验换模型后，沿用旧流程再优化，四个领域里只有一个胜过从初版重新优化。连同问题、改法和结果一起带走，并继续更新记录，四个领域才都领先。
+为什么读：换模型时给“从头改”同样多的尝试机会。只拿旧版和空白起点比，会高估复用的价值。
+原文发布：2026-12-20 · arXiv · Harness Transferability
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>arXiv · Harness Transferability</category>
+    </item>
+    <item>
+      <title>新题都拿满分，回去做旧题才拉开差距</title>
+      <link>https://github.com/dsqstudio/khudi/blob/903dca4ea0934514af344e7afc0582cdad3f82ef/docs/09-research.md</link>
+      <guid isPermaLink="true">https://github.com/dsqstudio/khudi/blob/903dca4ea0934514af344e7afc0582cdad3f82ef/docs/09-research.md</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Khudi 同时换了审核任务和模型。从头开始、只带技能、另带问题清单、带完整记录，四组最后在六个新案例上全拿满分。回测五个旧案例，四组得分依次为 0%、90%、80% 和 80%。样本很小，完整记录也没赢过单带技能。
+为什么读：新题难度不够时，补测旧任务能看出新版本为了适应变化，丢掉了什么。
+原文发布：2026-12-23 · Khudi
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>Khudi</category>
+    </item>
+    <item>
+      <title>25 个任务全写着“已完成”，换模型省了几次返工？</title>
+      <link>https://blog.johnsonlee.io/2026/12/20/what-to-keep-after-a-model-upgrade/</link>
+      <guid isPermaLink="true">https://blog.johnsonlee.io/2026/12/20/what-to-keep-after-a-model-upgrade/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Johnson Lee 想查模型升级后少了多少返工，才发现 25 个已关闭任务的首次验收结果和成本都是空的。他提出用同一批记录重测三组助手，一组给工具和提醒，一组只给提醒，一组两样都不给。
+为什么读：先留下当时的原始日志和验收依据。哪怕将来整套工具都换了，这批记录仍能拿来重测。
+原文发布：2026-12-20 · Johnson Lee
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>Johnson Lee</category>
+    </item>
+    <item>
+      <title>日期还在，为什么照旧查月报会漏数？</title>
+      <link>https://arxiv.org/abs/2612.38409</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38409</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究者模拟了一次迁表。85,987 条评论保留了年月，却丢了精确到日的时间戳。旧经验仍指向时间戳。六个失败案例中，助手只看查询结果重试，修好了两例。让助手看到每列有多少条有效记录，它修好了五例，其中四例准确划清了影响范围。
+为什么读：给查数助手的记忆补上适用条件。月报能改用年月列，按天查数时还得说明哪些记录缺日期。
+原文发布：2026-12-23 · arXiv · Agent Memory
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>arXiv · Agent Memory</category>
+    </item>
+    <item>
+      <title>先让文件交得出来，再看模型还缺什么</title>
+      <link>https://huggingface.co/blog/adaptionlabs/a-better-harness-can-unlock-smaller-models</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/adaptionlabs/a-better-harness-can-unlock-smaller-models</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Adaption Labs 发现，助手有时连文件都没写出来。团队限制单次读入量，改进报错提示，结束前检查交付物。140 个留出任务上，Qwen 的逐项达标率从 67.10% 升到 85.92%。再用成功记录训练，升到 88.03%。
+为什么读：把文件缺失和内容错误分开统计，能看出哪些失败值得改执行流程，哪些还要查模型。
+原文发布：2026-12-17 · Adaption Labs
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>Adaption Labs</category>
+    </item>
+    <item>
+      <title>看过两次失败记录，还是把旧主意换个说法提了一遍</title>
+      <link>https://github.com/xmartlabs/sdlc-ml-python-harness-lab/blob/6729bc8449848d63e7c8cedd13e76ec053dbfecb/docs/harness-lifecycle/improvement-memory.md</link>
+      <guid isPermaLink="true">https://github.com/xmartlabs/sdlc-ml-python-harness-lab/blob/6729bc8449848d63e7c8cedd13e76ec053dbfecb/docs/harness-lifecycle/improvement-memory.md</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Xmartlabs 把没通过的改法也存下来，要求下次提案前先读。程序读完仍重复了被否决的主意。团队回头才发现，记录里没写原版一行不改、重新跑一遍就能好转多少。
+为什么读：在每条失败记录旁留一栏，记下原版重跑的表现。这样下次才能判断，旧办法败给了什么。
+原文发布：2026-12-12 · Xmartlabs
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>Xmartlabs</category>
+    </item>
+    <item>
+      <title>换模型只掉了三个百分点，哪一类客户受影响最大？</title>
+      <link>https://resources.rework.com/libraries/ai-agents/ai-model-portability</link>
+      <guid isPermaLink="true">https://resources.rework.com/libraries/ai-agents/ai-model-portability</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Victor Hoang 举了个假想例子。200 张工单里，总准确率从 92% 降到 89%。拆开看，40 张退款单原来分对 37 张，现在只对 28 张，其他工单倒多对了 3 张。他建议先保留退款单的旧处理路线。
+为什么读：让改进器按业务类别报告新错和修复数，给少见却代价高的场景保留单独回退的选择。
+原文发布：2026-12-22 · Rework · Victor Hoang
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>Rework · Victor Hoang</category>
+    </item>
+    <item>
+      <title>上个课题的程序和笔记，到了下个课题能赢几次？</title>
+      <link>https://arxiv.org/abs/2612.10785</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10785</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>北大团队让科研助手把做实验的程序、负责复盘的程序和研究笔记一起交给下一项任务。每次都让同一模型另外从初版开始做。六种下游设置、八个模型，共 48 组比较，完整继承的版本赢了 19 组。
+为什么读：换课题时把执行程序、复盘办法和笔记分开试，才知道该带走哪一份。
+原文发布：2026-12-07 · arXiv · RSI4S-Bench
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>arXiv · RSI4S-Bench</category>
+    </item>
+    <item>
+      <title>一小时领先，四小时被追上，训练白做了吗？</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Hugging Face 给 Inkling 2 Mini 训练了一套适应 Pi 工具的额外权重。每次限一小时，89 道题各试三次，至少成功一次的比例从 56.2% 升到 70.8%。放宽到四小时，原版追到接近的通过率，但适配版解决相同任务仍少用了 22% 的工具调用。
+为什么读：同时记下固定时限内能做完多少，以及完成同一批任务要花多少。两者对应不同的上线理由。
+原文发布：2026-12-07 · Hugging Face
+本期：RSI 十条｜换了模型，旧手册和试错记录带哪个？
+关键词：模型迁移、失败记录、旧任务回测、适用条件</description>
+      <category>Hugging Face</category>
+    </item>
+    <item>
       <title>从 64% 升到 87%，为什么银行助手没过关？</title>
       <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
       <guid isPermaLink="true">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
@@ -2284,126 +2404,6 @@
 本期：RSI 十条｜记住教训以后，行动变了吗？
 关键词：技能迭代、经验反馈、科研工具、能力边界</description>
       <category>arXiv · cs.LG</category>
-    </item>
-    <item>
-      <title>科研 Agent 的本事，也藏在工具之间</title>
-      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Mass Spec Skills 把质谱工具、化学数据库和 Gemini 推理串成工作流，输出候选分子结构及证据供化学家复核。对未发现的分子，它主要帮助缩小分子式与结构范围。
-为什么读：看领域知识怎样变成可调用的技能，以及哪些判断仍需要专家和实验确认。
-原文发布：2026-11-25 · Google DeepMind
-本期：RSI 十条｜记住教训以后，行动变了吗？
-关键词：技能迭代、经验反馈、科研工具、能力边界</description>
-      <category>Google DeepMind</category>
-    </item>
-    <item>
-      <title>训练智能体，先让长任务能接着跑</title>
-      <link>https://arxiv.org/abs/2611.22115</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.22115</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Xing 4 技术报告介绍昇腾上的大规模训练，以及 TeleGym 如何衔接任务执行、评测、轨迹和策略更新。异步执行与部分轨迹机制，让不同长度的任务在策略更新时仍能延续。
-为什么读：理解 Agent 强化学习背后的执行基础设施。报告首发是 11 月 17 日，并非周末报道当天。
-原文发布：2026-11-17 · 星辰 AGI 实验室 · 技术报告
-本期：RSI 十条｜记住教训以后，行动变了吗？
-关键词：技能迭代、经验反馈、科研工具、能力边界</description>
-      <category>星辰 AGI 实验室 · 技术报告</category>
-    </item>
-    <item>
-      <title>六周研究之后，怎样确认两个物理结果</title>
-      <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/claude-black-hole-physics</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic 回顾智能体并行研究黑洞问题的过程：不同求解路径相互核对，部分结果经 Lean 形式验证，物理学家检查主要结论。成果针对理论模型，不能直接解释为解决了真实宇宙的量子引力问题。
-为什么读：观察长期自动科研如何组织交叉检查，而不只看“解决开放问题”的标题。
-原文发布：2026-11-17 · Anthropic Research
-本期：RSI 十条｜记住教训以后，行动变了吗？
-关键词：技能迭代、经验反馈、科研工具、能力边界</description>
-      <category>Anthropic Research</category>
-    </item>
-    <item>
-      <title>强化学习缺什么题？看看这些开源环境</title>
-      <link>https://www.primeintellect.ai/blog/rl-residency-retrospective</link>
-      <guid isPermaLink="true">https://www.primeintellect.ai/blog/rl-residency-retrospective</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Prime Intellect 回顾驻留项目，列出迷宫、代码库设计、运输经营等评测和训练环境。其中 PretrainGym 用固定算力下的数据筛选效果提供反馈，并专门处理奖励作弊。
-为什么读：需要设计训练任务时，可沿文章找到具体环境和代码，而不只停留在模型分数上。
-原文发布：2026-11-19 · Prime Intellect
-本期：RSI 十条｜记住教训以后，行动变了吗？
-关键词：技能迭代、经验反馈、科研工具、能力边界</description>
-      <category>Prime Intellect</category>
-    </item>
-    <item>
-      <title>主动工作的智能体，也得学会少打扰人</title>
-      <link>https://www.langchain.com/blog/what-weve-learned-building-proactive-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/what-weve-learned-building-proactive-agents</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>LangChain 用内部销售和工程智能体说明如何从过往资料、即时反馈和后续结果积累记忆，并处理过期与重复。团队把人的审核时间、通知是否有用也纳入产品设计。
-为什么读：评估一个定时 Agent 时，把用户花了多少注意力也算进成本。
-原文发布：2026-11-17 · LangChain
-本期：RSI 十条｜记住教训以后，行动变了吗？
-关键词：技能迭代、经验反馈、科研工具、能力边界</description>
-      <category>LangChain</category>
-    </item>
-    <item>
-      <title>多想一会儿，能否越过训练时的上限？</title>
-      <link>https://www.forethought.org/research/two-kinds-of-test-time-scaling</link>
-      <guid isPermaLink="true">https://www.forethought.org/research/two-kinds-of-test-time-scaling</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-      <description>James Tillman 区分两种推理扩展：在训练见过的计算范围内换取表现，以及超出这个范围仍持续获益。他提出观察外推的上限和斜率；对前沿模型的判断仍受训练细节不公开限制。
-为什么读：读“更长思考、更大智能体团队”的成绩时，多追问收益在哪个计算区间成立。
-原文发布：2026-11-09 · Forethought · James Tillman
-本期：RSI 十条｜记住教训以后，行动变了吗？
-关键词：技能迭代、经验反馈、科研工具、能力边界</description>
-      <category>Forethought · James Tillman</category>
-    </item>
-    <item>
-      <title>训练数据生意变了：开始买任务和验证器</title>
-      <link>https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/</link>
-      <guid isPermaLink="true">https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>G2i 创始人谈实验室怎样采购训练数据，以及工程师如何配套设计任务、初始数据和验证器。他强调，任务难度要略高于模型现有能力；这是供应商经验分享，节目由 G2i 赞助。
-为什么读：了解强化学习需要怎样的数据生产流程，也看看独家采购与共享数据之间的取舍。
-原文发布：2026-11-27 · Latent Space
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>Latent Space</category>
-    </item>
-    <item>
-      <title>机器人摔过的跟头，怎样变成下一轮训练材料</title>
-      <link>https://arxiv.org/abs/2611.34675</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34675</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>RoboEvo² 用机器人策略的失败引导代码智能体寻找补救方案，再把验证通过的轨迹用于策略训练，交替改进执行框架和底层策略。作者报告了仿真与真机实验；代码和模型尚待发布。
-为什么读：辨认自我改进闭环里，哪些经验只存在于外部工具中，哪些真正进入了模型。
-原文发布：2026-11-25 · arXiv
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>arXiv</category>
-    </item>
-    <item>
-      <title>训练模型和跑科学模拟，可以放在一起调度了</title>
-      <link>https://www.shlab.org.cn/news/5444323</link>
-      <guid isPermaLink="true">https://www.shlab.org.cn/news/5444323</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>上海 AI 实验室介绍端砚的新能力：统一提交模型训练与科学计算任务，复用运行环境，并在智算和超算节点间传输数据。当前开放体验申请，算力名额需审核。
-为什么读：看自动科研在模型之外还缺什么：环境配置、数据搬运和不同计算任务之间的衔接。
-原文发布：2026-11-27 · 上海人工智能实验室
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>上海人工智能实验室</category>
-    </item>
-    <item>
-      <title>350 次试验只留 6 项：智能体怎样否决自己的优化</title>
-      <link>https://www.tabbyml.com/blog/beating-clickbench-sota-with-a-team-of-agentic-systems-engineers/</link>
-      <guid isPermaLink="true">https://www.tabbyml.com/blog/beating-clickbench-sota-with-a-team-of-agentic-systems-engineers/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <description>TabbyML 报告，智能体团队约做了 350 次试验，最终保留 6 项 Quickwit 优化。有个改动虽然通过全部基准答案检查，仍因可能改变排序结果被否决；性能结果限于文中测试条件。
-为什么读：学习把提案、实现和验收分开，并让失败记录真正影响下一轮尝试。
-原文发布：2026-11-15 · TabbyML
-本期：RSI 十条｜改进之前，先学会验收
-关键词：训练数据、失败记录、科研算力、评测漏洞</description>
-      <category>TabbyML</category>
     </item>
   </channel>
 </rss>
