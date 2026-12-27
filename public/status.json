@@ -2,14 +2,14 @@
   {
     "id": "arxiv-ai",
     "name": "arXiv · cs.AI",
-    "status": "error",
-    "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    "status": "ok",
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-lg",
     "name": "arXiv · cs.LG",
-    "status": "error",
-    "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    "status": "ok",
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   },
   {
     "id": "arxiv-cl",
@@ -32,8 +32,8 @@
   {
     "id": "interconnects",
     "name": "Interconnects",
-    "status": "error",
-    "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    "status": "ok",
+    "detail": "匹配 5 条，过滤 15 条，无效 0 条"
   },
   {
     "id": "openai-news",
@@ -50,7 +50,7 @@
   {
     "id": "arxiv-se",
     "name": "arXiv · cs.SE",
-    "status": "error",
-    "detail": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    "status": "ok",
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
   }
 ]
