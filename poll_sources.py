@@ -1,6 +1,5 @@
 """Poll the complete registered source pool; never stop after finding ten articles."""
 import argparse
-from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from datetime import date, datetime, timezone
 import hashlib
@@ -10,7 +9,9 @@ from pathlib import Path
 import re
 from urllib.parse import urljoin,urlsplit
 from urllib.request import Request,urlopen
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
+from http.client import IncompleteRead
+import time
 from build import atomic_write,json_text,plain,parse_feed
 
 class Listing(HTMLParser):
@@ -41,6 +42,8 @@ def load_registry(root,topic,as_of=None):
     obj=json.loads((Path(root)/'sources'/f'{topic}.json').read_text())
     # A later source addition must not invalidate an already published poll.
     if as_of is not None:
+        obj['domains'] = [d for d in obj['domains'] if not d.get('active_from')
+                          or date.fromisoformat(d['active_from']) <= as_of]
         obj['sources'] = [s for s in obj['sources'] if not s.get('active_from')
                           or date.fromisoformat(s['active_from']) <= as_of]
     ids=[r['id'] for r in obj['sources']]
@@ -52,10 +55,17 @@ def load_registry(root,topic,as_of=None):
 
 def fetch_url(url):
     req=Request(url,headers={'User-Agent':'ResearchReadingList/2.0 (public source availability check)','Accept':'text/html,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.5'})
-    with urlopen(req,timeout=12) as response:
-        data=response.read(8*1024*1024+1)
-        if len(data)>8*1024*1024:raise ValueError('response exceeds 8 MiB; needs a narrower listing')
-        return response.status,response.geturl(),response.headers.get('Content-Type',''),data
+    for attempt in range(2):
+        try:
+            with urlopen(req,timeout=25 if url.startswith('https://api.crossref.org/') else 12) as response:
+                data=response.read(8*1024*1024+1)
+                if len(data)>8*1024*1024:raise ValueError('response exceeds 8 MiB; needs a narrower listing')
+                return response.status,response.geturl(),response.headers.get('Content-Type',''),data
+        except HTTPError:
+            raise
+        except (TimeoutError, URLError, ConnectionError, IncompleteRead):
+            if attempt:raise
+            time.sleep(1)
 
 def inspect_source(source,fetch=fetch_url):
     row={'source_id':source['id'],'name':source['name'],'requested_url':source['poll_url'],'checked_at':datetime.now(timezone.utc).isoformat(),'links':[]}
@@ -64,6 +74,14 @@ def inspect_source(source,fetch=fetch_url):
     try:
         code,final,ctype,data=fetch(source['poll_url'])
         row.update(http_status=code,final_url=final,content_type=ctype,sha256=hashlib.sha256(data).hexdigest())
+        venue = source.get('venue') or source.get('journal')
+        if venue or source.get('arxiv_listing'):
+            from recall import conference_links, arxiv_links
+            links = conference_links(data, venue) if venue else arxiv_links(data)
+            if not links:
+                return {**row, 'status':'needs_browser', 'detail':'未取得匹配题录，请复核会议或分类入口'}
+            note = 'Crossref 期刊近 100 项' if source.get('journal') else 'Crossref 最多取 1000 项，再按会议名称筛选' if venue else 'arXiv 近期目录'
+            return {**row, 'status':'readable', 'detail':f'{note}，得到 {len(links)} 条题录，须另核原文与首发日期','links':links}
         if source['mode']=='feed' or 'xml' in ctype:
             items,_=parse_feed(data,{'id':source['id'],'name':source['name'],'url':source['url'],'feed':source['poll_url'],'filter':False},[])
             if not items:raise ValueError('feed parsed but has no usable entries')
@@ -95,10 +113,15 @@ def inspect_source(source,fetch=fetch_url):
 def run_poll(root,topic,day,audit_all=False,fetch=fetch_url):
     root=Path(root);registry=load_registry(root,topic,day)
     targets=[r for r in registry['sources'] if audit_all or r['mode'] in ('html','feed','manual')]
-    with ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(lambda row:inspect_source(row,fetch),targets))
+    from recall import inspect_pool, enabled, save_recall
+    results=inspect_pool(targets,day,fetch)
     obj={'topic':topic,'date':day.isoformat(),'registry_sha256':fingerprint(registry),'scope':'all_entries' if audit_all else 'daily_sources','finished_at':datetime.now(timezone.utc).isoformat(),'expected_ids':[r['id'] for r in targets],'results':results}
     path=root/'research'/'polls'/f'{day.isoformat()}-{topic}.json';path.parent.mkdir(parents=True,exist_ok=True)
     atomic_write(path,json_text(obj).encode())
+    config_path=root/'topics'/f'{topic}.json'
+    if config_path.exists():
+        cfg=json.loads(config_path.read_text())
+        if enabled(cfg.get('daily_brief',{}),day):save_recall(root,obj,cfg)
     if audit_all:
         audit=root/'research'/'source-audits'/path.name
         audit.parent.mkdir(parents=True,exist_ok=True)
@@ -123,6 +146,11 @@ def validate_coverage(root,topic,day,review):
     if len({c.get('url') for c in candidates})!=len(candidates) or any(not c.get('url') or not c.get('reason') or c.get('decision') not in ('shortlist','exclude') for c in candidates):raise ValueError('each distinct compared candidate needs a decision and reason')
     if any(c.get('evidence_level') not in ('full_text','abstract','transcript') for c in candidates if c['decision']=='shortlist'):
         raise ValueError('shortlisted candidates require original content, not just a listing')
+    config_path=Path(root)/'topics'/f'{topic}.json'
+    if config_path.exists():
+        from recall import enabled, verify_recall
+        cfg=json.loads(config_path.read_text())
+        if enabled(cfg.get('daily_brief',{}),day):verify_recall(root,poll,review,cfg)
     return {'sources_attempted':sum(r['status']!='unconfigured' for r in poll['results']), 'sources_readable':sum(r['status']=='readable' for r in poll['results']), 'sources_total':len(poll['results']), 'candidates_compared':len(candidates),'candidates_read':sum(c.get('evidence_level')!='listing' for c in candidates),'poll':str(path.relative_to(root))}
 
 def main():

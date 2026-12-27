@@ -518,6 +518,93 @@
           "reason": "AI Futures Project 的情景分析与预测。"
         }
       ]
+    },
+    {
+      "id": "proactive",
+      "name": "主动推荐与用户发现",
+      "active_from": "2026-12-28",
+      "top20": [
+        {
+          "source_id": "pa-linnot",
+          "reason": "从通知队列、频控和触达实验追踪误推与用户留存。"
+        },
+        {
+          "source_id": "pa-apple",
+          "reason": "关注 Personal Agent 主动介入、用户模拟、设备情境与个性化。"
+        },
+        {
+          "source_id": "pa-ir",
+          "reason": "推荐、用户建模、反事实评估与轨迹挖掘。"
+        },
+        {
+          "source_id": "pa-hc",
+          "reason": "通知可接受性、干预时机与打断成本。"
+        },
+        {
+          "source_id": "pa-recsys",
+          "reason": "主动推荐、曝光偏差、探索与线上实验。"
+        },
+        {
+          "source_id": "pa-mobile",
+          "reason": "通知频率、发送时机和流失，回查客户原始数据。"
+        },
+        {
+          "source_id": "pa-exp",
+          "reason": "北极星指标、代理指标偏差、长期留出与实验设计。"
+        },
+        {
+          "source_id": "pa-netflix",
+          "reason": "从真实观看序列到个性化排序及线上检验。"
+        },
+        {
+          "source_id": "pa-amazonrec",
+          "reason": "潜在需求、买点发现与生产环境推荐实验。"
+        },
+        {
+          "source_id": "pa-brazecs",
+          "reason": "查主动触达案例、退订与增量转化，区分客户数据和营销宣称。"
+        },
+        {
+          "source_id": "pa-chi",
+          "reason": "通知接受度、用户控制、交互中断和打扰成本。"
+        },
+        {
+          "source_id": "pa-umap",
+          "reason": "用户意图发现、个性化与行为日志建模。"
+        },
+        {
+          "source_id": "pa-iui",
+          "reason": "混合主动式交互、澄清和介入决策。"
+        },
+        {
+          "source_id": "pa-kdd",
+          "reason": "行为挖掘、推荐部署、策略评估与标签泄漏。"
+        },
+        {
+          "source_id": "pa-obp",
+          "reason": "反事实策略估计、曝光概率与离线评测实现，追查对应原始实验。"
+        },
+        {
+          "source_id": "pa-wsdm",
+          "reason": "搜索意图、隐式反馈、曝光偏差与漏推。"
+        },
+        {
+          "source_id": "pa-www",
+          "reason": "在线平台的排序、推送和因果评估。"
+        },
+        {
+          "source_id": "pa-uist",
+          "reason": "持续感知助手、提示强度及呈现方式。"
+        },
+        {
+          "source_id": "pa-spotify",
+          "reason": "信息流、音乐推荐、离线指标与上线决策。"
+        },
+        {
+          "source_id": "pa-eppo",
+          "reason": "实验护栏、代理结果和长期价值，优先客户实测。"
+        }
+      ]
     }
   ],
   "sources": [
@@ -3851,6 +3938,388 @@
       "active_from": "2026-12-16",
       "priority": 3,
       "domain": "工程与开源"
+    },
+    {
+      "id": "pa-linnot",
+      "name": "LinkedIn · Messaging/Notifications",
+      "url": "https://www.linkedin.com/blog/engineering/messaging-notifications",
+      "poll_url": "https://www.linkedin.com/blog/engineering/messaging-notifications",
+      "mode": "html",
+      "note": "从通知队列、频控和触达实验追踪误推与用户留存。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "LinkedIn · Messaging/Notifications"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-apple",
+      "name": "Apple Machine Learning Research",
+      "url": "https://machinelearning.apple.com/research/",
+      "poll_url": "https://machinelearning.apple.com/research/",
+      "mode": "html",
+      "note": "关注 Personal Agent 主动介入、用户模拟、设备情境与个性化。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Apple Machine Learning Research"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-ir",
+      "name": "arXiv · cs.IR",
+      "url": "https://arxiv.org/list/cs.IR/recent?show=2000",
+      "poll_url": "https://arxiv.org/list/cs.IR/recent?show=2000",
+      "mode": "html",
+      "arxiv_listing": true,
+      "note": "推荐、用户建模、反事实评估与轨迹挖掘。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "arXiv · cs.IR"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-hc",
+      "name": "arXiv · cs.HC",
+      "url": "https://arxiv.org/list/cs.HC/recent?show=2000",
+      "poll_url": "https://arxiv.org/list/cs.HC/recent?show=2000",
+      "mode": "html",
+      "arxiv_listing": true,
+      "note": "通知可接受性、干预时机与打断成本。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "arXiv · cs.HC"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-recsys",
+      "name": "RecSys",
+      "url": "https://dblp.org/db/conf/recsys/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22Conference%20on%20Recommender%20Systems%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "Conference on Recommender Systems",
+      "note": "主动推荐、曝光偏差、探索与线上实验。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "RecSys"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-mobile",
+      "name": "Airship · Blog",
+      "url": "https://www.airship.com/blog/",
+      "poll_url": "https://www.airship.com/blog/",
+      "mode": "html",
+      "note": "通知频率、发送时机和流失，回查客户原始数据。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Airship · Blog"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-exp",
+      "name": "Microsoft · Experimentation Platform",
+      "url": "https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/publications/",
+      "poll_url": "https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/publications/",
+      "mode": "html",
+      "note": "北极星指标、代理指标偏差、长期留出与实验设计。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Microsoft · Experimentation Platform"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-netflix",
+      "name": "Netflix TechBlog",
+      "url": "https://netflixtechblog.com/",
+      "poll_url": "https://netflixtechblog.com/feed",
+      "mode": "feed",
+      "note": "从真实观看序列到个性化排序及线上检验。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Netflix TechBlog"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-amazonrec",
+      "name": "Amazon Science · Recommender systems",
+      "url": "https://www.amazon.science/tag/recommender-systems",
+      "poll_url": "https://www.amazon.science/tag/recommender-systems",
+      "mode": "html",
+      "note": "潜在需求、买点发现与生产环境推荐实验。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Amazon Science · Recommender systems"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-brazecs",
+      "name": "Braze · Customer Stories",
+      "url": "https://www.braze.com/customers",
+      "poll_url": "https://www.braze.com/customers",
+      "mode": "html",
+      "note": "查主动触达案例、退订与增量转化，区分客户数据和营销宣称。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Braze · Customer Stories"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-chi",
+      "name": "CHI",
+      "url": "https://dblp.org/db/conf/chi/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22CHI%20Conference%20on%20Human%20Factors%20in%20Computing%20Systems%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "CHI Conference on Human Factors in Computing Systems",
+      "note": "通知接受度、用户控制、交互中断和打扰成本。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "CHI"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-umap",
+      "name": "UMAP",
+      "url": "https://dblp.org/db/conf/um/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22Conference%20on%20User%20Modeling%2C%20Adaptation%20and%20Personalization%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "Conference on User Modeling, Adaptation and Personalization",
+      "note": "用户意图发现、个性化与行为日志建模。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "UMAP"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-iui",
+      "name": "IUI",
+      "url": "https://dblp.org/db/conf/iui/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22International%20Conference%20on%20Intelligent%20User%20Interfaces%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "International Conference on Intelligent User Interfaces",
+      "note": "混合主动式交互、澄清和介入决策。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "IUI"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-kdd",
+      "name": "KDD",
+      "url": "https://dblp.org/db/conf/kdd/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22Conference%20on%20Knowledge%20Discovery%20and%20Data%20Mining%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "Conference on Knowledge Discovery and Data Mining",
+      "note": "行为挖掘、推荐部署、策略评估与标签泄漏。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "KDD"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-obp",
+      "name": "Open Bandit Pipeline · Releases",
+      "url": "https://github.com/st-tech/zr-obp/releases",
+      "poll_url": "https://github.com/st-tech/zr-obp/releases",
+      "mode": "html",
+      "note": "反事实策略估计、曝光概率与离线评测实现，追查对应原始实验。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Open Bandit Pipeline · Releases"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-wsdm",
+      "name": "WSDM",
+      "url": "https://dblp.org/db/conf/wsdm/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22International%20Conference%20on%20Web%20Search%20and%20Data%20Mining%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "International Conference on Web Search and Data Mining",
+      "note": "搜索意图、隐式反馈、曝光偏差与漏推。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "WSDM"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-www",
+      "name": "WWW · The Web Conference",
+      "url": "https://dblp.org/db/conf/www/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22ACM%20Web%20Conference%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "ACM Web Conference",
+      "note": "在线平台的排序、推送和因果评估。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "WWW · The Web Conference"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-uist",
+      "name": "UIST",
+      "url": "https://dblp.org/db/conf/uist/index.html",
+      "poll_url": "https://api.crossref.org/works?filter=prefix:10.1145,type:proceedings-article&query.container-title=%22Symposium%20on%20User%20Interface%20Software%20and%20Technology%22&rows=1000&select=DOI,title,published,container-title",
+      "mode": "html",
+      "venue": "Symposium on User Interface Software and Technology",
+      "note": "持续感知助手、提示强度及呈现方式。",
+      "policy": "按会议名称筛选 Crossref 的 ACM 论文题录，回到 DOI 或作者原稿核对。",
+      "catalog_entries": [
+        "UIST"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-spotify",
+      "name": "Spotify Engineering",
+      "url": "https://engineering.atspotify.com/",
+      "poll_url": "https://engineering.atspotify.com/feed/",
+      "mode": "feed",
+      "note": "信息流、音乐推荐、离线指标与上线决策。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Spotify Engineering"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-eppo",
+      "name": "Eppo · Experimentation",
+      "mode": "html",
+      "note": "实验护栏、代理结果和长期价值，优先客户实测。",
+      "policy": "逐篇核实原始数据、对照与局限，保留失败记录。",
+      "catalog_entries": [
+        "Eppo · Experimentation"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现",
+      "poll_url": "https://www.geteppo.com/blog",
+      "url": "https://www.geteppo.com/blog"
+    },
+    {
+      "id": "pa-tors",
+      "name": "ACM Transactions on Recommender Systems",
+      "url": "https://dl.acm.org/journal/tors",
+      "poll_url": "https://api.crossref.org/journals/2770-6699/works?sort=published&order=desc&rows=100&select=DOI,title,published,container-title",
+      "note": "推荐实验、序列行为和反事实评估。",
+      "mode": "html",
+      "journal": "ACM Transactions on Recommender Systems",
+      "priority": 3,
+      "policy": "核对题录或产品团队原始数据、时间与对照。",
+      "catalog_entries": [
+        "ACM Transactions on Recommender Systems"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-umuai",
+      "name": "User Modeling and User-Adapted Interaction",
+      "url": "https://link.springer.com/journal/11257",
+      "poll_url": "https://api.crossref.org/journals/1573-1391/works?sort=published&order=desc&rows=100&select=DOI,title,published,container-title",
+      "note": "用户意图、适应性界面和主动干预。",
+      "mode": "html",
+      "journal": "User Modeling and User-Adapted Interaction",
+      "priority": 3,
+      "policy": "核对题录或产品团队原始数据、时间与对照。",
+      "catalog_entries": [
+        "User Modeling and User-Adapted Interaction"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-courier",
+      "name": "Courier · Notification Engineering",
+      "url": "https://www.courier.com/blog",
+      "poll_url": "https://www.courier.com/blog",
+      "note": "通知编排、偏好、频控和跨渠道冲突。",
+      "mode": "html",
+      "priority": 3,
+      "policy": "核对题录或产品团队原始数据、时间与对照。",
+      "catalog_entries": [
+        "Courier · Notification Engineering"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-ebay",
+      "name": "eBay · Innovation Stories",
+      "url": "https://innovation.ebayinc.com/tech/",
+      "poll_url": "https://innovation.ebayinc.com/tech/",
+      "note": "购物意图、供需匹配、推荐与线上实验。",
+      "mode": "html",
+      "priority": 3,
+      "policy": "核对题录或产品团队原始数据、时间与对照。",
+      "catalog_entries": [
+        "eBay · Innovation Stories"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-instacart",
+      "name": "Instacart · Technology",
+      "url": "https://tech.instacart.com/",
+      "poll_url": "https://tech.instacart.com/feed",
+      "note": "购物轨迹和商品推荐、用户留存与实验。",
+      "mode": "feed",
+      "priority": 3,
+      "policy": "核对题录或产品团队原始数据、时间与对照。",
+      "catalog_entries": [
+        "Instacart · Technology"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
+    },
+    {
+      "id": "pa-booking",
+      "name": "Booking.com · ML & DS",
+      "url": "https://booking.ai/",
+      "poll_url": "https://booking.ai/feed",
+      "note": "搜索放弃、旅行意图与序列实验设计。",
+      "mode": "feed",
+      "priority": 3,
+      "policy": "核对题录或产品团队原始数据、时间与对照。",
+      "catalog_entries": [
+        "Booking.com · ML & DS"
+      ],
+      "active_from": "2026-12-28",
+      "domain": "主动推荐与用户发现"
     }
   ]
 }

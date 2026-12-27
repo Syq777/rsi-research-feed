@@ -1,6 +1,6 @@
 # RSI 每日精选
 
-追踪递归自我改进（RSI），重点看智能体怎样改变下一轮的工作方式，以及改进能否跨任务保留。[从 Harness 的研究路线读起](https://syq777.github.io/rsi-research-feed/harness.html)。首页默认最多 10 篇，论文三成作为滚动参考、每天最多四成，其他名额在工程、研究观察、评测和观点访谈中调整；内容不足就少选。
+从 2026 年 12 月 28 日起，追踪 Personal Agent 怎样发现潜在需求、选择推送时机、挖掘买点、审计漏推与误推。每期最多十条，目标至少四条直接相关，至少两条工业一手，两类可以重叠。论文不超过四成。详见[选稿与字段](docs/personal-agent.md)、[六条试跑](research/pilots/2026-12-27-personal-agent.md)和[下游 JSON](https://syq777.github.io/rsi-research-feed/latest.json)。[原 RSI 专题](https://syq777.github.io/rsi-research-feed/harness.html)保留作方法参考。
 
 [阅读网站](https://syq777.github.io/rsi-research-feed/) · [订阅精选 RSS](https://syq777.github.io/rsi-research-feed/feed.xml) · [候选与来源目录](https://syq777.github.io/rsi-research-feed/archive.html) · [可复用 Skill](https://github.com/Syq777/github-research-feed)
 
@@ -10,7 +10,7 @@
 
 2026-12-01 完成首批跨期整理：覆盖 11 月 26、27、28、30 日四期全部 40 条，归入五个持续问题。每条保留来源与原概要，补充 AI 辅助编辑评论、证据限制及待验证问题。它是已有阅读的回顾，不作为新增日报或完整周报；评论供用户采纳和修订。
 
-先轮询完整动态来源池，再选十条。六个领域各有 Top 20，合并后 112 个重点入口；从 2026 年 12 月 16 日起，完整目录去重 276 项，其中 191 个动态公开入口每天尝试。没有具体公开地址的 9 项单列，经典文章、书籍和工具不冒充日更来源。每个源记录重要性、本轮抓取结果、登录/付费限制；HTTP 可达不等于读到文章全文。
+先轮询完整动态来源池，再选十条。12 月 28 日起七个领域各有 Top 20，合并后 132 个重点入口。完整目录去重 302 项，其中 217 个动态公开入口每天尝试。没有具体公开地址的 9 项单列，经典文章、书籍和工具不冒充日更来源。每个源记录重要性、本轮抓取结果、登录/付费限制；HTTP 可达不等于读到文章全文。
 
 每日先运行 `python3 poll_sources.py --date YYYY-MM-DD`，保存来源检查及候选入选/落选理由到 research/reviews，通常比较至少 30 个候选，实际不足需说明。每期另有自然名字与 3–5 个关键词：digest.py 使用 `--name '本期名字' --keywords 词一 词二 词三`。轮询未覆盖全池或仅凭列表入围时，程序拒绝生成新一期。
 
@@ -32,14 +32,14 @@
 
 GitHub Actions 每天 UTC 00:17（北京时间 08:17）刷新原始候选。本机 Codex 每天北京时间 08:30 按 Skill 阅读原文、编写中文概要与推荐理由、生成新一期、提交并发布。无需额外模型 API，电脑需在线；错过执行时网站保留最近一期的真实日期。GitHub 调度可能延迟，本机任务也会刷新候选。
 
-模型从完整来源池寻找材料，不限于已接通的 7 个 RSS 端点。优先近 14 天，必要时回看 30 天；同一事件和过去七天已选文章不重复。论文形式按内容判断，不能通过改成“研究观察”绕过比例。RSS 只发布精选，目录中的 271 个入口不等于 271 个自动订阅。
+模型从完整来源池寻找材料，不限于已接通的 13 个 RSS 端点。优先近 14 天，必要时回看 30 天；同一事件和过去七天已选文章不重复。论文形式按内容判断，不能通过改成“研究观察”绕过比例。RSS 只发布精选，目录另列网页、会议题录、背景与工具。
 
 ## 编辑与检查
 
 使用 Python 3.10+。先读 AGENTS.md 和主题配置，打开原文核实并更新 editorial；必需字段见 Skill 的数据约定。reviewed_at 取实际核对日，date 保留首次发表日。
 
 ```bash
-python3 digest.py --date YYYY-MM-DD --lead '本期导读'
+python3 digest.py --date YYYY-MM-DD --name 'RSI 十条｜本期问题' --keywords 关键词一 关键词二 关键词三 --lead '本期导读'
 python3 -B -m unittest discover -s tests
 python3 update.py --site-url https://syq777.github.io/rsi-research-feed/
 ```
@@ -50,4 +50,4 @@ feed.xml 提供最近至多 200 篇精选，概要包含阅读理由与原文日
 
 可选 research_ai.py 需要另配 OPENAI_API_KEY 和 RESEARCH_MODEL，当前未启用。它仅产出待复核候选报告，不等价于完整编辑发布。第三方文章及作品权利归原作者。
 
-按周看均衡：每天通过 balance.py 查看近七天的领域、文章形式与来源、近四周的覆盖；weeks/ 保存有依据的当周重点。每天不设固定分类名额，质量接近时补近期缺少的视角，重要进展可以连续关注。周重点不缩小全池轮询范围，也不允许为了补配额选低质量稿。
+按周看均衡：每天通过 balance.py 查看近七天的领域、文章形式与来源、近四周的覆盖；weeks/ 保存有依据的当周重点。先满足直接相关与工业一手要求，质量接近时补近期缺少的视角，重要进展可以连续关注。周重点不缩小全池轮询范围，也不允许为了补配额选低质量稿。

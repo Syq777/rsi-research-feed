@@ -57,6 +57,34 @@
   },
   {
     "group": "一、学术论文、会议与研究组",
+    "topic": "1.1 论文检索与发现",
+    "name": "arXiv · cs.IR",
+    "note": "推荐、用户建模、反事实评估与轨迹挖掘。",
+    "url": "https://arxiv.org/list/cs.IR/recent?show=2000"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.1 论文检索与发现",
+    "name": "arXiv · cs.HC",
+    "note": "通知可接受性、干预时机与打断成本。",
+    "url": "https://arxiv.org/list/cs.HC/recent?show=2000"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.1 论文检索与发现",
+    "name": "ACM Transactions on Recommender Systems",
+    "note": "推荐实验、序列行为和反事实评估。",
+    "url": "https://dl.acm.org/journal/tors"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.1 论文检索与发现",
+    "name": "User Modeling and User-Adapted Interaction",
+    "note": "用户意图、适应性界面和主动干预。",
+    "url": "https://link.springer.com/journal/11257"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
     "topic": "1.2 学术会议、Workshop 与公开评审",
     "name": "OpenReview",
     "url": "https://openreview.net/",
@@ -96,6 +124,62 @@
     "name": "RSI Workshop 录用论文目录",
     "url": "https://recursive-workshop.github.io/papers.html",
     "note": "按报告和论文条目进入原始研究。"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "RecSys",
+    "note": "主动推荐、曝光偏差、探索与线上实验。",
+    "url": "https://dblp.org/db/conf/recsys/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "CHI",
+    "note": "通知接受度、用户控制、交互中断和打扰成本。",
+    "url": "https://dblp.org/db/conf/chi/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "UMAP",
+    "note": "用户意图发现、个性化与行为日志建模。",
+    "url": "https://dblp.org/db/conf/um/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "IUI",
+    "note": "混合主动式交互、澄清和介入决策。",
+    "url": "https://dblp.org/db/conf/iui/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "KDD",
+    "note": "行为挖掘、推荐部署、策略评估与标签泄漏。",
+    "url": "https://dblp.org/db/conf/kdd/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "WSDM",
+    "note": "搜索意图、隐式反馈、曝光偏差与漏推。",
+    "url": "https://dblp.org/db/conf/wsdm/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "WWW · The Web Conference",
+    "note": "在线平台的排序、推送和因果评估。",
+    "url": "https://dblp.org/db/conf/www/index.html"
+  },
+  {
+    "group": "一、学术论文、会议与研究组",
+    "topic": "1.2 学术会议、Workshop 与公开评审",
+    "name": "UIST",
+    "note": "持续感知助手、提示强度及呈现方式。",
+    "url": "https://dblp.org/db/conf/uist/index.html"
   },
   {
     "group": "一、学术论文、会议与研究组",
@@ -348,6 +432,83 @@
     "name": "LlamaIndex Blog",
     "url": "https://www.llamaindex.ai/blog",
     "note": "数据与 Agent 工程。"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "LinkedIn · Messaging/Notifications",
+    "note": "从通知队列、频控和触达实验追踪误推与用户留存。",
+    "url": "https://www.linkedin.com/blog/engineering/messaging-notifications"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Apple Machine Learning Research",
+    "note": "关注 Personal Agent 主动介入、用户模拟、设备情境与个性化。",
+    "url": "https://machinelearning.apple.com/research/"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Airship · Blog",
+    "note": "通知频率、发送时机和流失，回查客户原始数据。",
+    "url": "https://www.airship.com/blog/"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Netflix TechBlog",
+    "note": "从真实观看序列到个性化排序及线上检验。",
+    "url": "https://netflixtechblog.com/"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Amazon Science · Recommender systems",
+    "note": "潜在需求、买点发现与生产环境推荐实验。",
+    "url": "https://www.amazon.science/tag/recommender-systems"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Braze · Customer Stories",
+    "note": "查主动触达案例、退订与增量转化，区分客户数据和营销宣称。",
+    "url": "https://www.braze.com/customers"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Spotify Engineering",
+    "note": "信息流、音乐推荐、离线指标与上线决策。",
+    "url": "https://engineering.atspotify.com/"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Courier · Notification Engineering",
+    "note": "通知编排、偏好、频控和跨渠道冲突。",
+    "url": "https://www.courier.com/blog"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "eBay · Innovation Stories",
+    "note": "购物意图、供需匹配、推荐与线上实验。",
+    "url": "https://innovation.ebayinc.com/tech/"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Instacart · Technology",
+    "note": "购物轨迹和商品推荐、用户留存与实验。",
+    "url": "https://tech.instacart.com/"
+  },
+  {
+    "group": "二、国际实验室与官方技术栏目",
+    "topic": "2.4 其他官方研究与工程博客",
+    "name": "Booking.com · ML & DS",
+    "note": "搜索放弃、旅行意图与序列实验设计。",
+    "url": "https://booking.ai/"
   },
   {
     "group": "三、国际创业公司与开放研究组织",
@@ -1041,6 +1202,27 @@
     "name": "METR · Anthropic AI R&D acceleration assessment",
     "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
     "note": "对研发加速的外部评估。"
+  },
+  {
+    "group": "六、评测、安全、政策与未来预测",
+    "topic": "6.1 能力评测与排行榜",
+    "name": "Microsoft · Experimentation Platform",
+    "note": "北极星指标、代理指标偏差、长期留出与实验设计。",
+    "url": "https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/publications/"
+  },
+  {
+    "group": "六、评测、安全、政策与未来预测",
+    "topic": "6.1 能力评测与排行榜",
+    "name": "Open Bandit Pipeline · Releases",
+    "note": "反事实策略估计、曝光概率与离线评测实现，追查对应原始实验。",
+    "url": "https://github.com/st-tech/zr-obp/releases"
+  },
+  {
+    "group": "六、评测、安全、政策与未来预测",
+    "topic": "6.1 能力评测与排行榜",
+    "name": "Eppo · Experimentation",
+    "note": "实验护栏、代理结果和长期价值，优先客户实测。",
+    "url": "https://www.geteppo.com/blog"
   },
   {
     "group": "六、评测、安全、政策与未来预测",

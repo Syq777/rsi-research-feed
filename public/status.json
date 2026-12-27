@@ -27,19 +27,19 @@
     "id": "metr",
     "name": "METR",
     "status": "ok",
-    "detail": "匹配 55 条，过滤 63 条，无效 0 条"
+    "detail": "匹配 58 条，过滤 60 条，无效 0 条"
   },
   {
     "id": "interconnects",
     "name": "Interconnects",
     "status": "ok",
-    "detail": "匹配 5 条，过滤 15 条，无效 0 条"
+    "detail": "匹配 6 条，过滤 14 条，无效 0 条"
   },
   {
     "id": "openai-news",
     "name": "OpenAI News",
     "status": "ok",
-    "detail": "匹配 8 条，过滤 1484 条，无效 0 条"
+    "detail": "匹配 19 条，过滤 1473 条，无效 0 条"
   },
   {
     "id": "arxiv-ma",
@@ -52,5 +52,29 @@
     "name": "arXiv · cs.SE",
     "status": "ok",
     "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+  },
+  {
+    "id": "arxiv-ir",
+    "name": "arXiv · cs.IR",
+    "status": "ok",
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+  },
+  {
+    "id": "arxiv-hc",
+    "name": "arXiv · cs.HC",
+    "status": "ok",
+    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+  },
+  {
+    "id": "pa-netflix",
+    "name": "Netflix TechBlog",
+    "status": "ok",
+    "detail": "匹配 4 条，过滤 6 条，无效 0 条"
+  },
+  {
+    "id": "pa-spotify",
+    "name": "Spotify Engineering",
+    "status": "ok",
+    "detail": "匹配 0 条，过滤 5 条，无效 0 条"
   }
 ]

@@ -1224,6 +1224,30 @@
     "summary": "测试刚失败，代码和诊断信息都没变，还要再跑一遍吗？RHE 先把重试条件写清，再试不同改法。相同预算下，只改提示、只改执行结构、两种都允许，三组在 SWE-bench Verified 留出题上的平均解决率依次为 73.90%、74.60% 和 75.17%。"
   },
   {
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "date": "2026-12-19T14:24:43Z",
+    "source": "Interconnects",
+    "source_id": "interconnects",
+    "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+  },
+  {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "date": "2026-12-19T11:16:31Z",
+    "source": "Netflix TechBlog",
+    "source_id": "pa-netflix",
+    "summary": ""
+  },
+  {
+    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "date": "2026-12-19T08:00:00Z",
+    "source": "METR",
+    "source_id": "metr",
+    "summary": ""
+  },
+  {
     "title": "Patterns for building persistent agents",
     "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
     "date": "2026-12-19T00:00:00Z",
@@ -3432,6 +3456,14 @@
     "summary": "Ai2 发布 SPECTER3 科研与专利检索模型、训练数据和评测代码，结合引用关系及经同意的 Asta 搜索日志训练。团队特别处理“没有被点击或引用，却仍然相关”的错误负例，并分别测试熟悉任务与未见任务；结果来自其自建基准。"
   },
   {
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "date": "2026-12-07T17:01:02Z",
+    "source": "Netflix TechBlog",
+    "source_id": "pa-netflix",
+    "summary": ""
+  },
+  {
     "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
     "url": "https://arxiv.org/abs/2612.07980",
     "date": "2026-12-07T05:00:00Z",
@@ -4246,6 +4278,14 @@
     "source": "KK Blog",
     "source_id": "vibekk",
     "summary": "KK 设了一道题。月底 18 点结账，17 点 59 分那笔归本月，18 点整那笔归下月。关掉技能再跑，逐行核对选中了哪些记录。如果还想知道是不是模型升级带来的变化，就把新旧模型各开关一次技能，用同一把尺子打分。"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "date": "2026-12-02T00:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
   },
   {
     "title": "Momentic builds software tests that adapt as products change",
@@ -5528,6 +5568,14 @@
     "summary": "OpenAI 用内部任务与使用数据梳理 AI 对研发的帮助：执行能力持续提高，但不同研究环节的收益相差很大，人仍承担关键判断。"
   },
   {
+    "title": "Engineering AI Discover",
+    "url": "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4",
+    "date": "2026-11-17T17:01:02Z",
+    "source": "Netflix TechBlog",
+    "source_id": "pa-netflix",
+    "summary": ""
+  },
+  {
     "title": "What We’ve Learned Building Proactive Agents",
     "url": "https://www.langchain.com/blog/what-weve-learned-building-proactive-agents",
     "date": "2026-11-17T00:00:00Z",
@@ -5704,6 +5752,14 @@
     "summary": "A sort of review of the benchmarking industry and what's missing."
   },
   {
+    "title": "Making Failure Diagnosis Reliable with Pensive AI",
+    "url": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4",
+    "date": "2026-10-26T17:04:57Z",
+    "source": "Netflix TechBlog",
+    "source_id": "pa-netflix",
+    "summary": ""
+  },
+  {
     "title": "A proposal for better informing the public about loss-of-control risks from frontier AI development",
     "url": "https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/",
     "date": "2026-10-14T07:00:00Z",
@@ -5734,6 +5790,22 @@
     "source": "METR",
     "source_id": "metr",
     "summary": ""
+  },
+  {
+    "title": "Introducing dots",
+    "url": "https://openai.com/index/introducing-dots",
+    "date": "2026-09-29T00:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward."
+  },
+  {
+    "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+    "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+    "date": "2026-09-28T00:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use."
   },
   {
     "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
@@ -5782,6 +5854,14 @@
     "source": "METR",
     "source_id": "metr",
     "summary": ""
+  },
+  {
+    "title": "Offering Zero Data Retention for frontier models",
+    "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+    "date": "2026-08-19T19:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy."
   },
   {
     "title": "GLM-5.3: How Chinese labs keep stride with the frontier",
@@ -5888,6 +5968,14 @@
     "summary": ""
   },
   {
+    "title": "Personalizing ChatGPT",
+    "url": "https://openai.com/academy/personalization",
+    "date": "2026-04-10T00:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "Learn how to personalize ChatGPT using custom instructions and memory to get more relevant, consistent, and tailored responses."
+  },
+  {
     "title": "Impact of modeling assumptions on time horizon results",
     "url": "https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/",
     "date": "2026-03-20T07:00:00Z",
@@ -5928,6 +6016,14 @@
     "summary": ""
   },
   {
+    "title": "Zenken boosts a lean sales team with ChatGPT Enterprise",
+    "url": "https://openai.com/index/zenken",
+    "date": "2026-01-13T16:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "By rolling out ChatGPT Enterprise company-wide, Zenken has boosted sales performance, cut preparation time, and increased proposal success rates. AI-supported workflows are helping a lean team deliver more personalized, effective customer engagement."
+  },
+  {
     "title": "Common Elements of Frontier AI Safety Policies (December 2025 Update)",
     "url": "https://metr.org/blog/2025-12-09-common-elements-of-frontier-ai-safety-policies/",
     "date": "2025-12-09T08:00:00Z",
@@ -5939,6 +6035,14 @@
     "title": "GPT-5.1-Codex-Max Evaluation Results",
     "url": "https://metr.org/evaluations/gpt-5-1-codex-max-report/",
     "date": "2025-11-19T08:00:00Z",
+    "source": "METR",
+    "source_id": "metr",
+    "summary": ""
+  },
+  {
+    "title": "Early Results on Monitorability in QA Settings",
+    "url": "https://metr.org/notes/2025-10-06-early-results-on-monitorability-in-qa-settings/",
+    "date": "2025-10-06T07:00:00Z",
     "source": "METR",
     "source_id": "metr",
     "summary": ""
@@ -5984,6 +6088,14 @@
     "summary": ""
   },
   {
+    "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+    "url": "https://openai.com/index/response-to-nyt-data-demands",
+    "date": "2025-06-05T16:30:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "OpenAI is fighting a court order at the demands of The New York Times and plaintiffs, which involves retention of consumer ChatGPT and API user data indefinitely. Learn how we’re working to uphold user privacy, address legal requirements, and stay true to our data protection commitments."
+  },
+  {
     "title": "Recent Frontier Models Are Reward Hacking",
     "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
     "date": "2025-06-05T07:00:00Z",
@@ -6008,6 +6120,14 @@
     "summary": "同一个模型提出和求解推理任务，代码执行环境验证答案，为强化学习提供反馈。文中的零数据指这个训练阶段无需外部题集。"
   },
   {
+    "title": "Speak is personalizing language learning with AI",
+    "url": "https://openai.com/index/speak-connor-zwick",
+    "date": "2025-04-22T10:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "A conversation with Connor Zwick, CEO & Co-founder of Speak."
+  },
+  {
     "title": "OpenAI o3 and o4-mini Evaluation Results",
     "url": "https://metr.org/evaluations/openai-o3-report/",
     "date": "2025-04-16T07:00:00Z",
@@ -6022,6 +6142,14 @@
     "source": "METR",
     "source_id": "metr",
     "summary": ""
+  },
+  {
+    "title": "Personalizing travel at scale with OpenAI",
+    "url": "https://openai.com/index/booking-com",
+    "date": "2025-03-20T23:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "By integrating its data systems with OpenAI’s LLMs, Booking.com delivers smarter search, faster support, and intent-driven travel experiences."
   },
   {
     "title": "Response to OSTP on AI Action Plan",
@@ -6094,6 +6222,14 @@
     "source": "METR",
     "source_id": "metr",
     "summary": ""
+  },
+  {
+    "title": "Personalizing education with ChatGPT",
+    "url": "https://openai.com/index/asu",
+    "date": "2024-08-26T04:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "Arizona State University embraces ChatGPT campus-wide to personalize learning, advance research, and prepare students for the future"
   },
   {
     "title": "Automated Design of Agentic Systems",
@@ -6174,6 +6310,22 @@
     "source": "arXiv · cs.CL",
     "source_id": "arxiv-cl",
     "summary": "让语言模型修改调用模型的优化程序，再用候选程序继续改进优化器。实验追踪这种递归过程对代码优化任务的影响。"
+  },
+  {
+    "title": "Responsible Scaling Policies (RSPs)",
+    "url": "https://metr.org/blog/2023-09-26-rsp/",
+    "date": "2023-09-26T10:00:00Z",
+    "source": "METR",
+    "source_id": "metr",
+    "summary": ""
+  },
+  {
+    "title": "Aligning language models to follow instructions",
+    "url": "https://openai.com/index/instruction-following",
+    "date": "2022-01-27T08:00:00Z",
+    "source": "OpenAI News",
+    "source_id": "openai-news",
+    "summary": "We’ve trained language models that are much better at following user intentions than GPT-3 while also making them more truthful and less toxic, using techniques developed through our alignment research. These InstructGPT models, which are trained with humans in the loop, are now deployed as the default language models on our API."
   },
   {
     "title": "Competitive self-play",

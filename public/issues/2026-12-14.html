@@ -236,7 +236,8 @@ ol.reading-list{padding:0;margin:0;list-style:none;counter-reset:reading}.readin
       filterAnimation?.cancel();
       let count = 0;
       document.querySelectorAll('.reading').forEach(row => {
-        row.hidden = Boolean(filter.dataset.filter && row.dataset.kind !== filter.dataset.filter);
+        const value = filter.dataset.filter;
+        row.hidden = Boolean(value && row.dataset.kind !== value && row.dataset.relevance !== value);
         if (!row.hidden) count++;
       });
       document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button === filter)));

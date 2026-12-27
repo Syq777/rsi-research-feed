@@ -5,7 +5,7 @@ from datetime import date
 import json
 from pathlib import Path
 
-DOMAINS={'methods':'研究方法','engineering':'工程与开源','science':'自动科研','safety':'评测安全','industry':'产业动态','perspectives':'观点访谈'}
+DOMAINS={'methods':'研究方法','engineering':'工程与开源','science':'自动科研','safety':'评测安全','industry':'产业动态','perspectives':'观点访谈','proactive':'主动推荐与用户发现'}
 LEGACY={'paper':'methods','research':'science','engineering':'engineering','assessment':'safety','perspective':'perspectives','podcast':'perspectives'}
 
 def week_id(day):

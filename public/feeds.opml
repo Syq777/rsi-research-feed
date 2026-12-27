@@ -13,5 +13,9 @@
     <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" />
     <outline type="rss" text="arXiv · cs.MA" title="arXiv · cs.MA" xmlUrl="https://rss.arxiv.org/rss/cs.MA" htmlUrl="https://arxiv.org/list/cs.MA/recent" />
     <outline type="rss" text="arXiv · cs.SE" title="arXiv · cs.SE" xmlUrl="https://rss.arxiv.org/rss/cs.SE" htmlUrl="https://arxiv.org/list/cs.SE/recent" />
+    <outline type="rss" text="arXiv · cs.IR" title="arXiv · cs.IR" xmlUrl="https://rss.arxiv.org/rss/cs.IR" htmlUrl="https://arxiv.org/list/cs.IR/recent" />
+    <outline type="rss" text="arXiv · cs.HC" title="arXiv · cs.HC" xmlUrl="https://rss.arxiv.org/rss/cs.HC" htmlUrl="https://arxiv.org/list/cs.HC/recent" />
+    <outline type="rss" text="Netflix TechBlog" title="Netflix TechBlog" xmlUrl="https://netflixtechblog.com/feed" htmlUrl="https://netflixtechblog.com/" />
+    <outline type="rss" text="Spotify Engineering" title="Spotify Engineering" xmlUrl="https://engineering.atspotify.com/feed/" htmlUrl="https://engineering.atspotify.com/" />
   </body>
 </opml>

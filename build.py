@@ -324,6 +324,10 @@ def write_syndication(out, config, items, site_url):
         if item["summary"]:
             ET.SubElement(entry, "description").text = escape(item["summary"], quote=False)
         ET.SubElement(entry, "category").text = item["source"]
+        if item.get('relevance'):
+            from proactive import TASKS
+            for tag in [item['relevance'], item['evidence_type'], *(TASKS[n] for n in item['tasks'])]:
+                ET.SubElement(entry, "category").text = tag
     xml_file(channel_root, out / "feed.xml")
     opml = ET.Element("opml", version="2.0")
     ET.SubElement(ET.SubElement(opml, "head"), "title").text = config["title"]
@@ -449,6 +453,9 @@ def build(root, topic, offline, site_url, out, fetch=download, renderer=None):
             write_syndication(stage, cfg, feed_records, site_url)
             (stage / "status.json").write_text(json_text(status), encoding="utf-8")
             renderer(cfg, items, catalog, status, stage)
+            if cfg.get('editions'):
+                from proactive import export_issue
+                (stage / 'latest.json').write_text(json_text(export_issue(cfg['editions'][0])), encoding='utf-8')
             if (root / 'sources' / f'{topic}.json').exists():
                 from source_report import render_sources
                 render_sources(root, topic, stage)

@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-27",
+  "scope": "preflight_only",
+  "items": [
+    {
+      "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+      "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+      "date": "2026-12-14T00:00:00Z",
+      "source": "Amazon Science",
+      "source_id": "pa-amazonrec",
+      "summary": "Amazon 把延迟点击补回训练样本，并限制同一讨论反复曝光。整套个性化排序对比热度榜跑了四周 A/B，点击率提高 36%，投票互动提高 57%。",
+      "headline": "昨天没点开的推荐，今天还能改判吗？",
+      "why_read": "按真实点击延迟设定观察期。每天重算过早记成负例的曝光，再单独评估补标签后的误推率。",
+      "event_id": "mature-clicks-dec26",
+      "kind": "engineering",
+      "score": 4.8,
+      "reviewed_at": "2026-12-27",
+      "domain": "proactive",
+      "relevance": "直接相关",
+      "source_type": "工程博客",
+      "evidence_type": "线上 A/B",
+      "tasks": [
+        4,
+        2,
+        1
+      ],
+      "industry_firsthand": true,
+      "maintenance": false,
+      "risk": "实验同时换了排序与曝光规则，无法把全部提升归因于延迟回填。没点开也未必是不该推。",
+      "topic_id": "mature-clicks",
+      "direct_basis": "报告直接讨论推荐曝光、延迟负样本、重复触达与线上反馈。",
+      "task_names": [
+        "查漏推与误推",
+        "评价推送策略",
+        "发现用户问题"
+      ],
+      "finding": "Amazon 把延迟点击补回训练样本，并限制同一讨论反复曝光。整套个性化排序对比热度榜跑了四周 A/B，点击率提高 36%，投票互动提高 57%。",
+      "action": "按真实点击延迟设定观察期。每天重算过早记成负例的曝光，再单独评估补标签后的误推率。"
+    },
+    {
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "url": "https://arxiv.org/abs/2612.40235",
+      "date": "2026-12-24T00:00:00Z",
+      "source": "arXiv · AAC-Bench",
+      "source_id": "arxiv-ai",
+      "summary": "同一情境从文字描述改成现场声音，Gemini 3.8 Live 的 AAC-F1 从 82.9 降至 45.8，MiMo-V2.6-Flash 从 79.7 降至 55.6。",
+      "headline": "助手没提醒，是没听见，还是听见了却没行动？",
+      "why_read": "给同一条漏推样本分别输入原始轨迹和人工核准的情境。只在后一版触发时，先查信号提取环节。",
+      "event_id": "missed-audio-context-dec26",
+      "kind": "paper",
+      "score": 4.8,
+      "reviewed_at": "2026-12-27",
+      "domain": "proactive",
+      "relevance": "直接相关",
+      "source_type": "论文",
+      "evidence_type": "离线实验",
+      "tasks": [
+        4,
+        1,
+        2
+      ],
+      "industry_firsthand": false,
+      "maintenance": false,
+      "risk": "声学场景中的差距无法直接外推到点击日志。给出文字描述也改变了输入难度。",
+      "topic_id": "missed-audio-context",
+      "direct_basis": "直接测量环境线索对主动语音助手行为选择的影响。",
+      "task_names": [
+        "查漏推与误推",
+        "发现用户问题",
+        "评价推送策略"
+      ],
+      "finding": "同一情境从文字描述改成现场声音，Gemini 3.8 Live 的 AAC-F1 从 82.9 降至 45.8，MiMo-V2.6-Flash 从 79.7 降至 55.6。",
+      "action": "给同一条漏推样本分别输入原始轨迹和人工核准的情境。只在后一版触发时，先查信号提取环节。"
+    },
+    {
+      "title": "Prepare to Commit: Four-State On-Policy Self-Distillation for Proactive Video Response Timing",
+      "url": "https://arxiv.org/abs/2612.36752",
+      "date": "2026-12-22T00:00:00Z",
+      "source": "arXiv · P2C",
+      "source_id": "arxiv-cl",
+      "summary": "视频助手把决策分成等待、准备、撤销和回应。相比继续监督微调，Omni-MMI 的主动提醒指标提高了 8.00 分。",
+      "headline": "用户自己解决了问题，已经准备好的提醒能撤回吗？",
+      "why_read": "把“准备推送”和“真正送达”拆开。新事件表明用户已经完成操作时，撤销待发消息并记录原因。",
+      "event_id": "cancel-pending-intervention-dec26",
+      "kind": "paper",
+      "score": 4.8,
+      "reviewed_at": "2026-12-27",
+      "domain": "proactive",
+      "relevance": "直接相关",
+      "source_type": "论文",
+      "evidence_type": "离线实验",
+      "tasks": [
+        2,
+        4
+      ],
+      "industry_firsthand": false,
+      "maintenance": false,
+      "risk": "这是连续视频基准的得分，无法直接换算成手机通知的退订率或留存收益。",
+      "topic_id": "cancel-pending-intervention",
+      "direct_basis": "实验直接比较连续观察下的主动干预时机，包含准备后取消。",
+      "task_names": [
+        "评价推送策略",
+        "查漏推与误推"
+      ],
+      "finding": "视频助手把决策分成等待、准备、撤销和回应。相比继续监督微调，Omni-MMI 的主动提醒指标提高了 8.00 分。",
+      "action": "把“准备推送”和“真正送达”拆开。新事件表明用户已经完成操作时，撤销待发消息并记录原因。"
+    },
+    {
+      "title": "What we learned at Elevate’26 London: Seven lessons on turning customer experience into results",
+      "url": "https://www.airship.com/blog/what-we-learned-at-elevate26-london-seven-lessons-on-turning-customer-experience-into-results/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "Airship · Air France",
+      "source_id": "pa-mobile",
+      "summary": "法航在用户放弃航班搜索 30 分钟后跟进，报告点击率为 10.5%。",
+      "headline": "搜过机票就离开，半小时后要不要提醒？",
+      "why_read": "从未完成搜索里剔除已订票和主动取消的人，再随机分成不发、延迟半小时发和次日发三组。",
+      "event_id": "flight-search-abandonment-dec26",
+      "kind": "research",
+      "score": 4.8,
+      "reviewed_at": "2026-12-27",
+      "domain": "proactive",
+      "relevance": "直接相关",
+      "source_type": "产品复盘",
+      "evidence_type": "案例复盘",
+      "tasks": [
+        1,
+        2,
+        3
+      ],
+      "industry_firsthand": true,
+      "maintenance": false,
+      "risk": "演讲没有给出不发送的对照和最终购票增量，无法断定半小时最合适。",
+      "topic_id": "flight-search-abandonment",
+      "direct_basis": "业务团队在活动现场说明放弃信号、发送时机与点击结果，Airship 整理。",
+      "task_names": [
+        "发现用户问题",
+        "评价推送策略",
+        "挖掘未发现的买点"
+      ],
+      "finding": "法航在用户放弃航班搜索 30 分钟后跟进，报告点击率为 10.5%。",
+      "action": "从未完成搜索里剔除已订票和主动取消的人，再随机分成不发、延迟半小时发和次日发三组。"
+    },
+    {
+      "title": "How Cdiscount and Airship are strengthening mobile as a key engagement and business channel",
+      "url": "https://www.airship.com/blog/how-cdiscount-and-airship-are-strengthening-mobile-as-a-key-engagement-and-business-channel/",
+      "date": "2026-11-30T00:00:00Z",
+      "source": "Airship · Cdiscount",
+      "source_id": "pa-mobile",
+      "summary": "Cdiscount 报告，按每千次发送计算，弃购触发的自动消息带来的流量约为常规活动的 5 倍。",
+      "headline": "放进购物车又离开，能算一个买点吗？",
+      "why_read": "让多个 Agent 分别从重复比较、加购后离开、返回查看价格三类轨迹提出买点假设，再在同类用户中留一组不发消息。",
+      "event_id": "abandoned-cart-trigger-dec26",
+      "kind": "research",
+      "score": 4.8,
+      "reviewed_at": "2026-12-27",
+      "domain": "proactive",
+      "relevance": "直接相关",
+      "source_type": "产品复盘",
+      "evidence_type": "案例复盘",
+      "tasks": [
+        3,
+        1,
+        2
+      ],
+      "industry_firsthand": true,
+      "maintenance": false,
+      "risk": "两组购买意愿可能本来就不同。流量比不能证明增量成交，更不能证明多智能体挖掘有效。",
+      "topic_id": "abandoned-cart-trigger",
+      "direct_basis": "原团队与供应商披露弃购触发、定向通知和常规活动的表现差异。",
+      "task_names": [
+        "挖掘未发现的买点",
+        "发现用户问题",
+        "评价推送策略"
+      ],
+      "finding": "Cdiscount 报告，按每千次发送计算，弃购触发的自动消息带来的流量约为常规活动的 5 倍。",
+      "action": "让多个 Agent 分别从重复比较、加购后离开、返回查看价格三类轨迹提出买点假设，再在同类用户中留一组不发消息。"
+    },
+    {
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+      "date": "2026-12-19T00:00:00Z",
+      "source": "Netflix TechBlog",
+      "source_id": "pa-netflix",
+      "summary": "Netflix 在 8B 模型上比较两种生成方法。自回归方法相对多词元预测的发现排序指标提高 7.3%，新片排序却降低 0.8%。",
+      "headline": "从未看过的内容和刚刚上架的内容，为什么要分开评？",
+      "why_read": "把用户第一次遇到的需求与平台刚引入的服务分开统计，检查改版有没有牺牲其中一组的召回率。",
+      "event_id": "discovery-held-out-slices-dec26",
+      "kind": "engineering",
+      "score": 4.8,
+      "reviewed_at": "2026-12-27",
+      "domain": "methods",
+      "relevance": "可迁移",
+      "source_type": "工程博客",
+      "evidence_type": "离线实验",
+      "tasks": [
+        3,
+        4
+      ],
+      "industry_firsthand": true,
+      "maintenance": false,
+      "risk": "作者把线上验证列为下一步。离线内容排序无法告诉我们此刻要不要打扰用户。",
+      "topic_id": "discovery-held-out-slices",
+      "task_names": [
+        "挖掘未发现的买点",
+        "查漏推与误推"
+      ],
+      "finding": "Netflix 在 8B 模型上比较两种生成方法。自回归方法相对多词元预测的发现排序指标提高 7.3%，新片排序却降低 0.8%。",
+      "action": "把用户第一次遇到的需求与平台刚引入的服务分开统计，检查改版有没有牺牲其中一组的召回率。"
+    }
+  ],
+  "self_check": {
+    "direct": 5,
+    "transferable": 1,
+    "maintenance": 0,
+    "background": 0,
+    "industry": 4,
+    "papers": 2,
+    "line": "今日六条中直接相关 5 条、可迁移 1 条、系统自我维护 0 条，工业一手 4 条，论文 2 条。"
+  }
+}

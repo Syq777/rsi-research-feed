@@ -11,6 +11,8 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 from balance import DOMAINS, history_stats, adjustment, load_plan
+from recall import enabled
+import proactive
 
 KINDS = {'research': '研究观察', 'engineering': '工程实践', 'assessment': '评测解读',
          'perspective': '观点分析', 'podcast': '访谈播客', 'paper': '论文'}
@@ -42,6 +44,8 @@ def checked_item(raw):
     if raw.get('domain'):
         if raw['domain'] not in DOMAINS: raise ValueError('unknown content domain')
         item['domain'] = raw['domain']
+    if 'relevance' in raw:
+        item.update(proactive.checked_fields(raw))
     return item
 
 
@@ -74,6 +78,8 @@ def select_items(candidates, day, policy, prior=()):
     eligible.sort(key=lambda row: (-row['_rank'], row['url']))
     size = policy['size']
     history = history_stats(prior, day)
+    if enabled(policy, day):
+        return proactive.select(eligible, policy, prior, day, history)
     selected, sources, counts, events, urls = [], Counter(), Counter(), set(), set()
     def take(item):
         if (len(selected) >= size or sources[item['source_id']] >= policy['max_per_source']
@@ -109,6 +115,8 @@ def load_editions(root, topic):
             raise ValueError(f'invalid edition: {path.name}')
         date.fromisoformat(obj['date'])
         obj['items'] = [checked_item(item) for item in obj['items']]
+        if 'self_check' in obj and obj['self_check'] != proactive.audit(obj['items'], obj.get('direct_gap')):
+            raise ValueError(f'stale issue audit: {path.name}')
         editions.append(obj)
     return editions
 
@@ -138,17 +146,28 @@ def make_edition(root, day, lead, name=None, keywords=None):
         previous = load_editions(root, topic)
         plan = load_plan(root, topic, day, config['daily_brief'].get('require_week_plan', False))
         policy = {**policy_for(config), 'focus_domains': plan['focus_domains']}
-        chosen = select_items(read_json(root / 'editorial' / f'{topic}.json'), day, policy, previous)
+        eligible = read_json(root / 'editorial' / f'{topic}.json')
         if review:
             allowed = {url_key(c['url']) for c in review['candidates'] if c['decision'] == 'shortlist'}
-            eligible = [r for r in read_json(root / 'editorial' / f'{topic}.json') if url_key(r['url']) in allowed]
-            chosen = select_items(eligible, day, policy, previous)
+            eligible = [r for r in eligible if url_key(r['url']) in allowed]
+        chosen = select_items(eligible, day, policy, previous)
+        if not chosen and enabled(policy, day):
+            raise ValueError('no feasible Personal Agent issue with two industry reports and ≤40% papers; previous issue retained')
         if not chosen:
             raise ValueError('no fresh, reviewed mixed selection; previous edition retained')
         if config['daily_brief'].get('require_week_plan') and any(not row.get('domain') for row in chosen):
             raise ValueError('classify the content domain of each selected article for weekly balance')
         edition = {'topic': topic, 'date': day.isoformat(), 'timezone': policy_for(config)['timezone'],
                    'lead': lead, 'items': chosen}
+        if enabled(policy, day):
+            proactive.validate_inputs(chosen, review)
+            gap = review.get('direct_gap')
+            edition['self_check'] = proactive.audit(chosen, gap)
+            if edition['self_check']['direct'] < proactive.MIN_DIRECT:
+                edition['direct_gap'] = gap
+            numeral = '零一二三四五六七八九十'[len(chosen)]
+            if not name or not name.startswith((f'RSI {numeral}条｜', f'RSI {len(chosen)}条｜')):
+                raise ValueError(f'issue name must reflect {len(chosen)} selected items')
         if name: edition['name'] = name
         if keywords: edition['keywords'] = keywords
         if coverage: edition['coverage'] = coverage
@@ -167,12 +186,17 @@ def feed_items(editions):
             if key in seen:
                 continue
             seen.add(key)
+            extra = ''
+            if 'self_check' in edition:
+                extra = ''.join(f'\n{k}　{v}' for k,v in proactive.extra_lines(row))
+                extra += '\n' + edition['self_check']['line']
+            action = '项目动作' if extra else '为什么读'
             items.append({**row, 'title': row['headline'],
                           'date': datetime.fromisoformat(edition['date']).replace(
                               tzinfo=ZoneInfo(edition.get('timezone', DEFAULTS['timezone']))
                           ).astimezone(timezone.utc).isoformat(),
-                          'summary': f"{row['summary']}\n为什么读：{row['why_read']}\n原文发布：{row['date'][:10]} · {row['source']}" +
-                          (f"\n本期：{edition['name']}\n关键词：{'、'.join(edition.get('keywords', []))}" if edition.get('name') else '')})
+                          'summary': f"{row['summary']}\n{action}：{row['why_read']}\n原文发布：{row['date'][:10]} · {row['source']}" +
+                          (f"\n本期：{edition['name']}\n关键词：{'、'.join(edition.get('keywords', []))}" if edition.get('name') else '') + extra})
     return items
 
 
@@ -190,6 +214,10 @@ def main():
         p.exit(1, f'Brief not published: {exc}\n')
     print(json.dumps({'edition': str(path), 'items': len(edition['items']),
                       'mix': dict(Counter(row['kind'] for row in edition['items']))}, ensure_ascii=False))
+
+
+    if edition.get('self_check'):
+        print(edition['self_check']['line'])
 
 
 if __name__ == '__main__':

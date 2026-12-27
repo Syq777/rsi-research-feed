@@ -485,7 +485,8 @@ BRIEF_SCRIPT = '''
       filterAnimation?.cancel();
       let count = 0;
       document.querySelectorAll('.reading').forEach(row => {
-        row.hidden = Boolean(filter.dataset.filter && row.dataset.kind !== filter.dataset.filter);
+        const value = filter.dataset.filter;
+        row.hidden = Boolean(value && row.dataset.kind !== value && row.dataset.relevance !== value);
         if (!row.hidden) count++;
       });
       document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button === filter)));
@@ -552,16 +553,41 @@ def render_brief(config, edition, editions, out, prefix=''):
     coverage_html = ''
     if coverage:
         coverage_html = f'<p class="edition-note">本期比较了 {coverage["candidates_compared"]} 篇候选，其中 {coverage.get("candidates_read", 0)} 篇读过原文或摘要；其余为列表初筛。来源表登记 {coverage["sources_total"]} 项，本轮尝试读取 {coverage["sources_attempted"]} 项，其中 {coverage["sources_readable"]} 项取得公开页面或 RSS；失败与受限项另列。<a href="{prefix}sources.html">查看信息源与访问实测</a></p>'
-    words = sum(len(row['headline'] + row['summary'] + row['why_read']) for row in items)
+    project = edition.get('self_check') if edition else None
+    project_note = ''
+    rule = '先检查完整来源池，再比较候选。优先看系统怎样提出、验证和保留下一轮的改动，也关注改进失败或无法迁移的证据。按周调整阅读侧重，论文最多四成。'
+    if project:
+        from proactive import LEVELS, task_names
+        rule = '先查七个领域和七组关键词，再核对原文。优先选主动推荐、意图发现和干预评测。工业一手至少两条，论文最多四成。'
+        project_note = f'<p class="edition-note">{_text(project["line"])}</p>'
+        if day == editions[0]['date']:
+            project_note += f'<a class="edition-note" href="{prefix}latest.json">下载本期结构化数据</a>'
+    words = sum(len(row['headline'] + row['summary'] + row['why_read'] + row.get('risk', '')) for row in items)
     minutes = max(1, math.ceil(words / 350))
     filters = ''.join(f'<button type="button" data-filter="{kind}" aria-pressed="false">{_text(KINDS[kind])} {count}</button>' for kind, count in mix.items())
+    if project:
+        levels = Counter(r['relevance'] for r in items)
+        filters = ''.join(f'<button type="button" data-filter="{level}" aria-pressed="false">{level} {levels[level]}</button>'
+                          for level in LEVELS if levels[level]) + filters
     cards = []
     for row in items:
-        cards.append(f'''<li class="reading" data-kind="{row['kind']}"><article>
+        relevance = labels = extra = ''
+        action = '为什么读'
+        if project:
+            relevance = f' data-relevance="{_text(row["relevance"])}"'
+            tags = [row['relevance'], task_names(row), row['evidence_type']]
+            if row['industry_firsthand']: tags.append('工业一手 · ' + row['source_type'])
+            if row['maintenance']: tags.append('系统自我维护')
+            labels = f'<p class="reading-meta">{_text(" · ".join(tags))}</p>'
+            action = '项目动作'
+            for key, label in [('risk', '风险或反例'), ('push_step', '推送环节'), ('new_evidence', '新增证据')]:
+                if row.get(key):
+                    extra += f'<p class="why"><strong>{label}</strong><span>{_text(row[key])}</span></p>'
+        cards.append(f'''<li class="reading" data-kind="{row['kind']}"{relevance}><article>
 <div class="reading-head"><h2>{_external(row['headline'], row['url'])}</h2>
 <details class="original"><summary class="reading-meta"><span class="kind">{_text(KINDS[row['kind']])}</span><span>{_text(row['source'])}</span><span title="原文发布日期">{_date(row['date'])}</span><span class="original-label">原题</span></summary><div class="detail-body"><p>{_external(row['title'], row['url'])}</p></div></details></div>
-<div class="reading-body"><p class="summary">{_text(row['summary'])}</p>
-<p class="why"><strong>为什么读</strong><span>{_text(row['why_read'])}</span></p></div>
+<div class="reading-body">{labels}<p class="summary">{_text(row['summary'])}</p>
+<p class="why"><strong>{action}</strong><span>{_text(row['why_read'])}</span></p>{extra}</div>
 </article></li>''')
     issue_navigation = _issue_navigation(editions, day, prefix)
     date_meta = f'<time datetime="{day}">{day.replace("-", ".")}</time>' if day else '第一期正在整理'
@@ -576,8 +602,8 @@ def render_brief(config, edition, editions, out, prefix=''):
 <title>{_text(issue_name)}{(' · ' + day) if day else ''}</title><meta name="description" content="{_text(config['description'])}"><link rel="alternate" type="application/rss+xml" href="{prefix}feed.xml" title="{_text(title)}">{font_link}<style>{BRIEF_STYLE}{TYPE_STYLE}</style></head>
 <body><a class="skip" href="#issue-content">跳到本期内容</a><header class="wrap top"><a class="brand" href="{prefix}index.html">{_text(title)}</a><nav aria-label="主导航">{guide_link}<a class="jump-issues" href="#issues">每期主题</a><a class="subscribe" href="#subscribe">订阅 RSS</a>{FONT_CHOICE}</nav></header>
 <p id="navigation-status" class="sr-only" role="status"></p><div class="wrap issue-layout">{issue_navigation}<main class="issue-content" id="issue-content" tabindex="-1"><section class="mast" aria-labelledby="title"><p class="eyebrow">{_text(config.get("brief_tagline", config["title"]))}</p><h1 id="title">{issue_html}</h1><div class="issue-overview"><p class="intro">{_text(keywords or config['description'])}</p></div></section>
-{lead}<section id="reading" aria-label="本期精选"><div class="reading-toolbar"><div class="filters js-only" role="group" aria-label="按内容类型筛选"><button type="button" data-filter="" aria-pressed="true">全部 {len(items)}</button>{filters}</div><div class="issue-meta"><span>{date_meta}</span><span>{len(items)} 条 · 约 {minutes} 分钟</span></div></div><p id="filter-status" class="sr-only" role="status"></p><ol class="reading-list">{''.join(cards)}</ol></section>
-<details class="past"><summary>这 {len(items)} 条怎么选出来的</summary><div class="detail-body"><p class="edition-note">先检查完整来源池，再比较候选。优先看系统怎样提出、验证和保留下一轮的改动，也关注改进失败或无法迁移的证据。按周调整阅读侧重，论文最多四成。</p>{weekly_html}{coverage_html}</div></details>
+{lead}<section id="reading" aria-label="本期精选"><div class="reading-toolbar"><div class="filters js-only" role="group" aria-label="按内容类型筛选"><button type="button" data-filter="" aria-pressed="true">全部 {len(items)}</button>{filters}</div><div class="issue-meta"><span>{date_meta}</span><span>{len(items)} 条 · 约 {minutes} 分钟</span></div></div><p id="filter-status" class="sr-only" role="status"></p><ol class="reading-list">{''.join(cards)}</ol>{project_note}</section>
+<details class="past"><summary>这 {len(items)} 条怎么选出来的</summary><div class="detail-body"><p class="edition-note">{rule}</p>{weekly_html}{coverage_html}</div></details>
 <section class="subscribe-box" id="subscribe" aria-label="订阅每日精选"><label for="rss-url">把这个地址加入你的 RSS 阅读器</label><div class="copy-row"><input id="rss-url" readonly value="{_text(feed_url)}"><button id="copy-rss" type="button">复制地址</button></div><p class="copy-status" id="copy-status" role="status"></p></section></main></div>
 <footer class="wrap"><nav aria-label="更多资料">{source_table_link}<a href="{prefix}archive.html#catalog">原始目录</a><a href="{prefix}archive.html">全部候选资料</a><a href="{prefix}feed.xml">打开 RSS</a></nav><p>精选日期与原文发布日期分别标注；没有新一期时，保留最近一期。</p></footer><script>{BRIEF_SCRIPT}</script></body></html>'''
     Path(out).write_text(html, encoding='utf-8')

@@ -49,6 +49,14 @@ def check_pages(edition, homepage, issue_page, rss):
         description = unescape(item.findtext('description', ''))
         if row['summary'] not in description or row['why_read'] not in description:
             raise ValueError('RSS does not include the daily summary and reading reason')
+        if edition.get('self_check'):
+            from proactive import extra_lines
+            values = [v for _,v in extra_lines(row)] + [edition['self_check']['line'], row['summary'], row['why_read']]
+            if any(v not in description for v in values):
+                raise ValueError('RSS lacks Personal Agent fields or the self-check')
+            for page in (homepage, issue_page):
+                if any(v not in unescape(page) for v in values):
+                    raise ValueError('HTML lacks Personal Agent fields or the self-check')
 
 
 def check(root, day, live=False, site_url=None):
@@ -64,6 +72,15 @@ def check(root, day, live=False, site_url=None):
     if config.get('daily_brief', {}).get('require_source_review'):
         review = json.loads((root / 'research/reviews' / f'{day}-{topic}.json').read_text())
         validate_coverage(root, topic, day, review)
+    from recall import enabled
+    from proactive import audit, checked_fields, export_issue, validate_inputs
+    project = enabled(config.get('daily_brief', {}), day)
+    if project:
+        for row in edition['items']:
+            checked_fields(row)
+        validate_inputs(edition['items'], review)
+        if edition.get('self_check') != audit(edition['items'], edition.get('direct_gap')):
+            raise ValueError('missing or stale Personal Agent self-check')
     names = ['index.html', f'issues/{day}.html', 'feed.xml']
     if live:
         if not site_url:
@@ -78,6 +95,8 @@ def check(root, day, live=False, site_url=None):
     else:
         def read(name): return (root / 'public' / name).read_text()
     check_pages(edition, *(read(name) for name in names))
+    if project and json.loads(read('latest.json')) != export_issue(edition):
+        raise ValueError('latest.json is not the selected edition')
     return {'date': str(day), 'items': len(edition['items']), 'verified': 'live' if live else 'local'}
 
 
