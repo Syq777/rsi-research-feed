@@ -6,6 +6,126 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>两台机器都有合格报告，为什么只放行一台？</title>
+      <link>https://www.qbitai.com/2026/12/519664.html</link>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519664.html</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>工单附件失效，审核助手暂扣了 M043。复盘后，它改用报告编号查质检台账，发现这台机器 10:45 换件，11:20 复检合格，可以放行。另一台 M042 的合格报告早于换件，仍要暂扣。
+为什么读：把这两台机器一起留给下一版做回归测试，就能查出助手有没有把“找到报告”误当成“符合放行条件”。
+原文发布：2026-12-26 · 量子位 · openJiuwen 案例
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>量子位 · openJiuwen 案例</category>
+    </item>
+    <item>
+      <title>七次正确判定无解，四次在另一道有解题里也这样答</title>
+      <link>https://arxiv.org/abs/2612.40487</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40487</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究者给终端助手安排了成对的任务。有七次，助手正确判断无解。其中四次，它在配对的有解任务中看到了完全相同的返回，也做出了同样的判断。两道题的区别藏在它没查过的那项结果里。
+为什么读：可以留下前面查工具的步骤，先别把最后那句“无解”教给下一版。用漏掉的那次查询出一道新题。
+原文发布：2026-12-24 · arXiv · Same Trace, Opposite Outcomes
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>arXiv · Same Trace, Opposite Outcomes</category>
+    </item>
+    <item>
+      <title>给同一份代码改两遍，才能看出那条教训值多少</title>
+      <link>https://arxiv.org/abs/2612.36782</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36782</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DCB 让一组带着复盘建议改代码，另一组不看建议也改一次。用这办法检验一种竞价纸牌游戏里的 528 条建议，44.7% 对应的改版显著更好，38.3% 反而显著更差。部分有害建议被留下来，提醒后续版本别再犯。
+为什么读：让对照组也有一次重写机会，才能看出收益有多少来自那条建议。
+原文发布：2026-12-22 · arXiv · DCB
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>arXiv · DCB</category>
+    </item>
+    <item>
+      <title>查数助手说一次就找齐了字段，第一步却是列目录</title>
+      <link>https://github.com/malloydata/publisher/pull/3071</link>
+      <guid isPermaLink="true">https://github.com/malloydata/publisher/pull/3071</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Malloy 原先从第一次正式搜索开始计数，漏掉了助手先列目录的那次调用。团队把两个指标分开记。即使答案全对，也可以让优化程序继续试，看看能否更早找到所需字段。
+为什么读：给查数助手分开记“答对了”和“第一步就找齐了”。缺少工具返回记录时，先标未知。
+原文发布：2026-12-22 · Malloy · Publisher
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>Malloy · Publisher</category>
+    </item>
+    <item>
+      <title>练习时多找出六个缺陷，这条审查规则还是被否了</title>
+      <link>https://github.com/rjmurillo/ai-agents/pull/8295</link>
+      <guid isPermaLink="true">https://github.com/rjmurillo/ai-agents/pull/8295</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一条新规则把开发集上的缺陷检出数从 12 个提高到 18 个。换到提前留出的 11 个缺陷，每个审七遍，原版共检出 47 次，新版 43 次。项目保留了回放测试，没把这条规则交给下一版。
+为什么读：同一个缺陷审七遍，能估计结果有多不稳定。判断能不能迁移，样本仍然只有 11 个缺陷。
+原文发布：2026-12-20 · rjmurillo · ai-agents
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>rjmurillo · ai-agents</category>
+    </item>
+    <item>
+      <title>第二次检查该查哪里，真需要助手自己选吗？</title>
+      <link>https://github.com/JDeun/relational-tool-memory/pull/313</link>
+      <guid isPermaLink="true">https://github.com/JDeun/relational-tool-memory/pull/313</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>同样只查两次，研究者让一组自己挑第二次检查的位置，另一组固定在第一步换个输入再查。在 480 个留出请求上，自选组胜过常规查法，但相对固定查法的优势太小，没达到预先约定的采用标准。
+为什么读：给自动探索加一个简单又有针对性的对手，才能判断值钱的是多查这一步，还是学会了挑哪一步查。
+原文发布：2026-12-15 · JDeun · Relational Tool Memory
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>JDeun · Relational Tool Memory</category>
+    </item>
+    <item>
+      <title>同一版程序，原题再做一遍，34 个候选里淘汰了 7 个</title>
+      <link>https://arxiv.org/abs/2612.32088</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32088</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>EGM 让助手每轮挑一两个问题来修。初审过关的版本用同一批题重新跑，再按两次平均表现筛选。12 次搜索中，34 个过了初审的候选，有 7 个没能留下。
+为什么读：预算不够给每一版都重测时，先把复测机会留给准备接替旧版的候选。
+原文发布：2026-12-19 · arXiv · Evidence-Gated Memory
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>arXiv · Evidence-Gated Memory</category>
+    </item>
+    <item>
+      <title>句子里出现了关键词，助手就该用这项技能吗？</title>
+      <link>https://learnetto.com/evaluate-ai-agent-skills</link>
+      <guid isPermaLink="true">https://learnetto.com/evaluate-ai-agent-skills</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>这份评测指南建议出两道方向相反的题。一道不用熟悉的关键词，但确实需要这项技能。另一道保留关键词，却只需要做相邻的事。选对技能以后，还要另测任务是否完成。
+为什么读：把选错技能和选对却做错分开，下一轮才知道该改触发条件，还是改技能里的操作步骤。
+原文发布：2026-12-25 · Learnetto
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>Learnetto</category>
+    </item>
+    <item>
+      <title>把票价表换一张，看助手学会了算法还是背下了数字</title>
+      <link>https://github.com/saptarshihalder/Microcosm/commit/71f5cdcaadd31e46fd70d0b287bac2b0dc64fbc5</link>
+      <guid isPermaLink="true">https://github.com/saptarshihalder/Microcosm/commit/71f5cdcaadd31e46fd70d0b287bac2b0dc64fbc5</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 Microcosm 的模拟小镇里，助手把退票办法写成小程序。验证器会改手续费和分档门槛，再拿旧票据回测。一旦算错，就把输入、应退金额和实际结果交回去，让助手重写。
+为什么读：可以给业务测试加一份改过费率的价目表。数字一变，写死在代码里的旧口径就藏不住了。
+原文发布：2026-12-11 · Microcosm
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>Microcosm</category>
+    </item>
+    <item>
+      <title>按技能说明出题效果很好，换成独立任务呢？</title>
+      <link>https://skills-hub.ai/blog/agent-skills-small-local-models-arena-findings-2026</link>
+      <guid isPermaLink="true">https://skills-hub.ai/blog/agent-skills-small-local-models-arena-findings-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Skills-Hub 先用技能文档里的知识出题，看到明显提升。后来团队用三个本地模型重测 30 项独立开发任务。装上技能后，得分差异没超出波动范围，每次运行的 Token 用量中位数却从 2.41 万增至 5.63 万。
+为什么读：下一批验收题可以从没参与编写技能的项目里抽。30 个任务还不足以排除小幅收益。
+原文发布：2026-12-07 · Skills-Hub
+本期：RSI 十条｜只改一个条件，答案该不该跟着变？
+关键词：反例测试、轨迹回放、停止条件、留出任务</description>
+      <category>Skills-Hub</category>
+    </item>
+    <item>
       <title>13 道出过错的题，有 10 道先该查接口和步数</title>
       <link>https://www.ai21.com/blog/stop-tuning-agents-by-hand-harness-optimizer/</link>
       <guid isPermaLink="true">https://www.ai21.com/blog/stop-tuning-agents-by-hand-harness-optimizer/</guid>
@@ -2284,126 +2404,6 @@
 本期：RSI 十条｜从真实运行里学点什么
 关键词：运行轨迹、后训练、网页智能体、科研审计</description>
       <category>Redwood Research · Keshav Shenoy</category>
-    </item>
-    <item>
-      <title>研发已经在加速，监督能否跟上？</title>
-      <link>https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</link>
-      <guid isPermaLink="true">https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>英国 AISI 在 11 月 29 日信函中汇总 AI 研发自动化与监控的证据，11 月 30 日公开。它认为研发提速值得严肃对待，但完全无人参与的 RSI 仍高度不确定；多项数据来自企业自报或经删减的第三方评估。
-为什么读：把政府评估中的已观察事实、推断和证据限制分开读，避免把研发提效直接当成递归突破。
-原文发布：2026-11-30 · 英国 AI Security Institute
-本期：RSI 十条｜从真实运行里学点什么
-关键词：运行轨迹、后训练、网页智能体、科研审计</description>
-      <category>英国 AI Security Institute</category>
-    </item>
-    <item>
-      <title>要让答案变好，判分的人也得学</title>
-      <link>https://arxiv.org/abs/2612.02431</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.02431</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>EvalOpt 固定基础模型权重，从人类偏好中挑出分歧样例，迭代评测程序，并保留在验证集上表现最好的版本。作者报告它在 19 个领域更贴近人类判断，盲评也更偏好其引导产生的输出。
-为什么读：将评测器本身纳入改进与独立验收，避免生成器反复迎合一个有偏差的评分规则。
-原文发布：2026-12-01 · arXiv · cs.AI
-本期：RSI 十条｜从真实运行里学点什么
-关键词：运行轨迹、后训练、网页智能体、科研审计</description>
-      <category>arXiv · cs.AI</category>
-    </item>
-    <item>
-      <title>代码跑通之后，工程师愿不愿意合并？</title>
-      <link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
-      <guid isPermaLink="true">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>DeepMind 的 Melvin Johnson 和 Omar Sanseviero 谈后训练：代码正确之外，还要评价是否适合合并；产品运行框架的改动、内部使用反馈，也会回到训练过程。内容是团队访谈，未提供可独立复核的完整实验。
-为什么读：重点听 9:38 的工程验收和 18:27 后的产品反馈，理解“用户愿意用”怎样进入训练目标。
-原文发布：2026-12-01 · Latent Space · Google DeepMind 访谈
-本期：RSI 十条｜从真实运行里学点什么
-关键词：运行轨迹、后训练、网页智能体、科研审计</description>
-      <category>Latent Space · Google DeepMind 访谈</category>
-    </item>
-    <item>
-      <title>工单处理完了，数据库可能已经错了</title>
-      <link>https://arxiv.org/abs/2612.01881</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.01881</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>EnterpriseSim 用 PostgreSQL 构建跨部门任务，加入超时、并发修改等干扰，直接检查数据库状态并支持确定性回放。摘要指出完成用户请求不等于安全写入；单智能体提交校验也不能代替多写入者之间的锁。
-为什么读：把退款重试、并发覆盖等真实故障纳入评测，验收系统状态，而不只听智能体说任务已完成。
-原文发布：2026-12-01 · arXiv · cs.AI
-本期：RSI 十条｜从真实运行里学点什么
-关键词：运行轨迹、后训练、网页智能体、科研审计</description>
-      <category>arXiv · cs.AI</category>
-    </item>
-    <item>
-      <title>除了训练智能体，网站本身也在改</title>
-      <link>https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet</link>
-      <guid isPermaLink="true">https://www.bvp.com/news/ora-building-the-agent-experience-layer-of-the-internet</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Bessemer 介绍其投资的 Ora：识别智能体的访问意图，提供适合搜索或交易的交互入口，并记录任务在哪一步失败。文章勾勒网站基础设施的新方向；效率数字来自投资方介绍，没有独立验证。
-为什么读：从网站经营者一侧看智能体落地，分清模型能力提升与交互环境改造分别贡献了什么。
-原文发布：2026-12-02 · Bessemer Venture Partners · Ora
-本期：RSI 十条｜从真实运行里学点什么
-关键词：运行轨迹、后训练、网页智能体、科研审计</description>
-      <category>Bessemer Venture Partners · Ora</category>
-    </item>
-    <item>
-      <title>存下运行记录，还要接上实际结果</title>
-      <link>https://www.langchain.com/blog/the-agent-lake</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/the-agent-lake</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>LangChain 介绍把运行轨迹与用户反馈、合并的 PR 等结果关联存储，再用评测和检索归类失败、提出修改或筛出训练数据。它强调一段对话与一个结果未必一一对应；产品效果主要来自内部测量。
-为什么读：检查自己的日志是否只记过程、没记结果：缺少结果归因，就难判断一次修改究竟有没有用。
-原文发布：2026-11-24 · LangChain · Sam Crowder
-本期：RSI 十条｜从真实运行里学点什么
-关键词：运行轨迹、后训练、网页智能体、科研审计</description>
-      <category>LangChain · Sam Crowder</category>
-    </item>
-    <item>
-      <title>研究提速多少，要把人时和算力分开算</title>
-      <link>https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>METR 随机分配模型，让参与者优化同一份微调脚本，并比较人机协作与自主运行。新模型的人时收益点估计更高，但样本小、差异未达统计显著；单个脚本任务也不能代表整个科研流程。
-为什么读：看研究提效实验怎样控制任务与预算，避免把跑得快直接等同于产出价值更高。
-原文发布：2026-11-30 · METR
-本期：RSI 十条｜进步要算清，证据要留住
-关键词：研究提效、开放训练、改进验收、证据溯源</description>
-      <category>METR</category>
-    </item>
-    <item>
-      <title>训练研究智能体，先搭一个能反复练习的搜索环境</title>
-      <link>https://allenai.org/blog/dr-tulu2</link>
-      <guid isPermaLink="true">https://allenai.org/blog/dr-tulu2</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Ai2 发布 DR Tulu 2 的模型、数据和训练框架：先收集文档，再在本地搜索环境中训练，加入干扰网页和较弱检索器，让智能体练习找证据。作者报告可迁移到真实网页搜索，结论限于所测任务。
-为什么读：借鉴可控、低成本的训练环境设计，同时检查模拟环境是否把真实任务变得过于容易。
-原文发布：2026-12-01 · Allen AI（Ai2）
-本期：RSI 十条｜进步要算清，证据要留住
-关键词：研究提效、开放训练、改进验收、证据溯源</description>
-      <category>Allen AI（Ai2）</category>
-    </item>
-    <item>
-      <title>这轮涨了分，下轮为什么又丢了？</title>
-      <link>https://arxiv.org/abs/2611.39847</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.39847</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>研究在三个对话记忆基准上区分评测噪声、修改误伤和跨轮修复流失：同一系统重测也会换一批错题，修改共享组件还可能破坏原本答对的问题。作者用重复核验和成对验收改善稳定性。
-为什么读：追踪每道题的修复与退步，检查所谓自我改进能否积累，而不只看总分的一次上涨。
-原文发布：2026-11-29 · arXiv · cs.AI
-本期：RSI 十条｜进步要算清，证据要留住
-关键词：研究提效、开放训练、改进验收、证据溯源</description>
-      <category>arXiv · cs.AI</category>
-    </item>
-    <item>
-      <title>从论文里提数字，也要留下能回查的位置</title>
-      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>DeepMind 的文献工具先与研究者确定字段、单位和条件，再从正文、图表及附件提取数据，保留原文与页码或单元格位置；引用检查另核对文献是否支持论断。这是工具方报告，仍需人工复核。
-为什么读：把“给个链接”推进到逐条数据可溯源，看看科研资料库该怎样设计验收和纠错入口。
-原文发布：2026-12-01 · Google DeepMind
-本期：RSI 十条｜进步要算清，证据要留住
-关键词：研究提效、开放训练、改进验收、证据溯源</description>
-      <category>Google DeepMind</category>
     </item>
   </channel>
 </rss>

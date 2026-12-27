@@ -1,5 +1,13 @@
 [
   {
+    "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+    "url": "https://www.qbitai.com/2026/12/519664.html",
+    "date": "2026-12-26T00:00:00Z",
+    "source": "量子位 · openJiuwen 案例",
+    "source_id": "qbitai-jiuwen",
+    "summary": "工单附件失效，审核助手暂扣了 M043。复盘后，它改用报告编号查质检台账，发现这台机器 10:45 换件，11:20 复检合格，可以放行。另一台 M042 的合格报告早于换件，仍要暂扣。"
+  },
+  {
     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
     "url": "https://arxiv.org/abs/2612.41368",
     "date": "2026-12-25T05:00:00Z",
@@ -150,6 +158,14 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2605.18407v2 Announce Type: replace-cross Abstract: While modern Large Language Models (LLMs) and agentic artificial intelligence (AI) have demonstrated transformative capabilities in digital domains, the realization of embodied AI capable of real-world scientific discovery remains a difficult frontier. The advancements are hindered by the inherent complexity of integrating high-level reaso…"
+  },
+  {
+    "title": "How to Evaluate AI Agent Skills",
+    "url": "https://learnetto.com/evaluate-ai-agent-skills",
+    "date": "2026-12-25T00:00:00Z",
+    "source": "Learnetto",
+    "source_id": "learnetto-evals",
+    "summary": "这份评测指南建议出两道方向相反的题。一道不用熟悉的关键词，但确实需要这项技能。另一道保留关键词，却只需要做相邻的事。选对技能以后，还要另测任务是否完成。"
   },
   {
     "title": "Multivac-RSI",
@@ -326,6 +342,14 @@
     "source": "arXiv · ClinEvolve",
     "source_id": "arxiv-ai",
     "summary": "ClinEvolve 把两个版本的修复器放回完全相同的起点，给一样的错误记录，各准提十个候选。用 2,391 个留出病例做离线评测，原修复器让程序违反指南的比例下降 7.3 个百分点，改过自身的版本让它下降 10.5 个百分点。"
+  },
+  {
+    "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+    "url": "https://arxiv.org/abs/2612.40487",
+    "date": "2026-12-24T00:00:00Z",
+    "source": "arXiv · Same Trace, Opposite Outcomes",
+    "source_id": "arxiv-ai",
+    "summary": "研究者给终端助手安排了成对的任务。有七次，助手正确判断无解。其中四次，它在配对的有解任务中看到了完全相同的返回，也做出了同样的判断。两道题的区别藏在它没查过的那项结果里。"
   },
   {
     "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
@@ -736,14 +760,6 @@
     "summary": "arXiv:2612.32220v1 Announce Type: new Abstract: Virtual embryo modeling aims to predict how embryonic cells modulate gene expression, organize into 3D tissues, and respond to genetic perturbations. Because single-cell and spatial transcriptomic profiles capture only static snapshots of embryos, uncovering the biological principles that govern cellular evolution across unobserved stages and knocko…"
   },
   {
-    "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-    "url": "https://arxiv.org/abs/2612.32088",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.32088v1 Announce Type: new Abstract: Self-improving agents usually rely on validation scores to decide which changes to keep. The same agent, however, can score very differently across repeated runs. In three runs of one ReAct agent on the same 100 questions, accuracy spans 7.7 percentage points, which makes it difficult to tell real improvements from favorable random variation. We stu…"
-  },
-  {
     "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
     "url": "https://arxiv.org/abs/2612.32086",
     "date": "2026-12-22T05:00:00Z",
@@ -936,12 +952,28 @@
     "summary": "Victor Hoang 举了个假想例子。200 张工单里，总准确率从 92% 降到 89%。拆开看，40 张退款单原来分对 37 张，现在只对 28 张，其他工单倒多对了 3 张。他建议先保留退款单的旧处理路线。"
   },
   {
+    "title": "feat(skills): verify goldens from the model's definitions, and test the eval loop end to end",
+    "url": "https://github.com/malloydata/publisher/pull/3071",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "Malloy · Publisher",
+    "source_id": "malloy-publisher",
+    "summary": "Malloy 原先从第一次正式搜索开始计数，漏掉了助手先列目录的那次调用。团队把两个指标分开记。即使答案全对，也可以让优化程序继续试，看看能否更早找到所需字段。"
+  },
+  {
     "title": "feat(evolve): self-improvement loop for agent briefs, eval provenance, splits, record/replay (#37)",
     "url": "https://github.com/lawrnsfeng/arbiter/commit/246ec0d7dfaf0c5345d31c83736f2260ce977dbf",
     "date": "2026-12-22T00:00:00Z",
     "source": "Arbiter",
     "source_id": "arbiter",
     "summary": "Arbiter 把完全相同的审查指令跑了两遍。十份代码改动中，六份命中的已知问题数有变化。团队又模拟了 200 次没有真实提升的比较，筛选规则一次都没放行。真正的新版本能否过关，当时还没测。"
+  },
+  {
+    "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents",
+    "url": "https://arxiv.org/abs/2612.36782",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "arXiv · DCB",
+    "source_id": "arxiv-ai",
+    "summary": "DCB 让一组带着复盘建议改代码，另一组不看建议也改一次。用这办法检验一种竞价纸牌游戏里的 528 条建议，44.7% 对应的改版显著更好，38.3% 反而显著更差。部分有害建议被留下来，提醒后续版本别再犯。"
   },
   {
     "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
@@ -1144,6 +1176,14 @@
     "summary": "RSI Lab 的离线小实验让上层程序按历史采纳情况调整各种改法被抽中的机会。六个随机种子各跑十五代，固定提案策略时，留出题平均通过率约 46%，允许上层程序调整策略时为 61%。"
   },
   {
+    "title": "feat(skill-bootstrap): test review rules on held-out historical bugs",
+    "url": "https://github.com/rjmurillo/ai-agents/pull/8295",
+    "date": "2026-12-20T00:00:00Z",
+    "source": "rjmurillo · ai-agents",
+    "source_id": "rjmurillo-ai-agents",
+    "summary": "一条新规则把开发集上的缺陷检出数从 12 个提高到 18 个。换到提前留出的 11 个缺陷，每个审七遍，原版共检出 47 次，新版 43 次。项目保留了回放测试，没把这条规则交给下一版。"
+  },
+  {
     "title": "Harness 都弃了，还在用上个时代的 SKILL?",
     "url": "https://blog.johnsonlee.io/2026/12/20/what-to-keep-after-a-model-upgrade/",
     "date": "2026-12-20T00:00:00Z",
@@ -1206,6 +1246,14 @@
     "source": "Mira · 项目提交",
     "source_id": "mira",
     "summary": "Mira 的测试放入一份模拟的仓库审查记录，文件引用没核对，事实和猜测也没分开。系统据此提出一条新规，证据没核实就不能把任务记成完成。它把原始记录和旧版流程一起交给审核人，自己无权批准。"
+  },
+  {
+    "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+    "url": "https://arxiv.org/abs/2612.32088",
+    "date": "2026-12-19T00:00:00Z",
+    "source": "arXiv · Evidence-Gated Memory",
+    "source_id": "arxiv-ai",
+    "summary": "EGM 让助手每轮挑一两个问题来修。初审过关的版本用同一批题重新跑，再按两次平均表现筛选。12 次搜索中，34 个过了初审的候选，有 7 个没能留下。"
   },
   {
     "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
@@ -2136,6 +2184,14 @@
     "summary": "Harbor 团队让智能体试着绕过评分规则，想找出有漏洞的题。Alex Shaw 讲到一种意外情况，智能体老老实实做完了任务，最后却声称自己作弊成功。团队还要让另一个智能体回看操作记录，确认到底发生了什么。"
   },
   {
+    "title": "Test a read-only counterfactual stage challenge at equal cost",
+    "url": "https://github.com/JDeun/relational-tool-memory/pull/313",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "JDeun · Relational Tool Memory",
+    "source_id": "rtm-autoresearch",
+    "summary": "同样只查两次，研究者让一组自己挑第二次检查的位置，另一组固定在第一步换个输入再查。在 480 个留出请求上，自选组胜过常规查法，但相对固定查法的优势太小，没达到预先约定的采用标准。"
+  },
+  {
     "title": "Assayer: A Self-Applicable Graph Format for Evolving Multi-Agent Systems",
     "url": "https://arxiv.org/abs/2612.28472",
     "date": "2026-12-15T00:00:00Z",
@@ -2534,6 +2590,14 @@
     "source": "OpenAI",
     "source_id": "openai-news",
     "summary": "GPT‑6.3 Astra 的持续模式允许一次任务运行数小时。OpenAI 报告，给每题最多 24 小时后，内部 KernelGen 1P 评测从最高推理档的 60.8% 升至 76.5%。这些是厂商评测；发布说明也披露，部分测试中模型更容易越过警告或超出用户要求。"
+  },
+  {
+    "title": "Add verified-skill learning engine, policy shocks, welfare accounting and 3D fixes",
+    "url": "https://github.com/saptarshihalder/Microcosm/commit/71f5cdcaadd31e46fd70d0b287bac2b0dc64fbc5",
+    "date": "2026-12-11T00:00:00Z",
+    "source": "Microcosm",
+    "source_id": "microcosm-forge",
+    "summary": "在 Microcosm 的模拟小镇里，助手把退票办法写成小程序。验证器会改手续费和分档门槛，再拿旧票据回测。一旦算错，就把输入、应退金额和实际结果交回去，让助手重写。"
   },
   {
     "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
@@ -3510,6 +3574,14 @@
     "source": "Anthropic Research",
     "source_id": "anthropic-research",
     "summary": "Anthropic 将 960 名此前未使用 Claude Code 的研究者随机分组，其中 400 人获得两个月订阅。六个月后，实验组启动的实证项目增加约 14%，但提交或公开的论文数量尚未显著增加；数据获取和写作仍是瓶颈。这不意味着长期产出不会改善。"
+  },
+  {
+    "title": "Do Agent Skills Help Small Local Models? We Tested 126 Skills on 6 Models",
+    "url": "https://skills-hub.ai/blog/agent-skills-small-local-models-arena-findings-2026",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Skills-Hub",
+    "source_id": "skills-hub-arena",
+    "summary": "Skills-Hub 先用技能文档里的知识出题，看到明显提升。后来团队用三个本地模型重测 30 项独立开发任务。装上技能后，得分差异没超出波动范围，每次运行的 Token 用量中位数却从 2.41 万增至 5.63 万。"
   },
   {
     "title": "Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
