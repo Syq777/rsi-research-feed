@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28",
+  "status": "in_progress",
+  "objective": "12 月 28 日 RSI 每日精选与 RSS 上线核验",
+  "completed": [
+    "核对 main 851c4f4、七领域与 302 个来源，保留三个历史未跟踪文件。balance.py 的含当日七天窗有 6 期 60 条、论文 19 条，28 天 216 条，部分日期缺刊。今天首次执行主动推荐规则，过往未标新领域。",
+    "217 个动态入口已全部尝试，9 项缺少地址。185 个取得公开页面或题录，23 个需浏览器，8 个受限，1 个部分付费。21,987 条链接经七组标题检索得到 151 条去重线索，漏推与误推一组为零，需补检正文与不同说法。八个会议及两本期刊均有题录，CHI、KDD 达到返回上限。Sakana 论文目录 27 条无变化，三个重点仓库最新公开提交分别在 11 月 13 日、4 日和 5 日。",
+    "记录 226 项来源、七组实际检索和 40 条去重候选。按取舍依据，14 条查原文或相关章节，23 条查摘要，3 条凭题录日期排除。10 条入选均核过原文，已核前七期同文、同事件。12 月 27 日未发布的试跑样本有 4 条经重新核查后采用，其中视频提醒换用早晚和漏报分解。",
+    "生成《RSI 十条｜这条提醒不发，用户还会回来吗？》和有原文链接的研究笔记。直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 6 条，论文 4 条。分开观察用户是否需要帮助、此刻是否应介入和消息带来的增量。",
+    "45 项单测通过，13 个订阅端点更新成功。check_daily 本地核验通过。另核对首页与期刊的标题、关键词、周重点和自检，前七期去重与往期互链，RSS 前十顺序与摘要、latest.json 全部导出字段和 302 项来源表，226 项有今日检查记录。"
+  ],
+  "evidence": [
+    "docs/personal-agent.md",
+    "topics/rsi.json",
+    "research/source-audits/2026-12-02-rsi.json",
+    "research/polls/2026-12-28-rsi.json",
+    "research/recall/2026-12-28-rsi.json",
+    "weeks/2026-W53-rsi.json",
+    "research/reviews/2026-12-28-rsi.json",
+    "editorial/rsi.json",
+    "editions/rsi/2026-12-28.json",
+    "research/2026-12-28-rsi.md",
+    "public/issues/2026-12-28.html",
+    "public/index.html",
+    "public/feed.xml",
+    "public/latest.json",
+    "public/sources.html",
+    "public/sources.csv"
+  ],
+  "stage": "verified_local",
+  "next": "推送并跟踪构建、部署与线上核对。"
+}
