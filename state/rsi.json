@@ -400,14 +400,6 @@
     "summary": "arXiv:2612.37014v1 Announce Type: cross Abstract: Label-free self-improvement rewards a language model for agreeing with itself. This breaks down on systematic errors: when the model counts both ends of every date interval, its majority answer is the error, and the reward reinforces it. We show that no reward computed from the model alone can correct such errors in general, and that a label can,…"
   },
   {
-    "title": "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents",
-    "url": "https://arxiv.org/abs/2612.36417",
-    "date": "2026-12-23T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.36417v1 Announce Type: new Abstract: Social Proactive Intelligence (SPI) is the capacity of embodied agents to transcend mere task completion, enabling them to perceive nuanced social contexts and act in accordance with social conventions. However, most existing embodied agents fall short of truly understanding or proactively applying the social norms demanded by SPI. Drawing on Social…"
-  },
-  {
     "title": "Use, but Verify: The Promise and Limits of AI in Psychological Research",
     "url": "https://arxiv.org/abs/2612.36309",
     "date": "2026-12-23T05:00:00Z",
@@ -550,6 +542,14 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2601.21609v2 Announce Type: replace Abstract: Agentic recommender systems leverage Large Language Models (LLMs) to model complex user behaviors and support personalized decision-making. However, existing methods primarily model preference changes based on explicit user-item interactions, which are sparse, noisy, and unable to reflect the real-time, mutual influences among users and items. T…"
+  },
+  {
+    "title": "One-to-One (1:1) Marketing for Consumer Apps, Explained",
+    "url": "https://trophy.so/blog/one-to-one-marketing",
+    "date": "2026-12-23T00:00:00Z",
+    "source": "Trophy",
+    "source_id": "trophy",
+    "summary": "Trophy 分析了 14,652 位首周恰好活跃三天的新用户，只在头三天使用的人，次周活跃率为 28%，最后两天里还用过的人为 52%。"
   },
   {
     "title": "FabOps-RSI — Semiconductor Fab Private Cloud Chaos Testing and Diagnostic Harness Evolution",
@@ -984,6 +984,14 @@
     "summary": "在 Omni-MMI 视频测试中，两版助手分别发出 196 和 195 次提醒，准时的从 98 次增至 114 次。新版纠正了 18 次过早提醒，但原先准时的有 1 次变晚、1 次漏发。"
   },
   {
+    "title": "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents",
+    "url": "https://arxiv.org/abs/2612.36417",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "arXiv · EvolveSPI",
+    "source_id": "pa-hc",
+    "summary": "在 RobotEQ 的行为判断中，Qwen3-VL-8B 只积累经验时宏平均 F1 为 71.88%，同时改进规则生成和检索时为 76.79%，到第五轮已看不到进一步收益。"
+  },
+  {
     "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
     "url": "https://arxiv.org/abs/2612.36177",
     "date": "2026-12-22T00:00:00Z",
@@ -1136,6 +1144,14 @@
     "summary": "arXiv:2604.13828v2 Announce Type: replace Abstract: User simulators are essential for the scalable training and evaluation of interactive AI systems. However, existing approaches often rely on shallow user profiling, struggle to maintain persona consistency over long interactions, and are largely limited to English or single-domain settings. We present MUSE, a multi-domain Chinese user simulation…"
   },
   {
+    "title": "Amazon and Instinct partner to make agentic shopping easier",
+    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "Amazon · Instinct",
+    "source_id": "amazon-instinct",
+    "summary": "Amazon 介绍，Instinct 可以记住用户偏好的商店，等对话涉及购物时再引入商品建议，识别买点的准确率无量化证据。"
+  },
+  {
     "title": "feat(experience): default P0/P1 switches on with opt-out and ablation metrics",
     "url": "https://github.com/pittcat/s2t-memory/commit/1c393d43723d90ee57f171b35253dfc873ede132",
     "date": "2026-12-21T00:00:00Z",
@@ -1182,6 +1198,14 @@
     "source": "arXiv · 休眠用户推荐研究",
     "source_id": "pa-ir",
     "summary": "用 H&M 的回流用户记录做回放，三个时间窗里有 91.91% 至 93.80% 的目标商品，都排不进前十，因为至少十件商品在两种相似度和热度上都不输给它。"
+  },
+  {
+    "title": "Beyond the Click Path: Cross-Entry Order Supervision for Conversion Rate Prediction",
+    "url": "https://arxiv.org/abs/2612.33820",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "美团 · CEOS",
+    "source_id": "pa-ir",
+    "summary": "美团把曝光后没点击、却从别处下单的记录用于训练，三个业务各做一周线上 A/B，相比原排序模型，收入分别提高 2.3%、4.1% 和 3.9%。"
   },
   {
     "title": "基于 SkillOpt 的 Agent Harness 自进化与元评测",
@@ -1278,6 +1302,14 @@
     "source": "LangChain · Nathan Drezner",
     "source_id": "langchain",
     "summary": "LangChain 的示例让助手白天随手记，夜间另开会话整理。能从日期和出处确认的更正才写进长期记忆。判断不了的留在原处。即使整理完，也只删已经写入成功的那几条，免得抹掉别的会话刚记下的内容。"
+  },
+  {
+    "title": "EdTech Retention: Email and Push for Study Apps",
+    "url": "https://trophy.so/blog/edtech-retention",
+    "date": "2026-12-19T00:00:00Z",
+    "source": "Trophy",
+    "source_id": "trophy",
+    "summary": "Trophy 观察了 62,415 位连续 30 天无活动且未收到该平台邮件或推送的用户，随后 90 天学习类应用平均约有 44% 的人回来，其他消费应用约为 22%。"
   },
   {
     "title": "Ben Holmes on getting serious about evals",
@@ -1534,6 +1566,14 @@
     "source": "arXiv",
     "source_id": "arxiv-cl",
     "summary": "广告主说起旧账号时，客服还得靠它找到当年的广告。团队让写入程序区分“又开了一个”和“已经换成另一个”。换号后旧记录仍可查，并指向新账号。两周 A/B 测试中，抽查的回访客户回复里，把旧信息当现状的比例从 11.4% 降到 2.3%。"
+  },
+  {
+    "title": "\"I Don't Like That, Show Me Less\": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better",
+    "url": "https://arxiv.org/abs/2612.30589",
+    "date": "2026-12-18T00:00:00Z",
+    "source": "arXiv · Instagram 用户研究",
+    "source_id": "pa-hc",
+    "summary": "在一次 Instagram 工作坊里，低龄组有 1 对参与者用评论要求少看此类内容，使用网页版的 3 对参与者都无法使用“减少推荐”功能。"
   },
   {
     "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
@@ -2464,6 +2504,14 @@
     "summary": "Voina 用五道旧题检查助手能否遵守约定。助手在账单确认这题上越了界。作者追查发现，测试没带上项目里已有的说明。补回文件，五题全过。作者另测了一条新提醒，也没看到得分变化。"
   },
   {
+    "title": "The biggest upgrade to Gemini Live yet",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "Google · Gemini Live",
+    "source_id": "google-gemini-live",
+    "summary": "Google 介绍，Gemini Live 会在谈话停顿时报告进度，挂断后任务完成则发通知，哪种方式更少打扰仍无量化证据。"
+  },
+  {
     "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
     "url": "https://arxiv.org/abs/2612.23467",
     "date": "2026-12-14T00:00:00Z",
@@ -2878,6 +2926,14 @@
     "source": "Latent Space × Syntax.fm · Fabian Hedin",
     "source_id": "latent-space",
     "summary": "Lovable 联合创始人 Fabian Hedin 讨论并行 Agent、运行环境分叉和产品试验：编译通过只是近处的反馈，用户是否获得价值要靠更长的观察。他也介绍了为大规模预览节省内存而重写构建工具的经历。内容来自访谈文字稿，工程效果为团队自述。"
+  },
+  {
+    "title": "Robust best arm identification",
+    "url": "https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Booking.com",
+    "source_id": "pa-booking",
+    "summary": "Booking.com 团队在四选一的模拟中加入随机变化的背景，设定 10% 的错误上限时，稳健方法所需样本约为无漂移情形下基准方法的 7 倍。"
   },
   {
     "title": "Deep Learning #3: Recursive Self-Improvement, in Small Deterministic Experiments",
@@ -3632,6 +3688,14 @@
     "summary": "arXiv:2607.01480v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR), along with recent selfdistillation variants such as SDPO, evaluates each rollout against a verifier and updates the policy from that episode-level signal. However, the richer procedural information in the rollout is rarely retained or reused. Across episodes and epochs, the model repeatedly…"
   },
   {
+    "title": "Yespo Updates: November 2026",
+    "url": "https://yespo.io/blog/yespo-updates-november-2026",
+    "date": "2026-12-07T00:00:00Z",
+    "source": "Yespo",
+    "source_id": "yespo",
+    "summary": "Yespo 记录了因系统限制无法启动的工作流，清空漏处理清单后仍能从事件历史查到错误，减少漏发的效果无量化证据。"
+  },
+  {
     "title": "Wiring Global GPU Compute Into One Fabric",
     "url": "https://www.primeintellect.ai/blog/prime-edge",
     "date": "2026-12-07T00:00:00Z",
@@ -3774,6 +3838,14 @@
     "source": "METR",
     "source_id": "metr",
     "summary": "METR 尝试解释困惑度趋势与 Agent 能力指标为何不同步：模型每个 token 的能力、以及利用更多输出 token 的方式，可能共同影响任务表现。作者用 15 个模型做探索性分析；输出长度只是粗略代理，这份研究笔记没有证明因果关系。"
+  },
+  {
+    "title": "PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent",
+    "url": "https://arxiv.org/abs/2612.08826",
+    "date": "2026-12-05T00:00:00Z",
+    "source": "arXiv · PIPA",
+    "source_id": "arxiv-ai",
+    "summary": "PIPA 固定当前情境，在不需要帮助的样本里，用本人画像时误报率为 29.6%，只用群体信息为 59.4%，错用他人画像达 99.5%。"
   },
   {
     "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",

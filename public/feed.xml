@@ -6,6 +6,227 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>同样活跃三天，最后一次使用差了好几天</title>
+      <link>https://trophy.so/blog/one-to-one-marketing</link>
+      <guid isPermaLink="true">https://trophy.so/blog/one-to-one-marketing</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Trophy 分析了 14,652 位首周恰好活跃三天的新用户，只在头三天使用的人，次周活跃率为 28%，最后两天里还用过的人为 52%。
+项目动作：把“首周活跃三天”按最后一次完成任务的时间拆开，在每组内随机留一部分人不发，比较下周多完成了多少任务。
+原文发布：2026-12-23 · Trophy
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　发现用户问题、评价推送策略
+证据类型　案例复盘
+风险或反例　这是各应用等权平均的观察结果。回访少的人可能已经办完了事，两组相差 24 个百分点，不能据此判断谁更容易被提醒叫回来。
+工业一手　产品复盘
+新增证据　上期看停发邮件后的回访，本次固定首周活跃天数，检验分组是否掩盖了不同的活跃轨迹。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>Trophy</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>没点这张卡片，却去搜索框里买了同一件商品</title>
+      <link>https://arxiv.org/abs/2612.33820</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.33820</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>美团把曝光后没点击、却从别处下单的记录用于训练，三个业务各做一周线上 A/B，相比原排序模型，收入分别提高 2.3%、4.1% 和 3.9%。
+项目动作：在授权范围内按用户和商品核对七天内的跨入口订单，把已购买标成需求已满足，并撤销还在排队的同款提醒。
+原文发布：2026-12-21 · 美团 · CEOS
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　挖掘未发现的买点、查漏推与误推、发现用户问题
+证据类型　线上 A/B
+风险或反例　实验比较的是两套排序模型。订单能证明用户买过，无法证明最初那次曝光促成了购买，七天也未必适合你的业务。
+新增证据　上期 Amazon 补的是同一入口迟到的点击。这里用户始终没点原卡片，另一入口的订单改变了标签。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>美团 · CEOS</category>
+      <category>直接相关</category>
+      <category>线上 A/B</category>
+      <category>挖掘未发现的买点</category>
+      <category>查漏推与误推</category>
+      <category>发现用户问题</category>
+    </item>
+    <item>
+      <title>用户特地留言，是想让这类内容消失</title>
+      <link>https://arxiv.org/abs/2612.30589</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.30589</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在一次 Instagram 工作坊里，低龄组有 1 对参与者用评论要求少看此类内容，使用网页版的 3 对参与者都无法使用“减少推荐”功能。
+项目动作：给每条建议留一个容易找到的“少推这类”入口，核对用户拒绝后，同一轮的评论和停留是否仍被计作偏好加分。
+原文发布：2026-12-18 · arXiv · Instagram 用户研究
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　发现用户问题、查漏推与误推、挖掘未发现的买点
+证据类型　案例复盘
+风险或反例　观察到的是操作和意图，研究者没有平台内部排序日志，评论是否真的让同类内容增多并未得到验证。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>arXiv · Instagram 用户研究</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+      <category>挖掘未发现的买点</category>
+    </item>
+    <item>
+      <title>一个月没做练习，可能只是考完了</title>
+      <link>https://trophy.so/blog/edtech-retention</link>
+      <guid isPermaLink="true">https://trophy.so/blog/edtech-retention</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Trophy 观察了 62,415 位连续 30 天无活动且未收到该平台邮件或推送的用户，随后 90 天学习类应用平均约有 44% 的人回来，其他消费应用约为 22%。
+项目动作：把用户主动提供的考试或交付日期记在任务上，分别统计周期内和周期外的自然回访，再决定何时试发下一次提醒。
+原文发布：2026-12-19 · Trophy
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　发现用户问题、评价推送策略、查漏推与误推
+证据类型　案例复盘
+风险或反例　不同应用的用户本来就不同，也可能收到别处的提醒。团队没逐人核实考试日期，无法用这两个比例推断离开的原因。
+工业一手　产品复盘
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>Trophy</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>把画像换成别人的，助手还知道什么时候该安静吗？</title>
+      <link>https://arxiv.org/abs/2612.08826</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.08826</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>PIPA 固定当前情境，在不需要帮助的样本里，用本人画像时误报率为 29.6%，只用群体信息为 59.4%，错用他人画像达 99.5%。
+项目动作：在脱敏回放中保留当前行为，分别配本人画像、群体先验和打乱的画像，查出哪些提醒只因一条旧偏好才触发。
+原文发布：2026-12-05 · arXiv · PIPA
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　查漏推与误推、评价推送策略、发现用户问题
+证据类型　离线实验
+风险或反例　数据来自 17 名用户的 904 次判断，阈值按留一用户法校准。刻意换人是压力测试，不能据此估算线上串号率。
+新增证据　上期 SIMPL 比较如何从历史识别时机，本次固定当前观察，只替换画像并报告不该介入时的误报率。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>arXiv · PIPA</category>
+      <category>直接相关</category>
+      <category>离线实验</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+      <category>发现用户问题</category>
+    </item>
+    <item>
+      <title>偏爱一家商店，就该在聊天时收到商品卡吗？</title>
+      <link>https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping</link>
+      <guid isPermaLink="true">https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Amazon 介绍，Instinct 可以记住用户偏好的商店，等对话涉及购物时再引入商品建议，识别买点的准确率无量化证据。
+项目动作：给同一条商店偏好配两段对话，一段在复盘上次购买，一段在挑替代品，检查助手能否只在后者提出选购建议。
+原文发布：2026-12-21 · Amazon · Instinct
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　挖掘未发现的买点、评价推送策略
+证据类型　案例复盘
+风险或反例　这是产品说明，没有披露触发阈值。连明确谈论商品都可能只是在售后咨询，更不能直接推断用户同意接收站外推送。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>Amazon · Instinct</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>挖掘未发现的买点</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>任务刚做好，等人说完还是发通知？</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Google 介绍，Gemini Live 会在谈话停顿时报告进度，挂断后任务完成则发通知，哪种方式更少打扰仍无量化证据。
+项目动作：发送前按任务编号复查通话状态和结果是否已读，若用户已在通话里听过结果，就取消队列里的完成通知。
+原文发布：2026-12-14 · Google · Gemini Live
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　案例复盘
+风险或反例　用户委托过的任务有明确预期。这套交付方式不能直接拿来决定是否推一件用户没提过的事。
+新增证据　上期视频实验看等待多久，这里增加了任务进行中用户离开原渠道的情形。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>Google · Gemini Live</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>让系统改写规则，也让它改挑选规则的办法</title>
+      <link>https://arxiv.org/abs/2612.36417</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36417</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 RobotEQ 的行为判断中，Qwen3-VL-8B 只积累经验时宏平均 F1 为 71.88%，同时改进规则生成和检索时为 76.79%，到第五轮已看不到进一步收益。
+项目动作：让两版助手看同样的错例，一版只加规则，另一版还可改检索条件，用未见场景里的误推、漏推和原本做对的样本决定是否保留改动。
+原文发布：2026-12-22 · arXiv · EvolveSPI
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　可迁移
+项目环节　评价推送策略、查漏推与误推
+证据类型　离线实验
+风险或反例　任务是判断机器人的举动是否合宜。实验没有测真实通知、长期留存或跨业务迁移，轮数也不能照搬。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>arXiv · EvolveSPI</category>
+      <category>可迁移</category>
+      <category>离线实验</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>晚上的用户更活跃，晚试的版本就更好？</title>
+      <link>https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0</link>
+      <guid isPermaLink="true">https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Booking.com 团队在四选一的模拟中加入随机变化的背景，设定 10% 的错误上限时，稳健方法所需样本约为无漂移情形下基准方法的 7 倍。
+项目动作：在同一时段内随机分配不发、稍后发和立即发，逐次记录分配概率，复盘时按概率加权，再比较同一观察窗的完成率。
+原文发布：2026-12-10 · Booking.com
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　可迁移
+项目环节　查漏推与误推、评价推送策略
+证据类型　模拟
+风险或反例　七倍来自两个不同环境的比较。方法假设背景对各组的影响相同，若下班后只有语音提醒更惹人烦，就需分时段单独估计。
+新增证据　上期考察跨设备分组污染，这次看分流比例随时间变化时怎样避免选错版本。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>Booking.com</category>
+      <category>可迁移</category>
+      <category>模拟</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>规则命中了，消息却没进发送队列</title>
+      <link>https://yespo.io/blog/yespo-updates-november-2026</link>
+      <guid isPermaLink="true">https://yespo.io/blog/yespo-updates-november-2026</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Yespo 记录了因系统限制无法启动的工作流，清空漏处理清单后仍能从事件历史查到错误，减少漏发的效果无量化证据。
+项目动作：按事件键核对触发、启动、发送和送达四个时间点，补发前再查任务是否已解决、提醒是否已过期。
+原文发布：2026-12-07 · Yespo
+本期：RSI 十条｜同样活跃三天，该发同一条提醒吗？
+关键词：活跃轨迹、跨入口下单、画像错配、误推审计
+相关性　可迁移
+项目环节　查漏推与误推、评价推送策略
+证据类型　案例复盘
+风险或反例　这张清单看不到从未触发规则的需求。补齐旧事件还可能把早已过时的建议发出去。
+今日十条中直接相关 7 条、可迁移 3 条、系统自我维护 0 条，工业一手 2 条，论文 4 条。</description>
+      <category>Yespo</category>
+      <category>可迁移</category>
+      <category>案例复盘</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
       <title>邮件打开率有 54%，到底多找回了多少人？</title>
       <link>https://trophy.so/blog/holdout-groups</link>
       <guid isPermaLink="true">https://trophy.so/blog/holdout-groups</guid>
@@ -2384,126 +2605,6 @@
 本期：RSI 十条｜改得更好，就更会改进吗？
 关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
       <category>ARC Prize · Mike Knoop</category>
-    </item>
-    <item>
-      <title>改 skill 之前，先确认用户的任务有没有做成</title>
-      <link>https://arxiv.org/abs/2612.04441</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04441</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>SkillTide 从生产会话和执行记录还原任务，把问题归因后局部修改技能，并对只读任务回放、对变更任务模拟和检查回归。作者报告六个月部署覆盖 30 个团队；最近三个月技能相关缺陷任务占比从 15.29% 降至 3.05%，属于该平台的部署观察。
-为什么读：学习怎样把零散反馈变成可复查案例，并让每次技能修改带上历史回归检查。
-原文发布：2026-12-02 · arXiv · 腾讯及合作者
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>arXiv · 腾讯及合作者</category>
-    </item>
-    <item>
-      <title>选模型，别只看榜单上那一个数</title>
-      <link>https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/</link>
-      <guid isPermaLink="true">https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Artificial Analysis 两位联合创始人讨论 v5 指标、私有测试与公开示例之间的取舍，以及参考运行框架如何影响结果。他们强调应按整个智能体任务比较质量、耗时和成本；这是评测方对自身方法的说明。
-为什么读：先听 25 分钟的测试公开范围和 44 分钟的运行框架，再对照自己的任务设计比较。
-原文发布：2026-12-04 · Latent Space · Artificial Analysis
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>Latent Space · Artificial Analysis</category>
-    </item>
-    <item>
-      <title>内部智能体用起来以后，权限系统也得跟上</title>
-      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex/</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Sierra 复用 Codex app server 构建内部平台，再用智能体并行实施权限改造、提交 PR 并通过浏览器验证。工程师称两天完成原估三个月的工作；三个月是反事实估算，不是随机对照得到的效率提升。
-为什么读：看清工程师在哪些环节定方案和验收，理解一套内部工具怎样在使用中继续改进。
-原文发布：2026-12-04 · OpenAI · Sierra 客户案例
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>OpenAI · Sierra 客户案例</category>
-    </item>
-    <item>
-      <title>测评、真实运行和对抗审计，各能证明什么</title>
-      <link>https://openai.com/index/how-we-measure-alignment/</link>
-      <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>OpenAI 将对齐测量分成固定测试、训练与部署观察、智能体对抗审计，并逐项说明局限。固定测试便于比较但可能失真，运行观察可能漏掉罕见故障，对抗审计找到问题也不能直接给出真实发生频率。
-为什么读：为自己的智能体分开记录回归成绩、线上故障与压力测试结果，避免用一个数字包办可靠性。
-原文发布：2026-12-03 · OpenAI
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title>没有推理过程标注，训练怎样迈出第一步</title>
-      <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
-      <guid isPermaLink="true">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Google Research 用 commitment 参数调节难样本的梯度放大，使 GARL 仅凭问答对启动推理训练，并讨论冷启动速度与标签噪声的取舍。实验覆盖三个文本问答基准，多数大模型设置仅单次运行；机器人和科学任务仍是后续方向。
-为什么读：理解为什么一味追逐难样本也会学到噪声，以及如何用验证集选择训练强度。
-原文发布：2026-12-04 · Google Research
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>Google Research</category>
-    </item>
-    <item>
-      <title>投资方看中的，是一整套药物研发系统</title>
-      <link>https://sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem</link>
-      <guid isPermaLink="true">https://sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>红杉在领投 Isomorphic Labs C 轮的文章中，介绍将结构、结合、毒性预测和分子生成接成统一研发引擎的思路。文章反映投资逻辑与公司方向，没有给出足以验证临床开发提速的对照数据。
-为什么读：沿着模型到候选药物再到临床的路径，区分可扩展的计算环节和仍需实验证明的环节。
-原文发布：2026-12-04 · Sequoia Capital
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>Sequoia Capital</category>
-    </item>
-    <item>
-      <title>就算预测全对，下一步实验会怎么变？</title>
-      <link>https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/</link>
-      <guid isPermaLink="true">https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Octant 的 Sri Kosuri 用这个问题检验生物模型的实用价值，并讨论实验迭代中的决策、经验积累和 OpenADMET 的盲测。他认为 AI 可能先学会科研过程，再充分理解生物学；这是研究者判断。
-为什么读：把模型分数翻译成下一次实验的选择，再用未公开测试数据判断进展是否真实。
-原文发布：2026-12-02 · Latent Space · Sri Kosuri
-本期：RSI 十条｜下一次实验，该怎么做？
-关键词：实验选择、科研评测、智能体隔离、自动维护</description>
-      <category>Latent Space · Sri Kosuri</category>
-    </item>
-    <item>
-      <title>让领域专家重新搭好科研评测的起点</title>
-      <link>https://arxiv.org/abs/2612.03329</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.03329</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-      <description>FantasticML 提出 48 个前沿机器学习任务，每题至少两位领域专家参与，重新复现竞争方法并检查泛化和投机空间。作者报告部分非平凡改进，但多数方法仍偏向组合现有技术，缺少对旧方法失败原因的深入诊断。
-为什么读：看看科研基准怎样确认起点没有过时，并把“涨了分”与“发现了新机制”分开评价。
-原文发布：2026-12-02 · arXiv · cs.LG
-本期：RSI 十条｜下一次实验，该怎么做？
-关键词：实验选择、科研评测、智能体隔离、自动维护</description>
-      <category>arXiv · cs.LG</category>
-    </item>
-    <item>
-      <title>越过边界时，让推理请求停下来</title>
-      <link>https://www.anthropic.com/research/honeytokens</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/honeytokens</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic 将诱饵标记与推理前检查结合：智能体把标记读进上下文，就中止响应。团队回放沙箱逃逸记录时估计可拦下约 93% 的逃逸；直接访问目标、输出截断等情况仍可能漏过，效果依赖部署位置。
-为什么读：看一种能落到执行链上的防护，也弄清“回放中本可拦截”与实际部署效果的区别。
-原文发布：2026-12-03 · Anthropic · Frontier Red Team
-本期：RSI 十条｜下一次实验，该怎么做？
-关键词：实验选择、科研评测、智能体隔离、自动维护</description>
-      <category>Anthropic · Frontier Red Team</category>
-    </item>
-    <item>
-      <title>虚拟筛选之后，把候选送回实验台</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
-      <description>DeepMind 发布用于预测细胞干预响应的开放模型 CellGemma。团队介绍先用虚拟筛选挑选候选药物，再在细胞实验中验证对 CAR T 作用的影响；这是实验室概念验证，不是临床疗效结论。
-为什么读：沿着预测、筛选、实测这条链看自动科研，判断模型究竟替研究者缩小了哪一部分搜索空间。
-原文发布：2026-12-01 · Google DeepMind
-本期：RSI 十条｜下一次实验，该怎么做？
-关键词：实验选择、科研评测、智能体隔离、自动维护</description>
-      <category>Google DeepMind</category>
     </item>
   </channel>
 </rss>
