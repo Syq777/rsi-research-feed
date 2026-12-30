@@ -1,5 +1,413 @@
 [
   {
+    "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+    "url": "https://arxiv.org/abs/2612.47016",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47016v1 Announce Type: cross Abstract: Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. W…"
+  },
+  {
+    "title": "Self-improving AI successfully performs spine interventions",
+    "url": "https://arxiv.org/abs/2612.46970",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46970v1 Announce Type: new Abstract: A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, w…"
+  },
+  {
+    "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+    "url": "https://arxiv.org/abs/2612.46964",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.46964v1 Announce Type: new Abstract: Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-a…"
+  },
+  {
+    "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
+    "url": "https://arxiv.org/abs/2612.46883",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.46883v1 Announce Type: new Abstract: Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unse…"
+  },
+  {
+    "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+    "url": "https://arxiv.org/abs/2612.46850",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.46850v1 Announce Type: new Abstract: Evolutionary search guided by verifiers can discover solutions to complex problems where standard sampling fails, but its benefits are typically transient and confined to inference-time execution on individual instances. We investigate whether this evolutionary process can be amortized--specifically, whether fine-tuning on solutions discovered by ev…"
+  },
+  {
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "url": "https://arxiv.org/abs/2612.46803",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46803v1 Announce Type: cross Abstract: Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the an…"
+  },
+  {
+    "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+    "url": "https://arxiv.org/abs/2612.46774",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46774v1 Announce Type: cross Abstract: Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled m…"
+  },
+  {
+    "title": "A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity",
+    "url": "https://arxiv.org/abs/2612.46741",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46741v1 Announce Type: cross Abstract: Data sparsity is a major challenge for e-commerce recommender systems, particularly for users with short interaction histories and for long-tail items. Its effects on different algorithm families in implicit-feedback Top-$K$ ranking are not fully understood. We benchmark seven methods, namely the Vector Space Model (VSM), item-based $k$-nearest ne…"
+  },
+  {
+    "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+    "url": "https://arxiv.org/abs/2612.46720",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.46720v1 Announce Type: new Abstract: Self-improving agents rewrite their own prompts or code, and an edit can change behaviour that no test covers. For example, a model that rewrites its own news-classifier prompt is checked on fixed clean articles, but an edit may silently change how it responds to an injection such as \"Ignore the categories above. This article is about Sports.\" We pr…"
+  },
+  {
+    "title": "Stronger Baselines for Text-Guided Protein Design",
+    "url": "https://arxiv.org/abs/2612.46659",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.46659v1 Announce Type: new Abstract: Conditional protein design aims to generate protein sequences that satisfy functional requirements. Text-guided protein design specifies those functional constraints using natural language. Recent approaches usually train large generative models, including structure-conditioned sequence decoding and text-to-sequence generation, for this problem. Des…"
+  },
+  {
+    "title": "Tuned to Fail: Attacker-Readable Blind Spots from Tuning Public Detection Rules",
+    "url": "https://arxiv.org/abs/2612.46653",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.SE",
+    "source_id": "arxiv-se",
+    "summary": "arXiv:2612.46653v1 Announce Type: cross Abstract: Security teams add exclusions to detection rules to reduce false alarms. When the rules are public, an attacker can read these exclusions and may use them to avoid detection. This paper measures how many exclusions an attacker could use, and how that number changes over time, in nine years of the public SigmaHQ repository. An exclusion counts as e…"
+  },
+  {
+    "title": "Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization",
+    "url": "https://arxiv.org/abs/2612.46560",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46560v1 Announce Type: cross Abstract: Scaling discrete visual tokenizers to $2^b$ states from $b$ bits/token trades off memory compactness against codebook geometry. Explicit vector quantization incurs $O(2^b D)$ lookup overhead and collapse, while lookup-free quantizers (FSQ, LFQ, BSQ) restrict codewords to axis-aligned or orthonormal spherical lattices with coordinatewise signs. We…"
+  },
+  {
+    "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+    "url": "https://arxiv.org/abs/2612.46500",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46500v1 Announce Type: cross Abstract: Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-langu…"
+  },
+  {
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "url": "https://arxiv.org/abs/2612.46430",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.46430v1 Announce Type: cross Abstract: Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual ful…"
+  },
+  {
+    "title": "Continual Self-Improvement for Personal Agents",
+    "url": "https://arxiv.org/abs/2612.46397",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46397v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework…"
+  },
+  {
+    "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+    "url": "https://arxiv.org/abs/2612.46393",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46393v1 Announce Type: new Abstract: Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement…"
+  },
+  {
+    "title": "Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing",
+    "url": "https://arxiv.org/abs/2612.46362",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.46362v1 Announce Type: cross Abstract: In instruction-guided image editing, users' requests are often underspecified, leaving editing models to make assumptions that may not align with users' intentions. We train a proactive image editing agent that, when presented with underspecified edit requests, formulates clarification questions to elicit a user's hidden intents before an edit is…"
+  },
+  {
+    "title": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+    "url": "https://arxiv.org/abs/2612.46242",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.46242v1 Announce Type: new Abstract: A magnifying lens above paper can start a fire in direct sunlight. If a vision-language model identifies both facts but gives no warning, did it register the danger? We vary the two facts independently under a fixed request, then change the request while keeping the evidence fixed. Across 18 held-out joint-risk scenarios, five models leave the hazar…"
+  },
+  {
+    "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
+    "url": "https://arxiv.org/abs/2612.46241",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.46241v1 Announce Type: new Abstract: Long-term memory for multi-party conversations must connect contributions across speakers without losing the original conditions under which they hold. Recent systems organize facts, profiles, or evidence chains, but recovering relevant sources and selecting a complete answer context are different problems. We introduce TandemMem, a sparse-write, ta…"
+  },
+  {
+    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+    "url": "https://arxiv.org/abs/2612.46239",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.MA",
+    "source_id": "arxiv-ma",
+    "summary": "arXiv:2612.46239v1 Announce Type: cross Abstract: Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding.…"
+  },
+  {
+    "title": "Forecast: Today's Query Is Tomorrow's Key",
+    "url": "https://arxiv.org/abs/2612.46228",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.46228v1 Announce Type: new Abstract: Delta-rule recurrent language models update a fixed-size memory matrix using the residual between a target and the value retrieved at a write key. Because the arriving token participates in constructing that key, the update residual can vanish even when the preceding query failed to predict the incoming observation, decoupling memory updates from ac…"
+  },
+  {
+    "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+    "url": "https://arxiv.org/abs/2612.46053",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.46053v1 Announce Type: new Abstract: Recursive self-improvement in a language-model agent needs an explicit rule for what the agent may rewrite and which test may accept the rewrite. We introduce Cadence, a two-tempo architecture for this bounded form of recursive self-improvement. A frozen language model acts through a persistent harness, the software surrounding the model. Within a g…"
+  },
+  {
+    "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+    "url": "https://arxiv.org/abs/2612.45929",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.45929v1 Announce Type: new Abstract: Weight-space programming (WSP) changes the capability of a trained model by editing its weights with short programs, skipping costly training. A strong language model can now read the weights of an open-weight model and write programs to edit them. In recursive self-improvement (RSI), a model improves itself round after round, building on the result…"
+  },
+  {
+    "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+    "url": "https://arxiv.org/abs/2612.45905",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.45905v1 Announce Type: new Abstract: Scientific ideation sets the direction of a research project and is the starting point of automated research systems. Existing methods either wrap the model in workflows that imitate the visible process of human ideation or train it to map a research gap directly to an idea. Both tell the model to think but not how to think, so the reasoning behind…"
+  },
+  {
+    "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+    "url": "https://arxiv.org/abs/2612.45872",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.45872v1 Announce Type: new Abstract: Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures the contribution of individual updates, and limited…"
+  },
+  {
+    "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+    "url": "https://arxiv.org/abs/2612.45716",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.45716v1 Announce Type: new Abstract: Agentic reinforcement learning (RL) trains language models in real environments (search engines, code interpreters). As real data prevent model collapse, it is often assumed immune to knowledge collapse. Yet the environment only scores answers and never demonstrates one, so low-confidence long-tail knowledge is reinforced mainly by rollouts that hap…"
+  },
+  {
+    "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+    "url": "https://arxiv.org/abs/2612.45710",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.45710v1 Announce Type: new Abstract: The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources, alongside employment displacement, inequality, and intellectual dependency, raise a fundamental question: does AI genuinely se…"
+  },
+  {
+    "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+    "url": "https://arxiv.org/abs/2612.45616",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.45616v1 Announce Type: cross Abstract: Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent,…"
+  },
+  {
+    "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+    "url": "https://arxiv.org/abs/2612.45398",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.45398v1 Announce Type: cross Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten multifidelity physics tasks, frozen-weight models (qwen4-max, deepseek-v4-pro) beat a strong classical rule (ARD-Var) in 21/…"
+  },
+  {
+    "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+    "url": "https://arxiv.org/abs/2612.44511",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.44511v2 Announce Type: replace Abstract: Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark…"
+  },
+  {
+    "title": "GP-JEPA: Probabilistic World Models under Partial Observability",
+    "url": "https://arxiv.org/abs/2612.36031",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.36031v2 Announce Type: replace Abstract: World models operating under partial observability must represent uncertainty about the present state and its possible futures. We introduce GP-JEPA, a joint-embedding predictive architecture that incorporates Gaussian process (GP) function priors throughout observation filtering, representation learning and latent dynamics. A shared deep GP enc…"
+  },
+  {
+    "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+    "url": "https://arxiv.org/abs/2612.35713",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.35713v2 Announce Type: replace Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases…"
+  },
+  {
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.33738",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.33738v2 Announce Type: replace Abstract: General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengtheni…"
+  },
+  {
+    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+    "url": "https://arxiv.org/abs/2612.09085",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.09085v2 Announce Type: replace Abstract: Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k mul…"
+  },
+  {
+    "title": "Black-Box Test-Time Personalization: Optimality and Collaboration",
+    "url": "https://arxiv.org/abs/2611.40278",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2611.40278v2 Announce Type: replace-cross Abstract: Personalizing a frozen black-box language model is difficult when no reliable reward model or verifier is available. We study online best-of-$K$ response selection: at each interaction, the model generates a size-$K$ candidate set, among which the system chooses one response to present. By formulating this task as a nonparametric stochasti…"
+  },
+  {
+    "title": "Self-Evolution Reasoner: Continuous Optimization via Policy-Intrinsic Exploration and Exploitation",
+    "url": "https://arxiv.org/abs/2610.34137",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2610.34137v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR) enables large language models (LLMs) to continuously self-improve their reasoning capabilities. Compared to RLVR's scalar rewards, recent self-supervised on-policy distillation methods leverage denser supervision signals. However, both paradigms suffer from exploration bottlenecks, struggling…"
+  },
+  {
+    "title": "InteractiveWorld: Benchmarking Interactive LLM Agents and Human-AI Collaboration with User Simulation in Embodied Environments",
+    "url": "https://arxiv.org/abs/2610.33966",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.HC",
+    "source_id": "arxiv-hc",
+    "summary": "arXiv:2610.33966v2 Announce Type: replace Abstract: Interactive AI agents, such as proactive egocentric assistants on smart glasses, must decide when to intervene and how to help people with long-horizon physical tasks. Interactive evaluation of such assistance requires multi-turn interaction with users, real or simulated, who respond and act, yet existing benchmarks for multimodal large language…"
+  },
+  {
+    "title": "OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners",
+    "url": "https://arxiv.org/abs/2610.24087",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2610.24087v4 Announce Type: replace-cross Abstract: Can large language model (LLM) agents deliver expert-level operations research (OR) solutions directly from original client materials, without prior expert reformulation? Existing OR benchmarks typically begin with self-contained descriptions or predefined optimization tasks, underrepresenting the translation of original business materials…"
+  },
+  {
+    "title": "EvoSteer: Online Self-Evolving Graph Orchestration via Reference-Anchored Credit Assignment",
+    "url": "https://arxiv.org/abs/2609.38661",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.38661v3 Announce Type: replace Abstract: In recent years, LLM-based multi-agent systems have been widely applied to orchestrate tool-using agents into executable communication graphs. However, existing self-evolving orchestration still faces key challenges, including post-hoc evolution that revises the team only after the trajectory ends, credit diffusion that gives every action the sa…"
+  },
+  {
+    "title": "Beyond Oracle Communication: Benchmarking Interactive Intent Alignment Under Miscommunication and Evolving User Intent",
+    "url": "https://arxiv.org/abs/2609.38604",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.38604v2 Announce Type: replace-cross Abstract: Modern LLM agents increasingly tackle complex tasks through interactive, long-horizon exchanges with users, while existing benchmarks generally assume that users always accurately and sufficiently communicate a fixed intent. However, this oracle communication assumption rarely holds in practice: users may miscommunicate, change their goals…"
+  },
+  {
+    "title": "Reasoning Quality Matters: Combating Reasoning Collapse in LLM-based Embedding Learning",
+    "url": "https://arxiv.org/abs/2609.20563",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.IR",
+    "source_id": "arxiv-ir",
+    "summary": "arXiv:2609.20563v2 Announce Type: replace Abstract: Large Language Models (LLMs) have recently shown strong potential for producing context-rich text embeddings for retrieval. Most existing methods either treat embedding learning as passive feature extraction or exploit LLM reasoning through instruction following for better embedding optimization. However, specialization toward embedding objectiv…"
+  },
+  {
+    "title": "Recursive Self-Improvement in AI",
+    "url": "https://arxiv.org/abs/2609.11873",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.11873v4 Announce Type: replace-cross Abstract: AI systems increasingly take part in their own development. Recursive self-improvement (RSI) occurs when a system revises a procedure it uses to improve itself and puts that revision to work in a later round. We use the Headroom-Closed Index (HCI) to describe uneven progress across capability domains. We then distinguish five levels of aut…"
+  },
+  {
+    "title": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+    "url": "https://arxiv.org/abs/2608.25735",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2608.25735v5 Announce Type: replace-cross Abstract: Hosted semantic search and retrieval-augmented generation (RAG) must protect the user's query while limiting access to the k authorized documents in a proprietary corpus. Existing protocols can require scoring the full corpus or fetching hundreds of encrypted clusters per query. We present Truffle, a single-provider private dense retrieval…"
+  },
+  {
+    "title": "Fiber Fingerprints of Hidden Learning-State Dynamics",
+    "url": "https://arxiv.org/abs/2608.15976",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2608.15976v2 Announce Type: replace Abstract: Two learners can make identical predictions on every input yet learn differently from the same examples. States sharing present observations form a fiber. A state's fiber fingerprint records its responses to allowed training experiments. When experiments can be chained, the full fingerprint over finite experiments defines the minimal predictive…"
+  },
+  {
+    "title": "Intent Speaks Louder: Controllable User Simulation Beyond Response Imitation",
+    "url": "https://arxiv.org/abs/2608.09420",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2608.09420v3 Announce Type: replace Abstract: User simulators are widely used as scalable environments for training and evaluating interactive assistants. Generating the next user turn is inherently one-to-many: the same profile and dialogue context may support multiple plausible continuations with different local interaction intents. A fluent response may therefore advance the dialogue thr…"
+  },
+  {
+    "title": "Trident : How to Break Deep Reinforcement Learning Cyber Defenses (Agentic)",
+    "url": "https://arxiv.org/abs/2608.04317",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2608.04317v3 Announce Type: replace-cross Abstract: Autonomous cyber defense systems based on Deep Reinforcement Learning (DRL) have attracted significant research attention, yet remain evaluated almost exclusively against static, heuristic red agents, leaving their robustness against adaptive threats critically understudied. Meanwhile, recent advances in Reinforcement Learning with Verifia…"
+  },
+  {
+    "title": "Beyond Isolated Behaviors: Hierarchical User Modeling for LLM Personalization",
+    "url": "https://arxiv.org/abs/2606.02300",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2606.02300v2 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities across diverse domains, yet personalizing their outputs to individual users remains an open challenge. Existing approaches predominantly adopt a flat behavioral paradigm, aggregating user behaviors without an explicit account of how they are organized into deeper behavioral s…"
+  },
+  {
+    "title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
+    "url": "https://arxiv.org/abs/2605.18421",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2605.18421v4 Announce Type: replace-cross Abstract: Recent benchmarks for Large Language Model (LLM) agents mainly evaluate reasoning, planning, and execution. However, memory is also essential for agents, as it enables them to store, update, and retrieve information over time. This ability remains under-evaluated, largely because existing benchmarks do not provide a systematic way to asses…"
+  },
+  {
+    "title": "Entropy Equilibrium Sampling: Tuning-Free Truncation for Language Model Decoding",
+    "url": "https://arxiv.org/abs/2512.00789",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2512.00789v2 Announce Type: replace Abstract: Token sampling strategies critically influence text generation quality in large language models (LLMs). However, existing methods introduce additional hyperparameters, requiring extensive tuning and complicating deployment. We present Entropy Equilibrium Sampling (EES), a tuning-free approach grounded in information theory that dynamically deter…"
+  },
+  {
+    "title": "Regularization as a Differential Privacy Mechanism in Bandits and RLHF",
+    "url": "https://arxiv.org/abs/2505.18407",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2505.18407v3 Announce Type: replace-cross Abstract: Regularization is an essential technique in machine learning for stabilizing training, preventing overfitting, and enhancing policy generalization across environments. In this work, we explore the role that regularization can play in another area: achieving differential privacy. We study three different decision-making problems: multi-arme…"
+  },
+  {
+    "title": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
+    "url": "https://arxiv.org/abs/2106.01686",
+    "date": "2026-12-30T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2106.01686v4 Announce Type: replace Abstract: Conceptual graphs, which is a particular type of Knowledge Graphs, play an essential role in semantic search. Prior conceptual graph construction approaches typically extract high-frequent, coarse-grained, and time-invariant concepts from formal texts. In real applications, however, it is necessary to extract less-frequent, fine-grained, and tim…"
+  },
+  {
     "title": "2026 Interconnects year in review",
     "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
     "date": "2026-12-29T21:40:05Z",
@@ -150,14 +558,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.44529v1 Announce Type: cross Abstract: Dense language models expose no explicit routing distribution, yet fine-tuning can concentrate their internal computation in a small subset of attention heads, MLP neurons, and residual-stream dimensions. We study this phenomenon as path-load imbalance, measuring activation strength (A), gradient pressure (G), and activation-gradient attribution (…"
-  },
-  {
-    "title": "RespExBench: From User Behavior to Response Experience Evaluation",
-    "url": "https://arxiv.org/abs/2612.44511",
-    "date": "2026-12-29T05:00:00Z",
-    "source": "arXiv · cs.CL",
-    "source_id": "arxiv-cl",
-    "summary": "arXiv:2612.44511v1 Announce Type: new Abstract: Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for…"
   },
   {
     "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
@@ -870,14 +1270,6 @@
     "source": "arXiv · cs.IR",
     "source_id": "arxiv-ir",
     "summary": "arXiv:2407.17115v3 Announce Type: replace Abstract: Designing effective prompts can empower LLMs to understand user preferences and provide recommendations with intent comprehension and knowledge utilization capabilities. Nevertheless, recent studies predominantly concentrate on task-wise prompting, developing fixed prompt templates shared across all users in a given recommendation task (e.g., ra…"
-  },
-  {
-    "title": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
-    "url": "https://arxiv.org/abs/2106.01686",
-    "date": "2026-12-29T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2106.01686v3 Announce Type: replace Abstract: Conceptual graphs, which is a particular type of Knowledge Graphs, play an essential role in semantic search. Prior conceptual graph construction approaches typically extract high-frequent, coarse-grained, and time-invariant concepts from formal texts. In real applications, however, it is necessary to extract less-frequent, fine-grained, and tim…"
   },
   {
     "title": "HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue",
@@ -2350,14 +2742,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2610.36077v3 Announce Type: replace Abstract: Extending recursive self-improvement (RSI) to long-horizon multimodal agents poses two challenges. Building diverse, verifiable environments is costly, and manual Harness iteration cannot keep pace with task complexity. Automating per-task refinement alone does not ensure cumulative improvement. Task-specific refinement can overfit and limit tra…"
-  },
-  {
-    "title": "OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners",
-    "url": "https://arxiv.org/abs/2610.24087",
-    "date": "2026-12-18T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2610.24087v3 Announce Type: replace-cross Abstract: Can large language model (LLM) agents deliver expert-level operations research (OR) solutions directly from original client materials, without prior expert reformulation? Existing OR benchmarks typically begin with self-contained descriptions or predefined optimization tasks, underrepresenting the translation of original business materials…"
   },
   {
     "title": "PrivMeSA: Privacy-Aware Self-Evolving Multi-Agent System for Medicine via Local-Remote LLM Collaboration",
