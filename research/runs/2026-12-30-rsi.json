@@ -1,13 +1,14 @@
 {
   "date": "2026-12-30",
-  "status": "in_progress",
+  "status": "completed",
   "objective": "12 月 30 日 RSI 每日精选与 RSS 上线核验",
   "completed": [
     "已同步 main ae1961c，保留 3 个历史未跟踪文件。核对 302 项来源、完整目录、往期与本周计划。balance.py 含今日的七天窗 60 条，主动推荐 15 条、评测安全 6 条，28 天共 226 条。沿用 W53 两个重点，优先独立的推送对照。",
     "217 个动态入口全部尝试，9 项没有固定地址。185 个页面或题录可读，23 个要浏览器，8 个受限，1 个部分付费。20,337 条链接记录经七组初筛得到 145 条去重线索。八会和两刊均有题录，CHI、KDD 达到 1,000 项上限。",
     "完成七组公开检索，查八会、两刊、作者原稿与团队材料。比较 47 条去重候选，核原文相关部分 18 条、另读摘要 25 条、仅据题录排除 4 条。入围 10 条全部核对原文，近七期无同文。选相邻通知的点击替代为主问题。",
     "完成《RSI 十条｜一分钟来了两条提醒，哪条可以省掉？》。八条直接、两条可迁移、五条工业一手、四篇论文、零条自我维护。区分点击补回与任务完成，写明第二次触发时的独立对照和漏推检查。",
-    "45 项测试全部通过。更新 13 个订阅，无错误。check_daily 本地通过，另核首页和往期互链、周重点、十条七项内容与自检、latest.json、RSS 前十条一致。来源表 302 项，226 项为今天状态。"
+    "45 项测试全部通过。更新 13 个订阅，无错误。check_daily 本地通过，另核首页和往期互链、周重点、十条七项内容与自检、latest.json、RSS 前十条一致。来源表 302 项，226 项为今天状态。",
+    "提交 a345ae7 的构建和 Pages 部署均成功。check_daily --live 实测首页、12 月 30 日期刊、latest.json 和 RSS 十条一致。另核验线上往期互链、关键词、周重点和来源表。"
   ],
   "evidence": [
     "docs/personal-agent.md",
@@ -26,6 +27,19 @@
     "public/sources.html",
     "public/sources.csv"
   ],
-  "stage": "verified_local",
-  "next": "仅提交本轮变更并推送 main，跟踪构建与 Pages 部署，GET 核验公开内容。"
+  "stage": "published",
+  "next": "北京时间 12 月 31 日全池检查和七组检索，核前七期，按新证据选题。",
+  "completed_at": "2026-12-30T00:49:27.578660+00:00",
+  "publication": {
+    "commit": "a345ae7145bebb3cd96986aa6ce035250c7ded79",
+    "workflow_run_id": 52648930138,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/52648930138",
+    "conclusion": "success",
+    "site_url": "https://syq777.github.io/rsi-research-feed/",
+    "live_check": {
+      "date": "2026-12-30",
+      "items": 10,
+      "verified": "live"
+    }
+  }
 }
