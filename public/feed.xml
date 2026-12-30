@@ -6,6 +6,230 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>没收到新手提醒的乘客，三成多也打了第二次车</title>
+      <link>https://www.pushwoosh.com/blog/taxi-retention-case-study/</link>
+      <guid isPermaLink="true">https://www.pushwoosh.com/blog/taxi-retention-case-study/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Pushwoosh 披露，首单后进入引导流程的 1,030 人中，七天内再打车的占 38.3%，未收到引导的 123 人中占 34.1%，相差 4.2 个百分点。
+项目动作：保留完全不发引导的一组，再把收到首条且尚未回来的用户随机分成继续提醒和停发两组，单算追发的收益。
+原文发布：2026-12-10 · Pushwoosh · 打车平台
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　案例复盘
+风险或反例　原文只对照整套引导，未交代随机方式和区间，不能把差值归给第二条推送。
+工业一手　产品复盘
+新增证据　此前是邮件召回，这次有首单后的无引导组人数、七天二次乘车率和多步引导记录。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Pushwoosh · 打车平台</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>少发一条，下一条能接走多少点击？</title>
+      <link>https://arxiv.org/abs/2612.44087</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44087</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Meta 研究者分析随机拦下推送的记录，下一条候选在一分钟内出现时，一小时内后续推送补回约 60% 的点击损失，全部候选合计只补回约 6%。
+项目动作：在第二条到来时，记下距上一条候选的时长和类型是否相同，随机少发一部分非紧急提醒，比较整小时完成的任务数。
+原文发布：2026-12-28 · Meta · Liu 与 Narasimhan
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　线上 A/B
+风险或反例　第一条发出前看不到下一条。实验保留了应用内通知，只测点击，无法据此定一分钟的静默期。
+新增证据　此前看过应发未发的记录，这次用实际随机拦截，量出了后续推送补回的点击比例。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Meta · Liu 与 Narasimhan</category>
+      <category>直接相关</category>
+      <category>线上 A/B</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>用户上次说不喜欢的牌子，这次下单前还记得吗？</title>
+      <link>https://arxiv.org/abs/2612.42491</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42491</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 π-Bench 上，MiniDots 移除操作技能后主动性得分下降 10.9 分，移除个人记忆后下降 7.9 分，论文还展示了下单前查回品牌偏好的过程。
+项目动作：当助手再次发现购买机会时，先找上次拒绝的原话和适用范围，再分别关闭流程检查与偏好检索，核对哪一步让旧建议重现。
+原文发布：2026-12-26 · MiniDots 团队
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　发现用户问题、挖掘未发现的买点、评价推送策略
+证据类型　离线实验
+风险或反例　分数来自多类任务，不能解读为少了多少误推。上次嫌贵的人，这次可能会接受降价后的同款。
+新增证据　此前看换错画像的影响，这次拆开技能和记忆，并给出如何找回一次明确拒绝的操作记录。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>MiniDots 团队</category>
+      <category>直接相关</category>
+      <category>离线实验</category>
+      <category>发现用户问题</category>
+      <category>挖掘未发现的买点</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>准备晚点再提醒，等到几点？</title>
+      <link>https://trophy.so/blog/best-time-to-send</link>
+      <guid isPermaLink="true">https://trophy.so/blog/best-time-to-send</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Trophy 用 32,371 人在九、十月的记录选出个人常用的三小时，十一月在这段时间首次打开应用的活跃日占 25% 至 38%，用各应用统一时段则占 19% 至 27%。
+项目动作：对反复打开同一任务又离开的用户，试着把低优先级建议留到个人常用时段，届时若已办完就撤掉。
+原文发布：2026-12-17 · Trophy · Jason Louro
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　评价推送策略、挖掘未发现的买点、发现用户问题
+证据类型　案例复盘
+风险或反例　样本要求次月仍活跃，这会漏掉流失者。预测得到打开时间，仍需另测用户是否愿意被提醒。
+工业一手　产品复盘
+新增证据　昨日比较活跃日的先后，今天用独立月份检验三小时时段能否命中当天首次使用。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Trophy · Jason Louro</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>评价推送策略</category>
+      <category>挖掘未发现的买点</category>
+      <category>发现用户问题</category>
+    </item>
+    <item>
+      <title>大促那几天，群发和分人群发送表现一样吗？</title>
+      <link>https://www.pushwoosh.com/blog/bfcm-push-benchmarks/</link>
+      <guid isPermaLink="true">https://www.pushwoosh.com/blog/bfcm-push-benchmarks/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>黑五期间，全量推送的 39 个品牌有 28 个点击率下降，以此前三周各自相同星期的点击率为 1，全量组的中位数为 0.93，分群组为 1.03。
+项目动作：挑出同一天既收到全员消息又命中个人建议的用户，随机撤掉其中一条可选消息，比较完成任务人数和关闭通知人数。
+原文发布：2026-12-21 · Pushwoosh · 节日推送统计
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　案例复盘
+风险或反例　两类品牌与内容没有随机分配，点击率按打开次数除以接收人数计算，无法靠这组差异判断去掉哪条更好。
+工业一手　产品复盘
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Pushwoosh · 节日推送统计</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>原定只发三次的升级提醒，怎么每天都来？</title>
+      <link>https://mindbox.ru/journal/education/kak-proverit-scenariy-rassylki/</link>
+      <guid isPermaLink="true">https://mindbox.ru/journal/education/kak-proverit-scenariy-rassylki/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>DataGrow 负责人回忆，团队筛对了旧版用户，却没限制流程能启动几次，三次提醒的计划变成了每天催更新，受影响人数无量化证据。
+项目动作：让同一账号在等待期间再命中一次，确认只保留一条进行中的流程，并在每次发出前重查版本和累计次数。
+原文发布：2026-12-07 · Mindbox · DataGrow
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　查漏推与误推、评价推送策略
+证据类型　案例复盘
+风险或反例　一次故障没有给出通用冷却时长。只限制进入间隔，等待时间一长，旧流程尚未结束就可能再次进入。
+工业一手　工程博客
+新增证据　昨日追查符合条件却未入队的提醒，这次是同一用户反复进入仍在等待的流程。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Mindbox · DataGrow</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>包裹快到了，聊天消息没回就要补短信吗？</title>
+      <link>https://www.pushwoosh.com/blog/last-mile-delivery-tracking-case-study/</link>
+      <guid isPermaLink="true">https://www.pushwoosh.com/blog/last-mile-delivery-tracking-case-study/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一家快递公司只在 Viber 未送达时补短信，派送途中等 10 至 15 分钟，到站通知等 1 至 2 小时，减少投递失败的幅度无量化证据。
+项目动作：给每次补发记录送达回执和剩余处理时间，先按任务是否快过期决定等待多久，已送达却没点开的单独抽查。
+原文发布：2026-12-10 · Pushwoosh · 末端配送
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　案例复盘
+风险或反例　渠道不报告已读，回执延迟也可能导致双发。案例未披露比较不同等待时间的结果。
+工业一手　产品复盘
+新增证据　昨天关注助手在前台还是后台，今天核查的是跨渠道是否送达和任务还剩多少处理时间。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Pushwoosh · 末端配送</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>两个助手都只发了一次，用户为什么收到了两遍？</title>
+      <link>https://www.thinkingai.cn/blog/audience-deduplication-strategy-mutual-exclusion-frequency-control/</link>
+      <guid isPermaLink="true">https://www.thinkingai.cn/blog/audience-deduplication-strategy-mutual-exclusion-frequency-control/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>作者建议分开查账号身份、重叠人群、活动优先级和跨渠道频次，这套排查顺序减少了多少重复触达，文中无量化证据。
+项目动作：把同一用户一周内各助手的候选按任务和时间排在一起，标出哪两条在争同一个动作，以及被拦下的那条有没有独立期限。
+原文发布：2026-12-15 · ThinkingAI
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　直接相关
+项目环节　查漏推与误推、评价推送策略
+证据类型　观点
+风险或反例　共用设备可能属于不同的人，同一订单也可能先后需要付款和取件，只按账号或订单合并会造成漏推。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>ThinkingAI</category>
+      <category>直接相关</category>
+      <category>观点</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>一次都不该说，和说过一次就该停，要分开测</title>
+      <link>https://arxiv.org/abs/2612.44318</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44318</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在同一款 8B 模型上，HoldFire 相比 Streamo Focal 把无目标视频流的误报率从 60.9% 降到 30.4%，另一组体育解说测试的重复率从 60.2% 降到 1.5%。
+项目动作：给回放集分别放入全程无事、同一事件持续、状态确实变化三类轨迹，逐类数首次误报、重复提醒和漏掉的新变化。
+原文发布：2026-12-28 · HoldFire 团队
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　可迁移
+项目环节　查漏推与误推、评价推送策略
+证据类型　离线实验
+风险或反例　两项指标来自不同视频集，不能相加。过久保持沉默也会错过真正的新事件。
+新增证据　本次把无目标时误报与目标持续时复述拆开，补上只测第一次开口时间看不到的错误。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>HoldFire 团队</category>
+      <category>可迁移</category>
+      <category>离线实验</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>点赞次数涨了，究竟多了多少人？</title>
+      <link>https://arxiv.org/abs/2612.41843</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41843</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>GR-MARC 团队在短视频线上 A/B 中报告，点赞次数相对增加 1.160%，点赞人数增加 0.213%，七日留存指标 LT7 增加 0.048%。
+项目动作：给连续提醒的实验并排列出总点击、完成任务的独立用户数和七天后仍使用的人数，等观察期结束再决定是否保留新策略。
+原文发布：2026-12-25 · GR-MARC 团队
+本期：RSI 十条｜一分钟来了两条提醒，哪条可以省掉？
+关键词：连发通知、点击替代、送达回执、误推审计
+相关性　可迁移
+项目环节　查漏推与误推、评价推送策略
+证据类型　线上 A/B
+风险或反例　数值均为相对变化，表中没有置信区间。短视频排序实验不能说明少发提醒会改善留存。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>GR-MARC 团队</category>
+      <category>可迁移</category>
+      <category>线上 A/B</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
       <title>同样活跃三天，最后一次使用差了好几天</title>
       <link>https://trophy.so/blog/one-to-one-marketing</link>
       <guid isPermaLink="true">https://trophy.so/blog/one-to-one-marketing</guid>
@@ -2485,126 +2709,6 @@
 本期：RSI 十条｜做完之后，怎样知道做对了？
 关键词：实验反馈、测试维护、知识复用、研发开放</description>
       <category>Latent Space · Ode</category>
-    </item>
-    <item>
-      <title>安全审查要沿着业务流程跨仓库追下去</title>
-      <link>https://openai.com/business/customer-stories/intuit/</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>NightFalcon 用代码关系图、业务规则和权限约束追踪跨服务漏洞，再让独立 Agent 质疑较严重发现的证据，最后交由工程师验证和修复。Intuit 自报 87% 的发现被确认为漏洞并修复；这不是漏洞检出率，也不是独立对照实验。
-为什么读：看清“能复现的问题”如何变成可处理的报告，以及业务上下文为什么不能只靠代码扫描补齐。
-原文发布：2026-12-03 · OpenAI · Intuit
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>OpenAI · Intuit</category>
-    </item>
-    <item>
-      <title>代码不断变，测试也得跟着维护</title>
-      <link>https://openai.com/business/customer-stories/momentic/</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/momentic/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Momentic 将测试执行、失败归因和测试修复拆给不同 Agent：先区分真实缺陷、预期界面变化和外部故障，再更新测试；Mo 还会复现问题，并将关键问题转成回归用例。这是厂商客户案例，性能数字来自其自行设计的评测。
-为什么读：参考失败分类和复现证据的设计，避免“自动修测试”把真正的产品回归一起掩盖。
-原文发布：2026-12-02 · OpenAI · Momentic
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>OpenAI · Momentic</category>
-    </item>
-    <item>
-      <title>用于研发下一代的模型，该先让外界检验吗？</title>
-      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
-      <guid isPermaLink="true">https://www.dwarkesh.com/p/no-internal-external-gap</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Dwarkesh 提议：模型公开部署至少 90 天后，才能用于研发其后继模型。他担心内部与外部能力差距扩大，使社会难以检查研发系统的行为。文章讨论迭代部署、权力集中与竞争激励；这是作者的政策主张，并非已生效规则。
-为什么读：把争论具体到“谁能检验研发中的模型”，同时追问公开部署自身的风险如何处理。
-原文发布：2026-12-02 · Dwarkesh Patel
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>Dwarkesh Patel</category>
-    </item>
-    <item>
-      <title>成本容易算，“做得更好”却未必容易评</title>
-      <link>https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</link>
-      <guid isPermaLink="true">https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Nathan Lambert 与 Florian Brand 从开放模型聊到数据与自我改进。约 27 分钟起，他们区分容易度量的成本改善和难以统一判定的工作质量，讨论前沿评测、专家反馈、数据清理与企业采用的瓶颈。结论是嘉宾观点，不是新的实证测量。
-为什么读：用这组区分检查 RSI 的收益声明：优化的是计算成本、基准分数，还是实际任务质量？
-原文发布：2026-12-02 · Interconnects · Nathan Lambert
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>Interconnects · Nathan Lambert</category>
-    </item>
-    <item>
-      <title>到真实实验台前，模型会怎样犯错？</title>
-      <link>https://evidentmachines.com/frontier-ee-bench/</link>
-      <guid isPermaLink="true">https://evidentmachines.com/frontier-ee-bench/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>FrontierEE 让五个模型操作真实仪器完成十项电子工程任务，每个模型与任务组合运行三次，最佳通过率为 36.7%。失败包括同时改变多个变量、忽略器件尚未冷却、误读测量含义；接线等物理操作仍由人执行，结果由确定性检查判定。
-为什么读：把“会做实验”拆成控制变量、追踪物理状态和保存证据，也留意样本较小带来的排名不确定性。
-原文发布：2026-11-17 · Evident Machines
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>Evident Machines</category>
-    </item>
-    <item>
-      <title>从旧任务里学会少走弯路</title>
-      <link>https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>TokenEconomizer 从仓库内的历史会话提炼短规则、减少无用工具描述，并干预反复失败的尝试。官方解说报告：在六个仓库的 277 个 SWE-Bench 任务上，多个 Agent 组合平均成本降低 18.4%–30.9%，成功率总体保持稳定，费用包含控制器自身调用。
-为什么读：看无需修改模型权重的经验积累怎样生效，特别是旧规则何时加入、何时因新证据失效。
-原文发布：2026-11-16 · Microsoft Research
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>Microsoft Research</category>
-    </item>
-    <item>
-      <title>只盯训练损失，会漏掉哪些进步？</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Jared Kaplan 公布 Anthropic 的预训练损失曲线，讨论它为何难以覆盖强化学习带来的能力变化，并建议结合能力、逃避监控与研发提速指标。两家实验室的损失数据口径不同，不能直接比较数值；这是带内部观察的政策主张。
-为什么读：判断一个限速指标会不会把研究引向未被测量的路径，也留意图表之间的比较条件。
-原文发布：2026-12-04 · Anthropic · Jared Kaplan
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>Anthropic · Jared Kaplan</category>
-    </item>
-    <item>
-      <title>任务分数提高了，改进能力也提高了吗？</title>
-      <link>https://arxiv.org/abs/2612.06167</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.06167</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>研究把智能体分成提出修改的编辑者和接受修改的目标，让初始版与自改版编辑者修改相同目标。在五个模型、三个基准上，自修改提高了验证任务成绩，但新编辑者未稳定写出更好的修改，只是每次修改生成的 token 更少。
-为什么读：把“做得更好”和“更会让系统变好”分开测试，避免把普通优化当成递归改进。
-原文发布：2026-12-03 · arXiv · Anja Surina 等
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>arXiv · Anja Surina 等</category>
-    </item>
-    <item>
-      <title>万卡训练里，慢轨迹和数值偏差怎么处理</title>
-      <link>https://www.minimax.cn/blog/forge-v2</link>
-      <guid isPermaLink="true">https://www.minimax.cn/blog/forge-v2</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>MiniMax 介绍 Forge V2 的预测调度、长尾轨迹续跑、专家权重热切换，以及训练和推理逐位对齐。团队报告对齐后的端到端效率约为原来的 95.64%；文章强调吞吐、稳定性与实验结论可信度需要一起考虑。
-为什么读：沿着一次轨迹生成到训练更新的过程，找出等待、重复计算和数值不一致分别发生在哪里。
-原文发布：2026-12-04 · MiniMax
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>MiniMax</category>
-    </item>
-    <item>
-      <title>解题之外，智能体开始自己写环境模型</title>
-      <link>https://arcprize.org/blog/arc-prize-2026-results-analysis</link>
-      <guid isPermaLink="true">https://arcprize.org/blog/arc-prize-2026-results-analysis</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
-      <description>ARC Prize 公布年度结果与开源方案，重点讨论程序化记忆、可执行环境模型和行动前试验。四支队伍在受算力限制的 ARC-AGI-2 私有测试中超过 85%；ARC-AGI-3 竞赛成绩与前沿模型测试条件不同，不能混排，也不代表已通过通用智能的终极测试。
-为什么读：从获奖代码看智能体怎样保存经验、验证下一步，而不只看总分和冠军名字。
-原文发布：2026-12-04 · ARC Prize · Mike Knoop
-本期：RSI 十条｜改得更好，就更会改进吗？
-关键词：编辑者对照、训练调度、评测口径、生产反馈</description>
-      <category>ARC Prize · Mike Knoop</category>
     </item>
   </channel>
 </rss>

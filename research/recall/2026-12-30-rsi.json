@@ -1,0 +1,1641 @@
+{
+  "date": "2026-12-30",
+  "poll_sha256": "42d8c0d443ace8f76e946bfcb3523623e1c7eebc563111a033698850acd00c29",
+  "method": "listing_keyword_screen",
+  "families": [
+    {
+      "id": "initiative",
+      "name": "主动助手何时开口",
+      "queries": [
+        "\"proactive agent\" OR \"proactive assistant\" OR \"ambient agent\" OR \"always-on assistant\"",
+        "\"always-on assistant\" \"speak up\" evaluation"
+      ],
+      "hits": 9
+    },
+    {
+      "id": "timing",
+      "name": "通知时机与打扰成本",
+      "queries": [
+        "\"notification timing\" OR \"receptivity\" OR \"interruption cost\" OR \"when not to notify\"",
+        "\"when not to notify\" OR \"interruption cost\" push experiment"
+      ],
+      "hits": 1
+    },
+    {
+      "id": "discovery",
+      "name": "用户意图与轨迹挖掘",
+      "queries": [
+        "\"intent discovery\" OR \"intent mining\" OR \"user modeling\" OR \"user modelling\"",
+        "\"user modeling\" OR \"behavior mining\" \"agent swarm\" implicit intent"
+      ],
+      "hits": 22
+    },
+    {
+      "id": "policy",
+      "name": "推送策略与探索",
+      "queries": [
+        "\"push recommendation\" OR \"contextual bandit for notification\" OR \"contextual bandit notification\" OR \"send-time optimization\"",
+        "\"send-time optimization\" OR \"push recommendation\" bandit notifications"
+      ],
+      "hits": 45
+    },
+    {
+      "id": "evaluation",
+      "name": "离线评价与代理指标",
+      "queries": [
+        "\"offline evaluation misleading\" OR \"off-policy evaluation\" OR \"off policy evaluation\" OR \"counterfactual evaluation\"",
+        "\"off-policy evaluation\" recommendation OR \"label leakage\" proxy reward alignment"
+      ],
+      "hits": 8
+    },
+    {
+      "id": "intervention",
+      "name": "漏推与误推",
+      "queries": [
+        "\"missed intervention\" OR \"false intervention\" OR \"over-proactivity\" OR \"overproactivity\"",
+        "\"missed intervention\" OR \"false intervention\" OR \"over-proactivity\" evaluation"
+      ],
+      "hits": 0
+    },
+    {
+      "id": "production",
+      "name": "工业实测与复盘",
+      "queries": [
+        "proactive recommendation system production A/B test postmortem",
+        "\"push notifications\" production experiment holdout opt-out engineering blog"
+      ],
+      "hits": 75
+    }
+  ],
+  "leads": [
+    {
+      "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+      "title": "Offering Zero Data Retention for frontier models",
+      "sources": [
+        "s-1b6229ca02e0"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-19"
+    },
+    {
+      "url": "https://openai.com/academy/personalization",
+      "title": "Personalizing ChatGPT",
+      "sources": [
+        "s-1b6229ca02e0"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-04-10"
+    },
+    {
+      "url": "https://openai.com/index/speak-connor-zwick",
+      "title": "Speak is personalizing language learning with AI",
+      "sources": [
+        "s-1b6229ca02e0"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2025-04-22"
+    },
+    {
+      "url": "https://openai.com/index/booking-com",
+      "title": "Personalizing travel at scale with OpenAI",
+      "sources": [
+        "s-1b6229ca02e0"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2025-03-20"
+    },
+    {
+      "url": "https://openai.com/index/asu",
+      "title": "Personalizing education with ChatGPT",
+      "sources": [
+        "s-1b6229ca02e0"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2024-08-26"
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/safety-enforcement",
+      "title": "Enforcement notifications",
+      "sources": [
+        "s-550749f2f032",
+        "s-d8329decb32e"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/siwc/account-security-notification",
+      "title": "Account security notification",
+      "sources": [
+        "s-550749f2f032",
+        "s-d8329decb32e"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/codex/notifications",
+      "title": "Notifications",
+      "sources": [
+        "s-550749f2f032",
+        "s-d8329decb32e"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://developers.openai.com/codex/security/notifications",
+      "title": "Notifications",
+      "sources": [
+        "s-550749f2f032",
+        "s-d8329decb32e"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://mlanthology.org/iclrw/2022/ehrenberg2022iclrw-study/",
+      "title": "A Study of Off-Policy Learning in Environments with Procedural Content Generation",
+      "sources": [
+        "s-ef6b5e14751c"
+      ],
+      "families": [
+        "evaluation"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41627",
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "sources": [
+        "s-4317c649bc1b"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.32255",
+      "title": "Clarify the User or Verify the World? Uncertainty Routing for Proactive Agents",
+      "sources": [
+        "s-4317c649bc1b",
+        "s-ff10e47e85d5",
+        "s-1191d2e9306f"
+      ],
+      "families": [
+        "initiative"
+      ],
+      "listed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.38691",
+      "title": "How to Learn from Videos through Recursive Self-Improvement for Socially Proactive Intelligence?",
+      "sources": [
+        "s-4317c649bc1b"
+      ],
+      "families": [
+        "initiative"
+      ],
+      "listed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.42006",
+      "title": "Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems",
+      "sources": [
+        "s-ff10e47e85d5"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.44162",
+      "title": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandits",
+      "sources": [
+        "s-ff10e47e85d5"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-12-29"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.30467",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "sources": [
+        "s-ff10e47e85d5"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-12-29"
+    },
+    {
+      "url": "https://www.linkedin.com/blog/engineering/messaging-notifications",
+      "title": "Messaging/Notifications",
+      "sources": [
+        "pa-linnot"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/blog/engineering/recommendations/building-a-large-scale-recommendation-system-people-you-may-know",
+      "title": "Building a Large-Scale Recommendation System: People You May Know",
+      "sources": [
+        "pa-linnot"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/blog/engineering/messaging-notifications/concourse-generating-personalized-content-notifications-in-near",
+      "title": "Concourse: Generating Personalized Content Notifications in Ne...",
+      "sources": [
+        "pa-linnot"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/blog/engineering/messaging-notifications/air-traffic-controller-member-first-notifications-at-linkedin",
+      "title": "Air Traffic Controller: Member-First Notifications at LinkedIn",
+      "sources": [
+        "pa-linnot"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/internalized-visual-thinking",
+      "title": "Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "initiative"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/personalizing-incremental-video-search",
+      "title": "Personalizing Incremental Video Search with Hybrid Text and ID Embeddings",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/proactive-agent-research-environment",
+      "title": "Proactive Agent Research Environment: Simulating Active Users to Evaluate Proactive Assistants",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "initiative"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/contextual-bandits",
+      "title": "Strategic Linear Contextual Bandits",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/ui-intent",
+      "title": "UI-JEPA: Towards Active Perception of User Intent Through Onscreen User Activity",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "discovery"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/hypernetworks-personalizing-asr",
+      "title": "Hypernetworks for Personalizing ASR to Atypical Speech",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/personalizing-asr-models",
+      "title": "Text is All You Need: Personalizing ASR Models using Controllable Speech Synthesis",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/physiomtl",
+      "title": "PhysioMTL: Personalizing Physiological Patterns using Optimal Transport Multi-Task Regression",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/randomized-controlled-trials",
+      "title": "Randomized Controlled Trials without Data Retention",
+      "sources": [
+        "pa-apple"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.44087",
+      "title": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
+      "sources": [
+        "pa-ir"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41843",
+      "title": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation",
+      "sources": [
+        "pa-ir"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38114",
+      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+      "sources": [
+        "pa-ir"
+      ],
+      "families": [
+        "evaluation"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.36417",
+      "title": "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents",
+      "sources": [
+        "pa-hc"
+      ],
+      "families": [
+        "initiative"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.34785",
+      "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+      "sources": [
+        "pa-hc"
+      ],
+      "families": [
+        "initiative"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32484",
+      "title": "DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR",
+      "sources": [
+        "pa-hc"
+      ],
+      "families": [
+        "initiative",
+        "timing"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831724",
+      "title": "RecTemp: Temporal Reasoning in Recommendation Systems",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831816",
+      "title": "Comparability for Recommendation Model Evaluation and Selection from a Multi-stakeholder Perspective",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831897",
+      "title": "Mosaic: A Fleet of User Embedding Specialists for Recommendation at Meta",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831919",
+      "title": "Self-Evolving Recommendation System: End-To-End Autonomous Model Optimization With LLM Agents",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831900",
+      "title": "Tokens are All You Need: Dual-purpose Semantic IDs for Achieving LLM-Level I/O Efficiency in Recommendation Systems",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831820",
+      "title": "When attention is bounded, structure matters: personalizing recommendation explanations under time constraints",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831911",
+      "title": "From M Passes to One: A MapReduce-Style Bootstrap for Pointwise Off-Policy Evaluation in Production Recommenders",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "evaluation",
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3841267",
+      "title": "Deadweight Loss in Recommendation Systems",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831874",
+      "title": "IDProxy: CTR Prediction with Multimodal LLMs for Cold-Start Recommendation at Xiaohongshu",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831942",
+      "title": "Toward Human-Aligned Recommender Systems via Cognitive and Behavioral User Modeling",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831865",
+      "title": "Token Factory: Efficiently Integrating Diverse Signals into Large Recommendation Models",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831937",
+      "title": "From Click Modeling to Offline and Off-Policy Evaluation in Carousel Recommendation",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "evaluation"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831901",
+      "title": "Interest Sequence for User Modeling in Industrial Short-Form Video Recommendation",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831845",
+      "title": "Versioned Late Materialization for Ultra-Long Sequence Training in Recommendation Systems at Scale",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831896",
+      "title": "Personalizing Incremental Video Search with Hybrid Text and ID Embeddings",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831932",
+      "title": "A Self-Triggered Agentic Push Recommendation System",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773078.3831731",
+      "title": "Generalized Position-Based Model: Rethinking Position Weights in Ranking Off-Policy Evaluation",
+      "sources": [
+        "pa-recsys"
+      ],
+      "families": [
+        "evaluation"
+      ],
+      "listed_date": "2026-09-27"
+    },
+    {
+      "url": "https://www.airship.com/channels/push-notifications/",
+      "title": "Push Notifications",
+      "sources": [
+        "pa-mobile"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.airship.com/blog/solving-the-q1-retention-cliff-why-your-mobile-app-is-your-highest-roi-growth-engine/",
+      "title": "Best Practices 4 min read Solving the Q1 retention cliff: Why your mobile app is your highest-ROI growth engine December 11, 2026",
+      "sources": [
+        "pa-mobile"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.airship.com/blog/how-cdiscount-and-airship-are-strengthening-mobile-as-a-key-engagement-and-business-channel/",
+      "title": "Best Practices Industry News & Trends 4 min read How Cdiscount and Airship are strengthening mobile as a key engagement and business channel November 30, 2026",
+      "sources": [
+        "pa-mobile"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/diagnosing-sample-ratio-mismatch-in-online-controlled-experiments-a-taxonomy-and-rules-of-thumb-for-practitioners/",
+      "title": "Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/top-challenges-from-the-first-practical-online-controlled-experiments-summit/",
+      "title": "Top Challenges from the first Practical Online Controlled Experiments Summit",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/three-key-checklists-and-remedies-for-trustworthy-analysis-of-online-controlled-experiments-at-scale/",
+      "title": "Three Key Checklists and Remedies for Trustworthy Analysis of Online Controlled Experiments at Scale",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/beyond-success-rate-utility-as-a-search-quality-metric-for-online-experiments/",
+      "title": "Beyond Success Rate: Utility as a Search Quality Metric for Online Experiments",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/",
+      "title": "A Dirty Dozen: Twelve Common Metric Interpretation Pitfalls in Online Controlled Experiments",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/trustworthy-analysis-of-online-a-b-tests-pitfalls-challenges-and-solutions/",
+      "title": "Trustworthy analysis of online A/B tests: Pitfalls, challenges and solutions",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/pitfalls-of-long-term-online-controlled-experiments/",
+      "title": "Pitfalls of Long-Term Online Controlled Experiments",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/online-experimentation-at-microsoft/",
+      "title": "Online Experimentation at Microsoft",
+      "sources": [
+        "pa-exp"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "sources": [
+        "pa-netflix"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-12-19"
+    },
+    {
+      "url": "https://www.braze.com/company",
+      "title": "About Us Learn how Braze became the leading customer engagement platform",
+      "sources": [
+        "pa-brazecs"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.braze.com/search?productFeature=Mobile Push Notifications",
+      "title": "Mobile Push Notifications",
+      "sources": [
+        "pa-brazecs"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.braze.com/search?topic=Customer Engagement",
+      "title": "Customer Engagement",
+      "sources": [
+        "pa-brazecs"
+      ],
+      "families": [
+        "production"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3790730",
+      "title": "Understanding Adoption, Use, and Abandonment Practices in Baby Tracking",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3791948",
+      "title": "GenRole: Personalizing Role Play for Educators Supporting Autistic Students’ Social Interaction Learning",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3791156",
+      "title": "PosProjector: An Ambient Projection Notification System for Posture Correction During Desk-Based Study",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3790950",
+      "title": "“Tell Me Why You’re Asking”: Exploring How to Increase Engagement in Preference Feedback for Intelligent Notification Systems",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3791358",
+      "title": "Co‑Adaptive Eco‑Nudging: A Privacy‑Preserving Contextual Bandit with User‑Taught Preferences in Everyday Browsing",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3791551",
+      "title": "CASEbot: A Conversational Agent for Structuring and Personalizing the Design of Self-Experiments in Personal Health",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3791437",
+      "title": "Skill-Adaptive Ghost Instructors: Enhancing Retention and Reducing Over-Reliance in VR Piano Learning",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3772318.3790957",
+      "title": "\"Having Lunch Now\": Understanding How Users Engage with a Proactive Agent for Daily Planning and Self-Reflection",
+      "sources": [
+        "pa-chi"
+      ],
+      "families": [
+        "initiative"
+      ],
+      "listed_date": "2026-04-13"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3802531",
+      "title": "ExUM 2026 - 8th Workshop on Explainable User Modeling and Personalised Systems",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806153",
+      "title": "Enhancing Diversity in News Recommendations Increases Click-Through Rates: Insights from an Online Experiment and User Study",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806781",
+      "title": "Harnessing Query Context for Personalized User Intent-Aware Sequential Recommendation",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806188",
+      "title": "User Modelling and Adaptation in Immersive Preventive Health Interventions: A Systematic Review and Evidence Map",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806162",
+      "title": "May the Force Be with You: Force-Aware and Explainable User Modeling for Personalized Psychomotor Support",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3812726",
+      "title": "DUPLet: Dynamic User Modeling for Personalized Cover Letter Generation",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3807906",
+      "title": "Multi-Objective Candidate Generation for Reciprocal Recommendation at Hinge",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806166",
+      "title": "Personalizing Font Size Normalization: Linguistic Background Shapes Which Font Attributes Matter",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3812721",
+      "title": "Identifying Misinformation Spreaders through Multi-Source User Modeling",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806190",
+      "title": "Eyes Can’t Always Tell: Fusing Eye Tracking and User Priors for User Modeling under AI Advice Conditions",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3812706",
+      "title": "From Labels to Context: Context-Sensitive User Modeling of Affect with Large Language Models",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3802525",
+      "title": "First International Workshop on User Modeling, Personalization, and Adaptive Systems for Sustainability and Social Good (UMAP4Good 2026)",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3803068",
+      "title": "Designing Operator-Centred Recommender Systems for Knowledge Retention in Industrial Manufacturing",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3806160",
+      "title": "Explanation Demand as a Trait, Not a State: Implications for User Modeling in Adaptive Systems",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3802526",
+      "title": "8th UMAP Workshop on Fairness in User Modeling, Adaptation, and Personalization (FairUMAP 2026)",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774935.3802530",
+      "title": "ParaAdapt: Parametric User Modeling & Adaptation for Navigating Complex Interactive Domains",
+      "sources": [
+        "pa-umap"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-06-07"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818322",
+      "title": "Bending the Scaling Law Curve in Large-Scale Recommendation Systems",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3817809",
+      "title": "Generalizable Multi-Pass Training of Ads Recommendation Models with Foundation Model Guidance",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818429",
+      "title": "HGenPush: A Heterogeneous Generative Recommendation Architecture for Industrial Push Notification Systems",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770854.3783943",
+      "title": "Uncertainty-Aware Planning for Disambiguating User Intent in Interactive LLM Agents: Application to Baidu Maps",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-04-20"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818467",
+      "title": "RecCompl: Efficient Model Compilation for Industrial Scale Recommendation Models with PyTorch 2",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818486",
+      "title": "Stop Treating Collisions Equally: Qualification-Aware Semantic ID Learning for Recommendation at Industrial Scale",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818460",
+      "title": "Personalizing Marketplace Policies with Competing Objectives and Constrained Experiments: Evidence from a Job Marketplace",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818142",
+      "title": "One Sequential Recommendation Model Pretrained from Synthetic Priors Predicts Multiple Datasets",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818340",
+      "title": "Climber-Pilot: A Non-Myopic Generative Recommendation Model Towards Better Instruction-Following",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818438",
+      "title": "Kunlun: Establishing Scaling Laws for Massive-Scale Recommendation Systems through Unified Architecture Design",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3817930",
+      "title": "Personalizing Large Language Models with User Profile Memory",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770854.3780276",
+      "title": "Beyond Content: Integrating Generated User Intent and Planned Behavior Theory for Reliable Fake News Detection",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-04-20"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770855.3818410",
+      "title": "FLEDA: Forecasting-Based Data Partition Placement for Efficient Deep Learning Recommendation Model Training",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-08-08"
+    },
+    {
+      "url": "https://doi.org/10.1145/3770854.3783925",
+      "title": "MTGenRec: An Efficient Distributed Training System for Generative Recommendation Models in Meituan",
+      "sources": [
+        "pa-kdd"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-04-20"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3777970",
+      "title": "Unlocking Scaling Law in Industrial Recommendation Systems with a Three-step Paradigm based Large User Model",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3779211.3795736",
+      "title": "Selective LLM-Guided Regularization for Enhancing Recommendation Models",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-02-22"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3779373",
+      "title": "PushGen: Push Notifications Generation with LLM",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3778006",
+      "title": "RPE4Rec: Enhancing Dynamic Node Retrieval with Efficient Relative Position Encoding for Recommendation Systems",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3778011",
+      "title": "Breaking Determinism: Stochastic Modeling for Reliable Off-Policy Evaluation in Ad Auctions",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "evaluation"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3779391",
+      "title": "Abacus: Self-Supervised Event Counting-Aligned Distributional Pretraining for Sequential User Modeling",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3784978",
+      "title": "RankGraph-Context: Empowering Different Industrial Recommendation System Stages",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3773966.3777953",
+      "title": "Revisiting IPS in Recommendation Models: Unveiling Its Impact on Model Performance",
+      "sources": [
+        "pa-wsdm"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-02-21"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792990",
+      "title": "Cross-Domain Fake News Detection on Unseen Domains via LLM-Based Domain-Aware User Modeling",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792107",
+      "title": "Graph Retention Networks for Dynamic Graphs",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792928",
+      "title": "Revisiting IPS-based Algorithms for Off-Policy Evaluation of Contextual Bandits",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "policy",
+        "evaluation"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792253",
+      "title": "Bridging Explicit and Implicit Intent: Unified Interest Generative Method for Joint Search-Recommendation Modeling",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792130",
+      "title": "Reinforcement Learning-Constrained Segmented User Modeling with Large Language Models for Recommendation",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792181",
+      "title": "Off-Policy Learning with Limited Supply",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "evaluation"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774904.3792156",
+      "title": "DiffGRM: Diffusion-based Generative Recommendation Model",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-04-12"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774905.3795718",
+      "title": "LLM and Agents for Recommendation Systems (LARS)",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-05-28"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774905.3795719",
+      "title": "LLM-augmented Hybrid Recommendation System for Structured Classification of Customs Commodity Descriptions",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-05-28"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774905.3794668",
+      "title": "Knowledge Graph Editing Model for Enhancing Recommendation Systems",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-05-28"
+    },
+    {
+      "url": "https://doi.org/10.1145/3774905.3795728",
+      "title": "LLMs as Orchestrators: Constraint-Compliant Multi-Agent Optimization for Recommendation Systems",
+      "sources": [
+        "pa-www"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-05-28"
+    },
+    {
+      "url": "https://doi.org/10.1145/3830398.3830576",
+      "title": "Leadership in Human–Robot Teams: Effects of Proactive Agent Behavior on Group Cohesion",
+      "sources": [
+        "pa-uist"
+      ],
+      "families": [
+        "initiative"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1145/3830398.3830518",
+      "title": "HeadRoom: Lightweight, Edge-deployable Pipeline for Adaptive Notification Routing",
+      "sources": [
+        "pa-uist"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://www.geteppo.com/personalization",
+      "title": "Contextual Bandits",
+      "sources": [
+        "pa-eppo"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://www.geteppo.com/blog/netflix-lyft-yahoo-contextual-bandits",
+      "title": "AI/ML How Netflix, Lyft, and Yahoo use Contextual Bandits for Personalization Ryan Lucht · June 5, 2024",
+      "sources": [
+        "pa-eppo"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1145/3841169",
+      "title": "Diffusion Models in Recommendation Systems: A Survey",
+      "sources": [
+        "pa-tors"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-12-17"
+    },
+    {
+      "url": "https://doi.org/10.1145/3874549",
+      "title": "Benefit or Burden?: Using Impression Logs for News Recommendation Systems",
+      "sources": [
+        "pa-tors"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-12-10"
+    },
+    {
+      "url": "https://doi.org/10.1145/3757327",
+      "title": "A Comparative Survey Of Algorithmic Feed Recommendation System Designs",
+      "sources": [
+        "pa-tors"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-10-27"
+    },
+    {
+      "url": "https://doi.org/10.1145/3771279",
+      "title": "The Upside of Bias: Personalizing Long-Tail Item Recommendations with Biased Sampling",
+      "sources": [
+        "pa-tors"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-07-28"
+    },
+    {
+      "url": "https://doi.org/10.1145/3734527",
+      "title": "CROSS: Feedback-Oriented Multi-Modal Dynamic Alignment in Recommendation Systems",
+      "sources": [
+        "pa-tors"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-03-05"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11257-026-09457-5",
+      "title": "A novel behavior–attribute collaboration-based sequential recommendation model with time-aware attention",
+      "sources": [
+        "pa-umuai"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-11-10"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11257-026-09447-7",
+      "title": "Personalizing gamified stress management application: the impact of gamification user types on persuasive strategies",
+      "sources": [
+        "pa-umuai"
+      ],
+      "families": [
+        "policy"
+      ],
+      "listed_date": "2026-07-22"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11257-026-09442-y",
+      "title": "A novel heterogeneous hypergraph social network recommendation system",
+      "sources": [
+        "pa-umuai"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-02-04"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11257-025-09432-6",
+      "title": "Generating explanations for knowledge-aware conversational recommendation systems",
+      "sources": [
+        "pa-umuai"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2025-06-20"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11257-024-09418-w",
+      "title": "TriDeepRec: a hybrid deep learning approach to content- and behavior-based recommendation systems",
+      "sources": [
+        "pa-umuai"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2024-10-23"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11257-024-09398-x",
+      "title": "Understanding user intent modeling for conversational recommender systems: a systematic literature review",
+      "sources": [
+        "pa-umuai"
+      ],
+      "families": [
+        "discovery"
+      ],
+      "listed_date": "2024-06-06"
+    },
+    {
+      "url": "https://www.courier.com/platform/notification-infrastructure",
+      "title": "Notification Infrastructure",
+      "sources": [
+        "pa-courier"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://www.courier.com/solutions/alert-notifications",
+      "title": "Alert Notifications",
+      "sources": [
+        "pa-courier"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.courier.com/solutions/inbox",
+      "title": "Notification Center",
+      "sources": [
+        "pa-courier"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://www.courier.com/blog/tag/notifications-landscape",
+      "title": "Notifications Landscape",
+      "sources": [
+        "pa-courier"
+      ],
+      "families": [
+        "policy",
+        "production"
+      ]
+    },
+    {
+      "url": "https://www.courier.com/blog/is-twilio-hipaa-compliant",
+      "title": "Is Twilio HIPAA compliant? BAAs for your whole stack Twilio signs a BAA on its Security and Enterprise Editions, for products on its HIPAA-eligible list. What that list covers, what it leaves out (SendGrid, WhatsApp, Notify), and which other notification vendors sign BAAs. By Emily Lane November 18…",
+      "sources": [
+        "pa-courier"
+      ],
+      "families": [
+        "policy"
+      ]
+    },
+    {
+      "url": "https://booking.ai/measuring-the-difference-in-interference-level-between-two-online-experiment-randomization-5edfbc355e3f?source=rss----4d265f07defc---4",
+      "title": "Measuring the Difference in Interference Level between Two Online Experiment Randomization…",
+      "sources": [
+        "pa-booking"
+      ],
+      "families": [
+        "production"
+      ],
+      "listed_date": "2026-12-17"
+    }
+  ]
+}

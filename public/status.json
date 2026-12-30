@@ -3,19 +3,19 @@
     "id": "arxiv-ai",
     "name": "arXiv · cs.AI",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 73 条，过滤 831 条，无效 0 条"
   },
   {
     "id": "arxiv-lg",
     "name": "arXiv · cs.LG",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 42 条，过滤 899 条，无效 0 条"
   },
   {
     "id": "arxiv-cl",
     "name": "arXiv · cs.CL",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 21 条，过滤 398 条，无效 0 条"
   },
   {
     "id": "sakana",
@@ -33,7 +33,7 @@
     "id": "interconnects",
     "name": "Interconnects",
     "status": "ok",
-    "detail": "匹配 6 条，过滤 14 条，无效 0 条"
+    "detail": "匹配 7 条，过滤 13 条，无效 0 条"
   },
   {
     "id": "openai-news",
@@ -45,25 +45,25 @@
     "id": "arxiv-ma",
     "name": "arXiv · cs.MA",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 3 条，过滤 59 条，无效 0 条"
   },
   {
     "id": "arxiv-se",
     "name": "arXiv · cs.SE",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 5 条，过滤 89 条，无效 0 条"
   },
   {
     "id": "arxiv-ir",
     "name": "arXiv · cs.IR",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 12 条，过滤 62 条，无效 0 条"
   },
   {
     "id": "arxiv-hc",
     "name": "arXiv · cs.HC",
     "status": "ok",
-    "detail": "匹配 0 条，过滤 0 条，无效 0 条"
+    "detail": "匹配 2 条，过滤 76 条，无效 0 条"
   },
   {
     "id": "pa-netflix",
