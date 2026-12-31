@@ -1,5 +1,365 @@
 [
   {
+    "title": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
+    "url": "https://arxiv.org/abs/2612.49151",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.HC",
+    "source_id": "arxiv-hc",
+    "summary": "arXiv:2612.49151v1 Announce Type: new Abstract: Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI companions across children's age g…"
+  },
+  {
+    "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+    "url": "https://arxiv.org/abs/2612.49047",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.49047v1 Announce Type: new Abstract: Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalo…"
+  },
+  {
+    "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+    "url": "https://arxiv.org/abs/2612.48925",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48925v1 Announce Type: cross Abstract: Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or ad…"
+  },
+  {
+    "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.48915",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48915v1 Announce Type: new Abstract: When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the…"
+  },
+  {
+    "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+    "url": "https://arxiv.org/abs/2612.48797",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48797v1 Announce Type: cross Abstract: Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it…"
+  },
+  {
+    "title": "Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.48685",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.48685v1 Announce Type: new Abstract: Does moving a fixed budget of low-rank adaptation (LoRA) parameters across Transformer layers change what a model retains during sequential fine-tuning? We compare uniform ranks with three allocations that concentrate rank in the early, middle or late third of Qwen3-4B-Instruct-2507. Each uses 5,898,240 trainable parameters. We train one adapter per…"
+  },
+  {
+    "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.48676",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.48676v1 Announce Type: cross Abstract: We study recursive self-improvement through agent skills (Agent Skill RSI), in which agents continually learn how to improve their skills more effectively as they refine them. We develop a finite-budget mathematical framework for the joint evolution of skill libraries and context-dependent skill editors. We compare an editor that learns from histo…"
+  },
+  {
+    "title": "Selective Answer Replacement in Frozen Language Models",
+    "url": "https://arxiv.org/abs/2612.48651",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48651v1 Announce Type: new Abstract: Language models can produce plausible but incorrect responses even when another generation from the same frozen model answers correctly. Recovering these alternatives could improve reliability at inference time, but replacement can also discard an answer that was already correct. We study this trade-off in selective answer replacement (SAR): a greed…"
+  },
+  {
+    "title": "Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers",
+    "url": "https://arxiv.org/abs/2612.48620",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.48620v1 Announce Type: new Abstract: A verifier of an AI agent's random tool picks can accept every honest record and still certify a wrong pick. We give a three-part test for such verifiers: compare certified picks with brute force on small cases, check their distribution, and confirm that corrupted records are rejected. Its new part is an exact oracle for verifiers that score only so…"
+  },
+  {
+    "title": "Detecting a scalar source in turbulent flow over an open cavity: where and when should we measure?",
+    "url": "https://arxiv.org/abs/2612.48574",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.48574v1 Announce Type: cross Abstract: Can downstream concentration measurements reveal a hidden scalar source in turbulent flow over an open cavity? We train neural networks on large-eddy simulations to detect and locate a source when inlet conditions are known but the instantaneous velocity field is unknown. From the outlet window alone, the networks detect most channel sources but f…"
+  },
+  {
+    "title": "Can LLM agents collaborate rationally under a budget?",
+    "url": "https://arxiv.org/abs/2612.48433",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48433v1 Announce Type: new Abstract: With limited resources, collaborating agents must decide what to share and how to use what they learn while balancing communication costs against task success. We study these decisions in self-play mazes where two LLM agents share a budget for moves and messages. Exact Bayesian benchmarks allow us to distinguish the effects of unshared evidence from…"
+  },
+  {
+    "title": "Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution",
+    "url": "https://arxiv.org/abs/2612.48423",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48423v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves reasoning in large language models, yielding strong gains on mathematics and code. However, it relies on gold answers or unit-test sandboxes; when recent label-free methods replace them with fast-mode majority voting or token confidence, they reinforce wrong pluralities and shrink Pass@N…"
+  },
+  {
+    "title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
+    "url": "https://arxiv.org/abs/2612.48413",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.48413v1 Announce Type: new Abstract: Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. Evaluating seven ALMs across two intera…"
+  },
+  {
+    "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+    "url": "https://arxiv.org/abs/2612.48404",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48404v1 Announce Type: cross Abstract: Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effe…"
+  },
+  {
+    "title": "How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization",
+    "url": "https://arxiv.org/abs/2612.48333",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48333v1 Announce Type: new Abstract: Self-play preference optimization scores $K$ responses per prompt by judging all $\\binom{K}{2}$ pairs, so comparison cost grows quadratically with $K$. We instead randomly assign responses to a sparse comparison graph, judge only its edges, and linearly reconstruct every response's round-robin score with exact conditional unbiasedness, even under cy…"
+  },
+  {
+    "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+    "url": "https://arxiv.org/abs/2612.48217",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.48217v1 Announce Type: cross Abstract: Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulation tasks. Runtime failure monitors are needed to promptly detect executions that are likely to be unsuccessful without repeatedly interrupting successful ones. Existing monitors, s…"
+  },
+  {
+    "title": "Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs",
+    "url": "https://arxiv.org/abs/2612.48193",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48193v1 Announce Type: cross Abstract: Diffusion vision-language models (dVLMs) repeatedly process numerous visual tokens during denoising, incurring substantial inference cost. Visual token compression reduces this cost, but aggressive pruning can discard fine details and merging can blur spatial distinctions. In parallel masked diffusion, one full-resolution step predicts logits for…"
+  },
+  {
+    "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "url": "https://arxiv.org/abs/2612.48151",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.48151v1 Announce Type: cross Abstract: Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce \\textbf{Multi-Turn FlowBalance} and \\textbf{Multi-Turn FlowRL} for outco…"
+  },
+  {
+    "title": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+    "url": "https://arxiv.org/abs/2612.47992",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47992v1 Announce Type: new Abstract: Misreading content or mismatching evidence in financial documents---where numbers and clauses carry strict business meanings---can distort analytical conclusions. Effective processing must therefore faithfully preserve the original content and structure while grounding downstream judgments and calculations in traceable source evidence. We propose Fi…"
+  },
+  {
+    "title": "SoulStage: Interactive AI Companions in a Simulated Society",
+    "url": "https://arxiv.org/abs/2612.47907",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47907v1 Announce Type: new Abstract: Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments. To simulate human social interaction more closely, we examine how participants influence one another at different time scales. We present SoulStage, a framework for multi-agent social simu…"
+  },
+  {
+    "title": "CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments",
+    "url": "https://arxiv.org/abs/2612.47817",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47817v1 Announce Type: cross Abstract: A central challenge in recursive self-improvement (RSI) is providing reliable feedback when language models generate their own training problems. When verification requires an answer key, a model is limited to problems it already knows how to solve. We introduce CREST (Continuous Reference-free Environment Self-Training), a self-training framework…"
+  },
+  {
+    "title": "Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage",
+    "url": "https://arxiv.org/abs/2612.47810",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47810v1 Announce Type: cross Abstract: Cooperative battery fleets sharing a transformer must track tariffs while honoring day-long commitments: refilling energy by midnight, delivering promised kilowatt-hours in strict windows, obeying shared feeder limits, and avoiding irreversible peak-demand spikes. Standard runtime safety filters check only whether today's action leaves a physicall…"
+  },
+  {
+    "title": "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting",
+    "url": "https://arxiv.org/abs/2612.47592",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.MA",
+    "source_id": "arxiv-ma",
+    "summary": "arXiv:2612.47592v1 Announce Type: new Abstract: When several calls to one language model answer the same question, how much does coordination add over majority voting? Many comparisons change the model, the agents and the budget together. We vary the reasoning effort of gpt-5-nano from minimal to high and compare aggregation, role prompts and graph selection with voting at the same number of call…"
+  },
+  {
+    "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "url": "https://arxiv.org/abs/2612.47508",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47508v1 Announce Type: cross Abstract: Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it incurs no more violations than the trusted initial agent, or founder. We present SAGA, a s…"
+  },
+  {
+    "title": "Adaloom: A Self-Improving Autonomous Software Factory with Shared Context and Isolated Execution",
+    "url": "https://arxiv.org/abs/2612.47494",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.SE",
+    "source_id": "arxiv-se",
+    "summary": "arXiv:2612.47494v1 Announce Type: new Abstract: We present Adaloom, an autonomous software factory that connects request intake, specification, implementation, testing, review and release around two human approval gates. Agents perform the work between the gates; people approve acceptance criteria and authorize changes. Successful end-to-end factory runs demonstrate the integration of these stage…"
+  },
+  {
+    "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+    "url": "https://arxiv.org/abs/2612.47488",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47488v1 Announce Type: new Abstract: Developers of open-weight language models invest heavily in safety training so that their models refuse harmful requests, but anyone who downloads the weights can undo it. A model can be abliterated, its refusal behaviour removed by projecting a few directions out of its weights, and republished on a public hub as an ordinary fine-tune, so that its…"
+  },
+  {
+    "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+    "url": "https://arxiv.org/abs/2612.47438",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47438v1 Announce Type: cross Abstract: Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scena…"
+  },
+  {
+    "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+    "url": "https://arxiv.org/abs/2612.47343",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2612.47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal updating as a monolithic accuracy or locality problem, we decompose post-update behavior along two axes: whether update…"
+  },
+  {
+    "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+    "url": "https://arxiv.org/abs/2612.47265",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly realized by any individual agent. Second,…"
+  },
+  {
+    "title": "KissChess: Two Paths to Victory",
+    "url": "https://arxiv.org/abs/2612.41516",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.41516v2 Announce Type: replace Abstract: KissChess is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome called Kissma…"
+  },
+  {
+    "title": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-Man",
+    "url": "https://arxiv.org/abs/2612.38505",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.38505v2 Announce Type: replace Abstract: When an agent's policy and execution harness both change, how can researchers tell which change improved its behavior? We study this question in a 13-level Pac-Man game where the policy chooses objectives and the harness plans and executes moves. We used threat profiling to estimate how often play from a saved board failed within 20 moves. To tr…"
+  },
+  {
+    "title": "CoGCo: Codec Guided Training-free Video-LLM Token Compressor",
+    "url": "https://arxiv.org/abs/2612.32460",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.32460v2 Announce Type: replace-cross Abstract: Video Large Language Models (Video LLMs) process thousands of visual tokens from sampled frames, making redundant video representations a major source of inference cost. Training-free video token compression must preserve persistent scene context and subtle temporal changes, yet token saliency alone does not reveal which information requir…"
+  },
+  {
+    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "url": "https://arxiv.org/abs/2612.25794",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.25794v3 Announce Type: replace Abstract: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering choi…"
+  },
+  {
+    "title": "MemCtrl: Do users have control over their agent's memory?",
+    "url": "https://arxiv.org/abs/2612.16892",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.16892v2 Announce Type: replace-cross Abstract: As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely focuses on improving memory retention and personalization, imp…"
+  },
+  {
+    "title": "Reinforcement Learning Control of Information Erasure in Quantum Error Correction",
+    "url": "https://arxiv.org/abs/2611.38575",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2611.38575v2 Announce Type: cross Abstract: Every round of quantum error correction (QEC) erases information. Standard protocols erase every round, and by Landauer's principle every erasure dissipates heat. In this paper we ask how much of that erasure protection actually needs. The decisions made in each round, whether to check or skip, keep or erase the syndrome, and correct now or in sof…"
+  },
+  {
+    "title": "SWE-Growth: Teacher-Guided Adaptive Self-Play for Software Engineering Agents",
+    "url": "https://arxiv.org/abs/2611.23876",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.SE",
+    "source_id": "arxiv-se",
+    "summary": "arXiv:2611.23876v3 Announce Type: replace Abstract: Training software engineering agents requires executable repository tasks that adapt as the agent improves. Alongside static task pools, self-play can generate new repair tasks from a compact seed set; however, under binary execution rewards, selecting tasks solely by the Student's outcomes leaves solvable all-fail tasks unused and concentrates…"
+  },
+  {
+    "title": "MIPR: A Benchmark for Reasoning-Intensive Multimodal Intent-to-Product Retrieval with Multi-Category Solutions",
+    "url": "https://arxiv.org/abs/2611.22509",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.IR",
+    "source_id": "arxiv-ir",
+    "summary": "arXiv:2611.22509v2 Announce Type: replace Abstract: Real-world e-commerce queries often express user intent without naming a target product, and a single intent may be fulfilled by products from multiple categories. However, existing multimodal retrieval benchmarks typically assume a relatively well-defined target, leaving retrieval for intents with multi-category solutions less explored. To fill…"
+  },
+  {
+    "title": "ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction",
+    "url": "https://arxiv.org/abs/2609.36835",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.36835v2 Announce Type: replace Abstract: Long-context large language model inference is bottlenecked by KV caches that grow linearly with sequence length. This burden is especially severe for long, reusable context prefixes, whose cache must serve many downstream queries. Reconstruction-based methods such as Attention Matching achieve strong downstream task performance with compact KV…"
+  },
+  {
+    "title": "TransRetrieval: Scaling Up Transformer-Based Retrieval for Industrial Recommendation",
+    "url": "https://arxiv.org/abs/2608.25528",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.IR",
+    "source_id": "arxiv-ir",
+    "summary": "arXiv:2608.25528v2 Announce Type: replace Abstract: Applying scaling laws to recommendation retrieval is hindered by feature heterogeneity: naively stacking Transformer layers yields diminishing returns because heterogeneous fields produce severe token-norm divergence. We present TransRetrieval, a Transformer-based retrieval framework that scales with both computational budget and cross-domain da…"
+  },
+  {
+    "title": "KVDiagnosis: Diagnosing KV-Cache Compression Failures in Long-Context Language Models",
+    "url": "https://arxiv.org/abs/2608.09412",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2608.09412v2 Announce Type: replace Abstract: When key-value (KV) cache compression lowers a language model's accuracy, benchmark scores alone cannot explain why. We propose KVDiagnosis, a diagnostic framework for KV-cache compression that helps developers identify where compression disrupts inference and formulate hypotheses about how to address these failures. KVDiagnosis identifies quest…"
+  },
+  {
+    "title": "Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning",
+    "url": "https://arxiv.org/abs/2605.22511",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2605.22511v5 Announce Type: replace Abstract: Outcome based reinforcement learning provides a simple and effective recipe for training search augmented reasoning agents. Recent work seeks further improvements through stronger external teachers, auxiliary process supervision, specialized reward shaping, and increasingly elaborate training pipelines. This raises a natural question: can agents…"
+  },
+  {
+    "title": "SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory",
+    "url": "https://arxiv.org/abs/2605.12061",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2605.12061v3 Announce Type: replace Abstract: Long-term memory is becoming a central bottleneck for language agents. Existing RAG and GraphRAG systems largely treat memory graphs as static retrieval middleware, which limits their ability to recover complete evidence chains from partial cues, exploit reusable graph-structural roles, and improve the memory itself through downstream feedback.…"
+  },
+  {
+    "title": "SEVerA: Verified Synthesis of Self-Evolving Agents",
+    "url": "https://arxiv.org/abs/2603.25111",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2603.25111v4 Announce Type: replace Abstract: Self-improving LLM agents, in which a planner LLM continuously synthesizes and fine-tunes agent programs that combine tool calls with parametric components such as LLMs, have proven effective on tasks like program repair and scientific discovery. However, such frameworks can exhibit undesirable behavior on unseen inputs, and since synthesized pr…"
+  },
+  {
+    "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents",
+    "url": "https://arxiv.org/abs/2603.16496",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.CL",
+    "source_id": "arxiv-cl",
+    "summary": "arXiv:2603.16496v3 Announce Type: replace Abstract: Large language model (LLM) agents increasingly rely on external memory to support long-horizon interaction, personalized assistance, and multi-step reasoning. However, existing memory systems still face three core challenges: they often rely too heavily on semantic similarity, which can miss evidence crucial for user-centric understanding; they…"
+  },
+  {
+    "title": "FusID: Modality-Fused Semantic IDs for Generative Music Recommendation",
+    "url": "https://arxiv.org/abs/2601.08764",
+    "date": "2026-12-31T05:00:00Z",
+    "source": "arXiv · cs.IR",
+    "source_id": "arxiv-ir",
+    "summary": "arXiv:2601.08764v2 Announce Type: replace Abstract: Generative recommendation systems have achieved significant advances by leveraging semantic IDs to represent items. However, existing approaches that tokenize each modality independently face two critical limitations: (1) redundancy across modalities that reduces efficiency, and (2) failure to capture inter-modal interactions that limits item re…"
+  },
+  {
     "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
     "url": "https://arxiv.org/abs/2612.47016",
     "date": "2026-12-30T05:00:00Z",
@@ -896,14 +1256,6 @@
     "summary": "arXiv:2612.41517v1 Announce Type: cross Abstract: Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these agents probe, exploit, and move laterally around the clock across parallel workers at low marginal cost, while human defenders remain bound to slow, manual response. This creates…"
   },
   {
-    "title": "Penelope Chess: Two Paths to Victory",
-    "url": "https://arxiv.org/abs/2612.41516",
-    "date": "2026-12-29T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own k…"
-  },
-  {
     "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
     "url": "https://arxiv.org/abs/2612.40984",
     "date": "2026-12-29T05:00:00Z",
@@ -1512,14 +1864,6 @@
     "summary": "arXiv:2612.38800v1 Announce Type: cross Abstract: Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this…"
   },
   {
-    "title": "Model and Harness: Execution Repairs and Policy Adaptation in Pac-M",
-    "url": "https://arxiv.org/abs/2612.38505",
-    "date": "2026-12-24T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.38505v1 Announce Type: new Abstract: When an agent's policy and execution harness both change, how can researchers tell which change improved its behavior? We study this question in a 13-level Pac-Man game where the policy chooses objectives and the harness plans and executes moves. We used threat profiling to estimate how often play from a saved board failed within 20 moves. To train…"
-  },
-  {
     "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
     "url": "https://arxiv.org/abs/2612.38463",
     "date": "2026-12-24T05:00:00Z",
@@ -1542,14 +1886,6 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.35248v2 Announce Type: replace Abstract: Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central question is whether training on the selected examples improves performance on independent problems. We introduce EVERA, a data-free self-evolution fra…"
-  },
-  {
-    "title": "SWE-Growth: Teacher-Guided Adaptive Self-Play for Software Engineering Agents",
-    "url": "https://arxiv.org/abs/2611.23876",
-    "date": "2026-12-24T05:00:00Z",
-    "source": "arXiv · cs.SE",
-    "source_id": "arxiv-se",
-    "summary": "arXiv:2611.23876v2 Announce Type: replace Abstract: Training software engineering agents requires executable repository tasks that adapt as the agent improves. Alongside static task pools, self-play can generate new repair tasks from a compact seed set; however, under binary execution rewards, selecting tasks solely by the Student's outcomes leaves solvable all-fail tasks unused and concentrates…"
   },
   {
     "title": "ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization",
@@ -1758,14 +2094,6 @@
     "source": "arXiv · cs.LG",
     "source_id": "arxiv-lg",
     "summary": "arXiv:2612.32082v1 Announce Type: new Abstract: Agent self-evolution has garnered increasing attention, where LLM agents improve their policies by extracting and internalizing reusable skills from their own interactions. However, we find that current methods can exhibit \\emph{evolutionary stagnation}, where policy improvement gradually diminishes over successive evolution rounds as skill-extracti…"
-  },
-  {
-    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
-    "url": "https://arxiv.org/abs/2612.25794",
-    "date": "2026-12-23T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.25794v2 Announce Type: replace Abstract: If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? We embed blind LLM scientists inside frozen recurrent, Transformer, and diffusion world models, pairing an exact physical laboratory with pretrained Atari benchmarks. We show that a world model's engineering choi…"
   },
   {
     "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
@@ -2206,14 +2534,6 @@
     "source": "arXiv · cs.CL",
     "source_id": "arxiv-cl",
     "summary": "arXiv:2606.13317v3 Announce Type: replace Abstract: Skill self-evolution methods for LLM agents aim to turn execution trajectories into reusable skill documents. However, current pipelines typically derive skill patches from a single trajectory per task, merge them indiscriminately, and load the entire skill corpus during inference. These choices lead to unreliable evidence extraction, the accumu…"
-  },
-  {
-    "title": "Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning",
-    "url": "https://arxiv.org/abs/2605.22511",
-    "date": "2026-12-22T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2605.22511v4 Announce Type: replace Abstract: Outcome based reinforcement learning provides a simple and effective recipe for training search augmented reasoning agents. Recent work seeks further improvements through stronger external teachers, auxiliary process supervision, specialized reward shaping, and increasingly elaborate training pipelines. This raises a natural question: can agents…"
   },
   {
     "title": "Memory Intelligence Agent",
