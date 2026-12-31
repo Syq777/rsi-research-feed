@@ -1,0 +1,2029 @@
+{
+  "date": "2026-12-31",
+  "poll_sha256": "9df96db5e3bc7f07fa77c08fe3c6cf3a337823c388b987a8c97e8d9f553423c4",
+  "method": "全池题名初筛与七族公开检索合并，核原文、摘要或题录，按首发日及前七期去重。full_text 表示取得原文并核对相关部分，不代表复现实验。",
+  "recall_file": "research/recall/2026-12-31-rsi.json",
+  "searches": [
+    {
+      "family": "initiative",
+      "query": "\"proactive agent\" OR \"ambient agent\" or \"always-on assistant\" \"speak up\" proactive assistance user needs after:2026-11-30 / proactive assistant when to ask clarifying questions intervene user intent December 2026 site:arxiv.org",
+      "result": "检索到主动澄清、意图对齐与个人助理评测。回查 ClarifyVA 的 211 个数据分析任务及 LifeTrail 中个人是否愿意被打扰的标注，排除只讨论通用生成质量的材料。"
+    },
+    {
+      "family": "timing",
+      "query": "\"notification timing\" OR \"notification receptivity\" OR \"interruption cost\" \"when not to notify\" December 2026 after:2026-11-30 / agent help interruptibility opportune moment user frustration CHI UIST IUI December 2026",
+      "result": "题名初筛无命中。另查 CHI、UIST、IUI 与近期原稿，比较主动澄清的交互成本、LifeTrail 的时间切分和 ASAPP 的等待条件，未找到可当作通用冷却时长的试验。"
+    },
+    {
+      "family": "discovery",
+      "query": "\"intent discovery\" OR \"intent mining\" OR \"trajectory mining\" user modeling shopping behavior mining Dec 2026 after:2026-11-30 / user journey struggling customer intent behavioral signals repeated searches no results agent swarm recommendation 2026 December",
+      "result": "检索与 Google Research 目录交叉定位购物意图归类，核对 Scrunch 英美自愿面板的留出标注及多模型交叉检查。群体分布不自动成为个人偏好，未找到能确认跨助手推断带来购买增量的对照。"
+    },
+    {
+      "family": "policy",
+      "query": "\"push recommendation\" OR \"contextual bandit notification\" OR \"send-time optimization\" experiment 2026 December after:2026-11-30 / push notification contextual bandit in-app targeting incremental lift back in stock alert intent after:2026-11-30",
+      "result": "补查推送策略、上下文 bandit 与发送时机，另查 Lia 的提示形式实验及共享汽车的留出案例。前一日的随机拦截研究不重复入选。"
+    },
+    {
+      "family": "evaluation",
+      "query": "\"off-policy evaluation\" \"offline evaluation\" misleading recommendation December 2026 OPE after:2026-11-30 / recommendation \"label leakage\" proxy reward alignment conversion online experiment December 2026",
+      "result": "核对两刊的曝光日志、负样本抽样研究与代理指标。零点击新闻研究另测写作表现，能检验把没点当失败的假设。未观察的动作和未来结果不能回填到当时，未查到可直接套用的 OPE 提升。"
+    },
+    {
+      "family": "intervention",
+      "query": "\"missed intervention\" OR \"false intervention\" OR \"over-proactivity\" agent evaluation 2612 after:2026-11-30 / proactive assistant missed opportunities false positives unsolicited help context proactive benchmark Dec 2026",
+      "result": "自动命中为零，补检主动助手误报与客服漏转交，核到 Flag or Proceed 的有无问题对照与原文。没有可执行的联络入口也会造成沉默。"
+    },
+    {
+      "family": "production",
+      "query": "proactive recommendation system production A/B test postmortem engineering \"December\" 2026 after:2026-11-30 / \"push notifications\" case study back in stock \"control group\" personalized messages after:2026-11-30",
+      "result": "回查 Userpilot 亲历的 A/B、IntouchCX 六个月排障、Uxify 会话实测及团队设计。ASAPP 为产品方观点，以页面正文标明的 12 月 16 日计。Amazon 另经公开页可读，近期卖家论坛材料已选。"
+    }
+  ],
+  "supplementary_queries": [
+    "site:programs.sigchi.org CHI UIST 2026 proactive interventions interruption timing assistant prompts",
+    "site:iui.acm.org 2026 proactive agents IUI user initiative site:iui.acm.org",
+    "UMAP 2026 conference intent modelling user modeling proactive recommendations papers sessions",
+    "site:recsys.acm.org recsys 2026 user intent notifications recommendation feedback",
+    "site:kdd2026.kdd.org recommendations notifications user intention KDD 2026",
+    "site:wsdm-conference.org WSDM 2026 recommendation intent bias search",
+    "site:thewebconf.org WWW 2026 recommendation recommender implicit feedback",
+    "site:arxiv.org/abs/2612 proactive assistance personal agent user proactivity proactive help assistant LifeTrail",
+    "site:arxiv.org/abs/2612 shopping intent recommendations implicit feedback infer user needs conversational agents ambiguity clarification",
+    "推荐系统 用户意图 多次搜索 识别 需求 线上 实验 推荐 搜索 2026年12月 after:2026-11-30",
+    "智能客服 用户卡点 主动服务 主动干预 无结果用户 2026年12月 after:2026-11-30",
+    "site:research.google/blog/ shopping intent understanding new December 2026 customer search personalization",
+    "site:amazon.science user intent recommendation model personalization search December after:2026-11-30",
+    "site:aboutamazon.com shopping assistant alerts customer research December 2026 after:2026-11-30",
+    "friction signals 'December' user sessions failed search abandonment site:fullstory.com OR site:contentsquare.com OR site:posthog.com OR site:amplitude.com after:2026-11-30",
+    "search abandonment user intent client data conversion zero results product search site:constructor.com OR site:algolia.com OR site:searchspring.net OR site:baymard.com after:2026-11-30",
+    "customer intent journey after:2026-11-30 site:conviva.ai OR site:quantummetric.com OR site:mouseflow.com clicks session intent abandonment ecommerce frustration users",
+    "site:intercom.com OR site:zendesk.com OR site:decagon.ai OR site:ada.cx 'December 2026' resolution metric customer leaves silent failures conversation metrics after:2026-11-30",
+    "site:mindbox.ru/journal/ декабрь 2026 результаты персонализация брошенный просмотр контрольная группа after:2026-11-30",
+    "site:braze.com OR site:iterable.com OR site:customer.io case study browse abandonment segmentation personalized search intent after:2026-11-30",
+    "site:trophy.so/blog 'December' 2026 'we looked' first 'users' trigger aha moment activation onboarding signals after:2026-11-30",
+    "site:pushwoosh.com/blog/ 'December' 2026 intent incomplete onboarding activation users last action segmentation case study December 2026 after:2026-11-30",
+    "site:mixpanel.com OR site:pendo.io OR site:userpilot.com OR site:heap.io 'December' 2026 product analytics benchmarks 'users' drop off activation research after:2026-11-30",
+    "site:statsig.com OR site:booking.ai OR site:exp-platform.com OR site:netflixtechblog.com experiment proxy outcomes 2026 after:2026-11-30",
+    "site:arxiv.org/abs/2612 '2026' 'intervention' proactivity notifications timing clarification user false positives missed help",
+    "site:arxiv.org/abs/2612 user intent agents measure implicit satisfaction task completion feedback proactive clarification oracle",
+    "site:acm.org OR site:link.springer.com 'user modeling' proactive recommendation time 2026 after:2026-11-30",
+    "site:programs.sigchi.org/chi/2026 proactive timing CHI 2026 notifications assistance",
+    "site:uist.acm.org/2026 papers proactive assistance interrupt user",
+    "IUI 2026 program proactive intervention user modeling assistant proactive",
+    "site:kdd2026.kdd.org accepted papers KDD 2026 recommendation long term search intent",
+    "site:thewebconf.org WWW 2026 accepted papers recommender implicit feedback intent trajectory",
+    "ACM Web Conference 2026 WWW program recommendation user intent",
+    "site:engineering.linkedin.com OR site:engineering.atspotify.com OR site:engineering.fb.com OR site:developer.ebay.com OR site:tech.instacart.com 2026 recommendations user intent December after:2026-11-30",
+    "site:courier.com/blog OR site:braze.com/resources/articles push preference intent survey notifications onboarding after:2026-11-30",
+    "\"December\" \"2026\" \"we analyzed\" user drop-off new users retention activation site:posthog.com OR site:amplitude.com OR site:mixpanel.com OR site:churnkey.co OR site:statsig.com after:2026-11-30",
+    "site:intercom.com/blog OR site:intercom.com/on-customer-service/ unconfirmed resolutions silent abandonment AI agent conversation rating \"2026\" after:2026-11-30",
+    "\"zero-click\" searches December 2026 analysis query search no clicks user behavior data after:2026-11-30 search engine users December 2026 study",
+    "\"zero click\" \"December\" 2026 site:ahrefs.com OR site:sparktoro.com OR site:semrush.com OR site:sistrix.com after:2026-11-30",
+    "\"December\" 2026 \"abandonment\" \"we analyzed\" BFCM shoppers friction data real clicks sessions visitors after:2026-11-30",
+    "ecommerce \"December\" 2026 holiday checkout abandonment site:contentsquare.com OR site:quantummetric.com OR site:fullstory.com OR site:glassbox.com OR site:baymard.com after:2026-11-30",
+    "\"December\" \"2026\" \"silent\" abandonment AI support resolution deflection bot unanswered users deflection after:2026-11-30",
+    "\"December\" \"2026\" AI agent silence conversation resolved user \"resolution\" ticket metrics false resolution support AI case study after:2026-11-30",
+    "\"December\" \"2026\" \"we analyzed\" shopping intent ecommerce conversational AI search click shoppers product recommendations data site:constructor.com OR site:search.io OR site:bloomreach.com OR site:algolia.com OR site:klaviyo.com after:2026-11-30",
+    "\"December\" \"2026\" conversations chatgpt shopping research data shopping intent AI recommendations users questions after:2026-11-30",
+    "CHI 2026 proceedings ACM May interruptibility user intelligent assistance site:chi2026.acm.org OR site:programs.sigchi.org",
+    "KDD2026 accepted papers applied data science track recommendation site:kdd2026.kdd.org",
+    "\"ClarifyVA\" ambiguity \"agentic visual analytics\" DABench",
+    "\"Flag or Proceed\" agent reach out operator harness agent arxiv",
+    "\"LifeTrail\" proactive benchmark user assistant 2612.09085",
+    "\"Resolution doesn’t happen in one conversation\" \"ASAPP\" December 2026 Throughline Priya",
+    "\"Customer\" userpilot \"Lia\" nudge chat \"24%\" first adoption teams"
+  ],
+  "source_reviews": [
+    {
+      "source_id": "s-f7a436a39e71",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 172 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-ad5732584a03",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 429；拒绝或限制自动请求，未确认是否需要登录/付费。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-7c57b8d3856f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 44 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-e96e727970ad",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 1129 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-0f7f5ebdfabd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 37 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-e90d6734a44f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 118 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-024dffd1e724",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 52 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-76759b92bdfc",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 11 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-190b4feefbfa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 111 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-33ceb59c0853",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 242 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-5933e6517025",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-daf64c76e563",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 21 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7ed875f54272",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 1 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b26298387c40",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 39 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-06cb5867b294",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-e9aaa7b5e18f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 51 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-1b6229ca02e0",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，1492 条；原文访问仍需逐篇核对。七组题名初筛命中 5 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-ab2ba528fbe2",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 57 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-550749f2f032",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 491 个链接；不等于全部全文免费。七组题名初筛命中 4 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d8329decb32e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 468 个链接；不等于全部全文免费。七组题名初筛命中 4 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-5a0dfd8f30f9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 64 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-f771d4f56ad4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 30 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-f6aa679babd7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 37 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d03e3ca2752c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 29 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b22de837fa43",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 56 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a9d95f65cf92",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 64 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-5b3723c52c73",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 29 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-cab059b2c56d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 26 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-afe1e125f3ba",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 24 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d9e1cadbab88",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 70 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-2207a7330a3d",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 77 个链接；不等于全部全文免费。七组题名初筛命中 0 条。命令行直连超时，另用浏览工具读取 Google Shopping 原文及评测口径。另比较 1 条，核原文相关段落 1 条、摘要 0 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "s-311cc97d144a",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。"
+    },
+    {
+      "source_id": "s-ef6b5e14751c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 280 个链接；不等于全部全文免费。七组题名初筛命中 1 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d3be19a673e5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 49 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-c9c74d270235",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-22705a47de9a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 22 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-cde363f9a897",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 17 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-4be93a3979d1",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 143 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-2eda91556133",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 163 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-86e00abd227a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 33 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-83e1c3b069d8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 42 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-3ccc18a956ca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 473 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-e2bc2874ac4f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，10 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-dd2f6b8d4cf9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 12 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-354afe0e8a79",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 59 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-f180ba1e0e3e",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-e05f46769900",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 9 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b49b5e8d9733",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 9 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d0a9b3c9bf15",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 1 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-168d9005b12c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 19 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7c5201226b8f",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-d73d294d5617",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 19 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-54bdff1bd90c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 16 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-aaa9f319c2db",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 12 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-dcfcaed725f8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 6 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-fb6754b7450f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 13 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a0cb29f6eb62",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 8 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-e31f59dfc575",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 3 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-dbd3a3c9bf23",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 13 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9e51f08fce44",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 113 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9c0885bdb370",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 51 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7f3607198ca9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 13 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-6865704f3c89",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 25 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-394659b22ff2",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 32 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-974a16d902d5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 28 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d99d19a77f4c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 47 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-0354cef6dc81",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 27 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b30d81a18c00",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 56 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-00debe4964dc",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 7 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-29afaee01ff9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 17 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-cd3f98cb377d",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。"
+    },
+    {
+      "source_id": "s-fceb486df6ca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 54 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-e072728811bd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 57 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-832d381eaaae",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 6 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-681b242d3bd4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 2 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7707bd122b25",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 6 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-609aff46b0fe",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 22 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-273015bf8390",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-f33a282a1420",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-b68e6d5c5760",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 6 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a8490bcca260",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-867297f7506f",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-509faa7f213e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 81 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d554ca3fc8b9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 31 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-802e41b754b2",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-dafc05254991",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 70 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-3e861c9aa69d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 31 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b8a2c7ed1492",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-3df031d4934b",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 59 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-177851808a66",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-d02cc6446087",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 33 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-987c4c108091",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 13 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-4d4e9ba1cdb5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 68 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-bd5d270af6aa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 13 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-06dffcab1a70",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-140f23203b8d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 44 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-02cc831ea783",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 10 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-ea497e9bceb5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 19 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b65d50a29383",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 3 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7415557509fb",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 153 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d82a766e54b7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 5 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-12fc9b95b1aa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 48 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-8f91e6300772",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 83 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d34868c4eaec",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-444754767fa8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 15 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-69cd3c05e368",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-6d94b2f94e91",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，20 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-617cd37dbdae",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b245e6dd56ff",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 5 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b3eec02ad0c7",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 355 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-55feb116c6bd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 35 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-665de4e83343",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-744dec9d5016",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 16 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-6ff94f2496d5",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 8 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-272e4f6b8663",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 8 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-3a2f3e9c1247",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 17 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-38f97247d22b",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-ee55121d3d3e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 11 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-24b6d5364626",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 20 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-8f4106bb8117",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 19 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-5831aa6a6e05",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，118 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a6067768775e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 10 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-248d550054b4",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 68 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a2fdd037b6b6",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 69 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-ccc69641ceab",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 12 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-0ef381ab95ef",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 14 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-fa382fb9ee0a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 16 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7cd006253da2",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 33 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a6464e1ed6b9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 24 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-98fe2bd5aeb3",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 24 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-2e634843eaaa",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 6 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-2dad90584fe9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 16 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-4adb6125d392",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 43 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-972a30f2fd9e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 57 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-02a89491acca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 10 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-fe0187725920",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 100 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9609c6ed163f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 17 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9bf4014ab413",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-56c5734bc746",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 36 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b029bfc231e6",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 43 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-933c9d84b5ff",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 1 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-cf709a60227b",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 78 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-f3dc86fbe8e9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 20 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-721f6210d50d",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。"
+    },
+    {
+      "source_id": "s-a1f487f91d46",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-5a8cbfa3b392",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "可见页出现付费/订阅提示；公开列表可作线索，不能保证全文可读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-efa84fcedb52",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 32 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-25f86381b889",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-79387586eda3",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-0072d33a29df",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 51 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-cb3eafa4e1d0",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-b98ae424f5a9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 129 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-cd5dfc8cdc10",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 17 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-c52afc57280a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 26 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-78bc9cc5cebe",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 23 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-495540ddca51",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。另用公开浏览补查，保留自动轮询的原始限制。"
+    },
+    {
+      "source_id": "s-2ff23cbcbf3f",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 52 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-261f420bbfa9",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。七组题名初筛命中 0 条。另用公开浏览补查，保留自动轮询的原始限制。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-62c2a329a22a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 68 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-eee13eca07bf",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 15 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-254f4055f59d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 45 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-8ec1c016a93e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 15 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-980942803d23",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 15 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-98737b0208e8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 22 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-8d9cd89f2458",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 44 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-2c5e040e2b68",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 59 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9757073cb1a1",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 71 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d9d91ddaaf0e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 60 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-5a912a127782",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 50 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7a4ff89d4bb3",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 115 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-dbf67288790e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 74 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-ec09337b4f24",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 61 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-d8b5b41bf681",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 84 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-7d6f1a46e985",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 62 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a8fa271caf75",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 86 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-b5a44c85aa77",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 109 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-14191e0e7f5e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 64 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-6cd0ce857bda",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-7d81328a5f42",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-7521b344741a",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-2d31489c5410",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 可达，但未取得足够正文或内容链接；可能依赖 JavaScript，不能视作已读。"
+    },
+    {
+      "source_id": "s-e86c6559775d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 49 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-4d2d026d3cca",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 9 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-07229557604a",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 49 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9981a4cadf3c",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 45 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-c86300435f63",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-890b807a1061",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-760d8fbfaebc",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-0a208deca226",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-38383beb0977",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-4317c649bc1b",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，358 条；原文访问仍需逐篇核对。七组题名初筛命中 2 条。另比较 3 条，核原文相关段落 1 条、摘要 2 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "s-ff10e47e85d5",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，386 条；原文访问仍需逐篇核对。七组题名初筛命中 1 条。另比较 1 条，核原文相关段落 0 条、摘要 1 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "s-1191d2e9306f",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，194 条；原文访问仍需逐篇核对。七组题名初筛命中 3 条。另比较 5 条，核原文相关段落 2 条、摘要 3 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "s-b4da21ddd392",
+      "decision": "unavailable",
+      "method": "manual_entry",
+      "note": "无固定公开地址；需补充具体入口或人工线索。"
+    },
+    {
+      "source_id": "s-d9cfe2b81d1e",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 27 个链接；不等于全部全文免费。七组题名初筛命中 0 条。27 条列表与上一日相同。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-9dea7a1dbf43",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 73 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另核对 GitHub 最新公开提交，时间为 2026-11-13T16:59:32Z，无本月新增证据。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-4b72e43e78bf",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 63 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另核对 GitHub 最新公开提交，时间为 2026-11-04T23:44:02Z，无本月新增证据。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-98339732db9d",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 77 个链接；不等于全部全文免费。七组题名初筛命中 0 条。另核对 GitHub 最新公开提交，时间为 2026-11-05T01:54:13Z，无本月新增证据。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a509b1342753",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，22 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "s-a97bbaf008b8",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，51 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-linnot",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 51 个链接；不等于全部全文免费。七组题名初筛命中 4 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-apple",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 1378 个链接；不等于全部全文免费。七组题名初筛命中 9 条。另比较 1 条，核原文相关段落 0 条、摘要 1 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "pa-ir",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "arXiv 近期目录，得到 119 条题录，须另核原文与首发日期。七组题名初筛命中 3 条。另比较 11 条，核原文相关段落 1 条、摘要 10 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "pa-hc",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "arXiv 近期目录，得到 167 条题录，须另核原文与首发日期。七组题名初筛命中 1 条。另比较 5 条，核原文相关段落 1 条、摘要 4 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "pa-recsys",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 284 条题录，须另核原文与首发日期。七组题名初筛命中 17 条。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-mobile",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 59 个链接；不等于全部全文免费。七组题名初筛命中 3 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-exp",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 167 个链接；不等于全部全文免费。七组题名初筛命中 8 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-netflix",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，10 条；原文访问仍需逐篇核对。七组题名初筛命中 1 条。另从官方订阅读了 12 月 19 日语义标识文章，离线冷启动对照不替代追问实验。另比较 1 条，核原文相关段落 1 条、摘要 0 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "pa-amazonrec",
+      "decision": "unavailable",
+      "method": "access_check",
+      "note": "HTTP 403；拒绝或限制自动请求，未确认是否需要登录/付费。另用公开浏览补查，保留自动轮询的原始限制。普通浏览可见推荐研究和 12 月 14 日卖家论坛文章，后者已在 28 日期刊。"
+    },
+    {
+      "source_id": "pa-brazecs",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 74 个链接；不等于全部全文免费。七组题名初筛命中 3 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-chi",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 1000 条题录，须另核原文与首发日期。七组题名初筛命中 8 条。取得 1,000 条达到题录上限，补查会议程序和主题检索，不推断全部覆盖。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。SIGCHI 议程依赖动态加载，另查公开论文和作者版本。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-umap",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 124 条题录，须另核原文与首发日期。七组题名初筛命中 16 条。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-iui",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 187 条题录，须另核原文与首发日期。七组题名初筛命中 0 条。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。SIGCHI 议程依赖动态加载，另查公开论文和作者版本。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-kdd",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 1000 条题录，须另核原文与首发日期。七组题名初筛命中 14 条。取得 1,000 条达到题录上限，补查会议程序和主题检索，不推断全部覆盖。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-obp",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 56 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-wsdm",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 216 条题录，须另核原文与首发日期。七组题名初筛命中 8 条。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-www",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 961 条题录，须另核原文与首发日期。七组题名初筛命中 11 条。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-uist",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 最多取 1000 项，再按会议名称筛选，得到 469 条题录，须另核原文与首发日期。七组题名初筛命中 2 条。题录中无 12 月首发。已查会议入口或议程，旧作仅作线索。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-spotify",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，5 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-eppo",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 139 个链接；不等于全部全文免费。七组题名初筛命中 2 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-tors",
+      "decision": "candidates",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 期刊近 100 项，得到 100 条题录，须另核原文与首发日期。七组题名初筛命中 5 条。另比较 2 条，核原文相关段落 0 条、摘要 2 条。多入口重复在候选池去重。"
+    },
+    {
+      "source_id": "pa-umuai",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "Crossref 期刊近 100 项，得到 100 条题录，须另核原文与首发日期。七组题名初筛命中 6 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-courier",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 44 个链接；不等于全部全文免费。七组题名初筛命中 5 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-ebay",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "公开页面可读，提取 10 个链接；不等于全部全文免费。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-instacart",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，10 条；原文访问仍需逐篇核对。七组题名初筛命中 0 条。未从本入口另列候选。"
+    },
+    {
+      "source_id": "pa-booking",
+      "decision": "no_relevant",
+      "method": "listing_keyword_screen",
+      "note": "RSS/Atom 可解析，10 条；原文访问仍需逐篇核对。七组题名初筛命中 1 条。订阅中 12 月两篇实验方法稿已在近七期。未从本入口另列候选。"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+      "url": "https://arxiv.org/abs/2612.34785",
+      "date": "2026-12-21",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "面向数据分析，把提示词要求追问和根据方案分歧选问题直接比较，同时给出任务正确率与提问次数。基准使用模拟用户，单列为模拟。"
+    },
+    {
+      "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+      "url": "https://arxiv.org/abs/2612.09085",
+      "date": "2026-12-05",
+      "source_type": "论文",
+      "discovered_via": "s-1191d2e9306f,s-4317c649bc1b",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "基于个人生活轨迹设置应否打断、下一步预测和选择提醒内容的任务。12 月 29 日的修订版仍把决策与消息分开，按 12 月 5 日首发。"
+    },
+    {
+      "title": "Zero-Click News: How Evolving Search Interfaces Shape News Seeking",
+      "url": "https://arxiv.org/abs/2612.44610",
+      "date": "2026-12-28",
+      "source_type": "论文",
+      "discovered_via": "pa-hc",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "有真实参与者、不同界面下的外链点击和独立任务评分。新闻检索不含追问策略，只迁移对沉默信号的检验。"
+    },
+    {
+      "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+      "url": "https://arxiv.org/abs/2612.18640",
+      "date": "2026-12-11",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "在同一类任务中对比留言板和专用联系工具，并有不预埋问题的对照。工程环境并非消费者场景，仅迁移漏报审计。"
+    },
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "date": "2026-12-22",
+      "source_type": "工程博客",
+      "discovered_via": "s-2207a7330a3d",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "Google Research 与 Shopping 披露如何从聚合查询提炼需求，缺少情境时明确保留未知。检索后从原站公开正文核对，未推断个人转化。"
+    },
+    {
+      "title": "From Adoption to Outcomes: Lessons from Building our AI Agent, Lia (Part 1)",
+      "url": "https://userpilot.com/blog/ai-agent-adoption-discovery-activation/",
+      "date": "2026-12-04",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "团队给出两种主动提示的 A/B 数据和不展示提示的后续对照。直接说明打开、首次对话和是否需要打扰是三个问题。"
+    },
+    {
+      "title": "34% More Verified Resolutions: Optimizing a Chat AI Agent for a Global Sportswear Brand",
+      "url": "https://www.intouchcx.com/insights/chat-ai-agent-optimization-case-study/",
+      "date": "2026-12-09",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "实际参与客户服务改进的团队记录意图识别、对话打转、人工审计和上线改动。改了多个环节，只取前后观察。"
+    },
+    {
+      "title": "Resolution doesn’t happen in one conversation",
+      "url": "https://www.asapp.com/blog/resolution-doesnt-happen-in-one-conversation",
+      "date": "2026-12-16",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "工程负责人说明跨会话等候、催办和转交的条件。正文明确署明 12 月 16 日，采用较早的公开署期，不把页面元数据的 12 月 30 日当新稿。没有效果对照，标为观点。"
+    },
+    {
+      "title": "Scrunch Scrollback 2026: A year in prompts, platforms, and the sources AI trusts",
+      "url": "https://scrunch.com/blog/scrunch-scrollback-2026-year-in-prompts-platforms-and-sources-ai-trusts",
+      "date": "2026-12-16",
+      "source_type": "工程博客",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "真实自愿样本的开场请求能定位潜在购买需要，且用一半受访者提炼类别、另一半计数，适合校验意图发现。"
+    },
+    {
+      "title": "BFCM 2026 recap: what 7 million ecommerce sessions show",
+      "url": "https://uxify.com/blog/bfcm-2026-ecommerce-data/",
+      "date": "2026-12-18",
+      "source_type": "工程博客",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "shortlist",
+      "evidence_level": "full_text",
+      "reason": "27 家商店的实测比较加载速度不同的访问。识别停留在第一页的技术原因，不能把关联写成推送有效。与上一期品牌推送点击率样本和事件均不同。"
+    },
+    {
+      "title": "Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing",
+      "url": "https://arxiv.org/abs/2612.46362",
+      "date": "2026-12-29",
+      "source_type": "论文",
+      "discovered_via": "s-1191d2e9306f",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "区分图像指令完整与含糊的提问率，值得另做追问审计。同期选更接近业务的分析任务，有提示词基线和询问成本。"
+    },
+    {
+      "title": "Clarification Timing under a Fixed Search Budget",
+      "url": "https://arxiv.org/abs/2612.41080",
+      "date": "2026-12-24",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "固定检索次数的模拟把问得迟和证据损失分开，但预设回答者没有真实打扰代价，优先能执行分析的 ClarifyVA。"
+    },
+    {
+      "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+      "url": "https://arxiv.org/abs/2612.44511",
+      "date": "2026-12-28",
+      "source_type": "论文",
+      "discovered_via": "s-1191d2e9306f",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "检查不必要的追问和表达质量，评委一致率无法确认用户离开前是否办完事。"
+    },
+    {
+      "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+      "url": "https://arxiv.org/abs/2612.38114",
+      "date": "2026-12-23",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "用合成环境连接短期参与和长期收益，缺少真实用户是否仍需介入的观察。"
+    },
+    {
+      "title": "A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity",
+      "url": "https://arxiv.org/abs/2612.46741",
+      "date": "2026-12-29",
+      "source_type": "论文",
+      "discovered_via": "pa-ir,s-4317c649bc1b",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "稀疏行为下的推荐模型比较没有分开新用户困惑与已完成需求。"
+    },
+    {
+      "title": "Learning spatiotemporal preferences from online travelogues for tourist itinerary planning",
+      "url": "https://arxiv.org/abs/2612.45916",
+      "date": "2026-12-29",
+      "source_type": "论文",
+      "discovered_via": "pa-ir,s-ff10e47e85d5",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "行程偏好随旅程演变，但游记是事后资料，不宜作为当时发问的输入。"
+    },
+    {
+      "title": "Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.44000",
+      "date": "2026-12-27",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "处理缺货候选被过滤后的召回损失，不能回答沉默时还有没有需求。"
+    },
+    {
+      "title": "Guaranteed Adaptive-K in Recommendations",
+      "url": "https://arxiv.org/abs/2612.45122",
+      "date": "2026-12-28",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "自适应推荐条数的目标和是否开启下一轮对话不同。"
+    },
+    {
+      "title": "Adaptive Calibration for Reliable Recommendations",
+      "url": "https://arxiv.org/abs/2612.38501",
+      "date": "2026-12-23",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "考察用户演变下的预测校准，没有识别用户停下来的具体原因。"
+    },
+    {
+      "title": "Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark",
+      "url": "https://arxiv.org/abs/2612.38365",
+      "date": "2026-12-23",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "无障碍需求被忽略是重要缺口，但这一位置推荐基准没有对比主动追问和保持安静。"
+    },
+    {
+      "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
+      "url": "https://arxiv.org/abs/2612.37605",
+      "date": "2026-12-22",
+      "source_type": "论文",
+      "discovered_via": "pa-hc",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "研究未完全纠正的标注，适合反馈偏差专题，缺少用户决策证据。"
+    },
+    {
+      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
+      "url": "https://arxiv.org/abs/2612.37739",
+      "date": "2026-12-22",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "序列建模预测下一件商品，没有对现在是否要提问给出独立标签。"
+    },
+    {
+      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
+      "url": "https://arxiv.org/abs/2612.40880",
+      "date": "2026-12-24",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "用评论补足购物序列，不能从预测表现推论追问能提高成功率。"
+    },
+    {
+      "title": "Why Did You Do That? The Role of Explanations for Proactive Robots",
+      "url": "https://arxiv.org/abs/2612.42122",
+      "date": "2026-12-25",
+      "source_type": "论文",
+      "discovered_via": "pa-hc",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "解释主动行为的接受程度切题，首次开口的判定更符合本期。"
+    },
+    {
+      "title": "What to Revise, How Much Help? Effectiveness-Aware Argument Diagram and Progressive AI Feedback for Agency, Calibrated Reliance, Authorship, and Voice",
+      "url": "https://arxiv.org/abs/2612.42116",
+      "date": "2026-12-25",
+      "source_type": "论文",
+      "discovered_via": "pa-hc",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "写作中用户选择帮助程度值得借鉴，本期优先对照主动发问策略的分析任务。"
+    },
+    {
+      "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+      "url": "https://arxiv.org/abs/2612.36176",
+      "date": "2026-12-22",
+      "source_type": "论文",
+      "discovered_via": "pa-hc,s-1191d2e9306f",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "研究工具对话中用户行为的模拟偏差，未给出沉默后再次介入的收益。"
+    },
+    {
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "url": "https://arxiv.org/abs/2612.36801",
+      "date": "2026-12-22",
+      "source_type": "论文",
+      "discovered_via": "pa-ir",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "数据集补充企业零件采购记录，缺少客户未表述的卡点标签。"
+    },
+    {
+      "title": "Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems",
+      "url": "https://arxiv.org/abs/2612.42006",
+      "date": "2026-12-25",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "兴趣推理链能提供候选，但无法从兴趣本身判断是否需要插话。"
+    },
+    {
+      "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.34367",
+      "date": "2026-12-21",
+      "source_type": "论文",
+      "discovered_via": "s-1191d2e9306f,s-4317c649bc1b",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "细分生成推荐中的奖励归因，未区分任务结束和用户放弃。"
+    },
+    {
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.35210",
+      "date": "2026-12-21",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "会话奖励分配可用于后续建模，缺少用户自述的意图或应否打扰对照。"
+    },
+    {
+      "title": "DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR",
+      "url": "https://arxiv.org/abs/2612.32484",
+      "date": "2026-12-19",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "虚拟现实中的分级提示能比较干预强度，选用含实际个人轨迹的时机任务。"
+    },
+    {
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "url": "https://arxiv.org/abs/2612.40235",
+      "date": "2026-12-24",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "环境音可能诱发误反应，但没有明确的业务办结或卡点证据。"
+    },
+    {
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.40465",
+      "date": "2026-12-24",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "记忆授权到期约束可使用的数据，与发现用户有未办事项相隔一层。"
+    },
+    {
+      "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+      "url": "https://arxiv.org/abs/2612.44150",
+      "date": "2026-12-28",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "长记忆中的选择性遗忘不能说明助手何时该主动问一句。"
+    },
+    {
+      "title": "Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration Across Sessions",
+      "url": "https://arxiv.org/abs/2612.31810",
+      "date": "2026-12-19",
+      "source_type": "论文",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "跨会话协作记忆有错用风险，保留有催办和停止条件的跨会话实例。"
+    },
+    {
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "url": "https://arxiv.org/abs/2612.26242",
+      "date": "2026-12-16",
+      "source_type": "论文",
+      "discovered_via": "pa-apple",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "在用户已有明确搜索行为时测试个性化，不能外推可在会话结束后主动触达。"
+    },
+    {
+      "title": "Benefit or Burden?: Using Impression Logs for News Recommendation Systems",
+      "url": "https://doi.org/10.1145/3874549",
+      "date": "2026-12-10",
+      "source_type": "论文",
+      "discovered_via": "pa-tors",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "新闻曝光日志的选样偏差值得复核。今天用同时观察点击和实际写作结果的预注册研究。"
+    },
+    {
+      "title": "On Sampling Reliability in Offline Recommender Evaluation",
+      "url": "https://doi.org/10.1145/3862855",
+      "date": "2026-12-18",
+      "source_type": "论文",
+      "discovered_via": "pa-tors",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "abstract",
+      "reason": "系统比较负样本策略对离线评测的影响，缺少本期要验证的真实沉默行为。"
+    },
+    {
+      "title": "How a Per-Minute Car-Sharing Service Brings Riders Back After Their First Trips",
+      "url": "https://www.pushwoosh.com/blog/car-sharing-win-back-case-study/",
+      "date": "2026-12-10",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "共享汽车的双层留出有用，但首周未达显著且没有两组人数。上一期已讨论同平台的打车对照。"
+    },
+    {
+      "title": "Lifecycle Marketing for Apps: A Stage-by-Stage Guide",
+      "url": "https://trophy.so/blog/lifecycle-marketing",
+      "date": "2026-12-23",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "按生命周期切分回访与本周两项活跃节奏分析接近，未测用户当时是否已解决问题。"
+    },
+    {
+      "title": "Lifecycle Marketing for Small Teams at Consumer Apps",
+      "url": "https://trophy.so/blog/lifecycle-marketing-small-team",
+      "date": "2026-12-19",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "每周活跃天数与四周后返回相关，近期已报相似人群的节奏差异。"
+    },
+    {
+      "title": "AI Holiday Shopping Research: We Analyzed 152,026 ChatGPT and Google AI Answers",
+      "url": "https://www.cognizo.ai/blog/ai-holiday-shopping-research-2026-q4",
+      "date": "2026-12-02",
+      "source_type": "工程博客",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "有控制问题措辞的商品卡片统计，但为研究者构造的问题，本期优先真实开场提问。"
+    },
+    {
+      "title": "ChatGPT Is Becoming a New Battleground for Consumer Spending",
+      "url": "https://hgi.io/insights/chatgpt-is-becoming-a-new-battleground-for-consumer-spending/",
+      "date": "2026-12-15",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "二手商业意图比例没有比原始面板提供更清楚的人数分母。"
+    },
+    {
+      "title": "What holiday customer sentiment says about January loyalty.",
+      "url": "https://www.quantummetric.com/blog/what-holiday-customer-sentiment-says-about-january-loyalty",
+      "date": "2026-12-18",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "假期体验与复购观察混合了站点及问卷口径，同一类卡点优先使用明示快慢两组阈值的访问数据。"
+    },
+    {
+      "title": "Resolved for whom?",
+      "url": "https://aiassurancecouncil.org/insights/ai-agent-resolution-rate/",
+      "date": "2026-12-10",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "对单次已解决标记的批评方向一致，但选了有客户项目的直接参与者与具体状态机设计。"
+    },
+    {
+      "title": "How 2026 Reshaped Product Adoption, and Where Headless Takes It Next",
+      "url": "https://userpilot.com/blog/product-adoption-2026-recap/",
+      "date": "2026-12-14",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "年度综述提到只记调用次数的局限，和同团队的 Lia 提示实验相比证据更间接。"
+    },
+    {
+      "title": "7 Funnel Analysis Examples to Find and Fix User Drop-Offs",
+      "url": "https://userpilot.com/blog/funnel-analysis-examples/",
+      "date": "2026-12-08",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "漏斗排查案例没有提供这一次是否追问的独立比较。"
+    },
+    {
+      "title": "SaaS Activation Metrics: What to Track From Setup to Habit",
+      "url": "https://userpilot.com/blog/activation-metrics-saas/",
+      "date": "2026-12-18",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "激活与留存的指标说明不能定位某个用户的沉默原因。"
+    },
+    {
+      "title": "Data-Driven Strategies for Optimizing the Customer Journey in SaaS",
+      "url": "https://yourcx.io/en/blog/2026/12/data-driven-saas-customer-journey-optimization/",
+      "date": "2026-12-21",
+      "source_type": "观点",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "梳理用户旅程的建议较宽，优先给出行为分组及用户任务结果的一手材料。"
+    },
+    {
+      "title": "Главное за IV квартал: подключение ИИ-агентов к Mindbox, кейсы «Виты» и ECCO, конференция года и новый курс. Бонус: вебинары по вайбкодингу",
+      "url": "https://mindbox.ru/journal/news/glavnoe-za-kvartal/dajdzhest-za-iv-kvartal-2026/",
+      "date": "2026-12-22",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "季度回顾引述的 ECCO 短信案例原文为 10 月 15 日，不能用回顾日期替换首发日。"
+    },
+    {
+      "title": "Product update — December 2026 (vol.1): inline in-apps, popups on click, and buttons in web push",
+      "url": "https://www.pushwoosh.com/blog/pushwoosh-product-update-december-2026-vol-1/",
+      "date": "2026-12-11",
+      "source_type": "产品复盘",
+      "discovered_via": "web_search",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "listing",
+      "reason": "站内提示和点击后弹窗的功能更新，没有展示与沉默的可比效果。"
+    },
+    {
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+      "date": "2026-12-19",
+      "source_type": "工程博客",
+      "discovered_via": "pa-netflix",
+      "reviewed_at": "2026-12-31",
+      "decision": "exclude",
+      "evidence_level": "full_text",
+      "reason": "新片冷启动的离线结果侧重候选生成，团队明确在线测试仍是下一步，未能说明哪位用户愿意被追问。"
+    }
+  ]
+}

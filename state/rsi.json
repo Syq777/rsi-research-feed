@@ -264,14 +264,6 @@
     "summary": "arXiv:2612.33738v2 Announce Type: replace Abstract: General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengtheni…"
   },
   {
-    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
-    "url": "https://arxiv.org/abs/2612.09085",
-    "date": "2026-12-30T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.09085v2 Announce Type: replace Abstract: Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We collect LifeAtlas, a dataset of more than 180k mul…"
-  },
-  {
     "title": "Black-Box Test-Time Personalization: Optimality and Collaboration",
     "url": "https://arxiv.org/abs/2611.40278",
     "date": "2026-12-30T05:00:00Z",
@@ -1272,6 +1264,14 @@
     "summary": "arXiv:2407.17115v3 Announce Type: replace Abstract: Designing effective prompts can empower LLMs to understand user preferences and provide recommendations with intent comprehension and knowledge utilization capabilities. Nevertheless, recent studies predominantly concentrate on task-wise prompting, developing fixed prompt templates shared across all users in a given recommendation task (e.g., ra…"
   },
   {
+    "title": "Zero-Click News: How Evolving Search Interfaces Shape News Seeking",
+    "url": "https://arxiv.org/abs/2612.44610",
+    "date": "2026-12-28T00:00:00Z",
+    "source": "Zero-Click News 团队",
+    "source_id": "pa-hc",
+    "summary": "在 367 人的新闻检索实验中，AI 模式下 86.2% 的搜索没有点开外链，传统十条链接界面为 3.3%，研究未发现两组即时写作表现有明确差异。"
+  },
+  {
     "title": "HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue",
     "url": "https://arxiv.org/abs/2612.44318",
     "date": "2026-12-28T00:00:00Z",
@@ -2248,6 +2248,14 @@
     "summary": "Victor Hoang 举了个假想例子。200 张工单里，总准确率从 92% 降到 89%。拆开看，40 张退款单原来分对 37 张，现在只对 28 张，其他工单倒多对了 3 张。他建议先保留退款单的旧处理路线。"
   },
   {
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "Google Research × Google Shopping",
+    "source_id": "s-2207a7330a3d",
+    "summary": "Google Shopping 从购物查询里提炼使用场景，只写商品名、缺乏情境的查询可以标成“未知”，对个人推荐是否更准无量化证据。"
+  },
+  {
     "title": "feat(skills): verify goldens from the model's definitions, and test the eval loop end to end",
     "url": "https://github.com/malloydata/publisher/pull/3071",
     "date": "2026-12-22T00:00:00Z",
@@ -2494,6 +2502,14 @@
     "source": "arXiv · The Winner’s Curse",
     "source_id": "arxiv-ai",
     "summary": "每轮让代码助手提出八个改法，把 64 道验证题分成两半，各自挑出第一名，再交换试卷复核。在 HumanEval+ 上用 Claude Sonnet 4 跑 15 轮，直接按总分选优的版本平均做对 79% 的留出题，交叉复核的共识方案为 87.08%。"
+  },
+  {
+    "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+    "url": "https://arxiv.org/abs/2612.34785",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "ClarifyVA 团队",
+    "source_id": "clarifyva",
+    "summary": "在 211 个由模型扮演用户的分析任务中，不追问答对 53.1%，提示助手找出未定事项后平均问 3.01 次、答对 40.3%，先比较方案再选问题则平均问 2.19 次、答对 69.7%。"
   },
   {
     "title": "Old Histories, New Catalogs: Diagnosing Target Reachability in Dormant Recommendation",
@@ -2798,6 +2814,14 @@
     "source": "LessWrong · LAThomson",
     "source_id": "lesswrong",
     "summary": "Prism 团队发现，约 50 个样本有时分不清行为变化和随机波动。他们先拿人工标注检验便宜的评分模型，把省下来的钱用在扩大样本和预试验上。正式开跑前，先确认目标模型确实注意到了改动。"
+  },
+  {
+    "title": "BFCM 2026 recap: what 7 million ecommerce sessions show",
+    "url": "https://uxify.com/blog/bfcm-2026-ecommerce-data/",
+    "date": "2026-12-18T00:00:00Z",
+    "source": "Uxify · 电商体验研究",
+    "source_id": "uxify",
+    "summary": "Uxify 分析 27 家网店的访问，加载超过 4 秒的会话中有 72.8% 只看一页就离开，2.5 秒以内的为 42.3%。"
   },
   {
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -3254,6 +3278,22 @@
     "source": "LangChain Labs",
     "source_id": "langchain",
     "summary": "LangChain 的 raven-1 先按问题筛选日志片段，保留原有顺序，再让判定模型回答并指出原始证据。在一个同时检查用户情绪和测试重跑的例子里，输入从 2.33 万个 token 缩到 1400 个，测试调用和结果仍在。"
+  },
+  {
+    "title": "Resolution doesn’t happen in one conversation",
+    "url": "https://www.asapp.com/blog/resolution-doesnt-happen-in-one-conversation",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "ASAPP · Priya Sawant",
+    "source_id": "asapp",
+    "summary": "ASAPP 工程负责人建议按整件事跟踪等待和转交，材料上传后就从等用户切到等审核，能少发多少无用催办仍无量化证据。"
+  },
+  {
+    "title": "Scrunch Scrollback 2026: A year in prompts, platforms, and the sources AI trusts",
+    "url": "https://scrunch.com/blog/scrunch-scrollback-2026-year-in-prompts-platforms-and-sources-ai-trusts",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "Scrunch Labs",
+    "source_id": "scrunch",
+    "summary": "Scrunch 抽取英美自愿参与者的 ChatGPT 开场消息，涉及研究或挑选商品的人占比从 2025 年八九月的 13% 升至 2026 年同期的 17%。"
   },
   {
     "title": "Building AI Evals and Hill Climbing Without Overfitting",
@@ -4048,6 +4088,14 @@
     "summary": "RSI‑Compass 把自主研究、自我改进和递归改进放进同一评估框架。摘要报告对六个研究系统、三种演化方式的比较：外层改进可提高长任务表现，但换到更大模型或不同环境时，也会出现负迁移和收益衰减。本条仅核对原始摘要，结果为作者自报。"
   },
   {
+    "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+    "url": "https://arxiv.org/abs/2612.18640",
+    "date": "2026-12-11T00:00:00Z",
+    "source": "Flag or Proceed 团队",
+    "source_id": "flag-or-proceed",
+    "summary": "在预设问题的编程任务中，给助手专门的联络工具时，联系操作者的比例为 68%，只给留言板时为 44%。"
+  },
+  {
     "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
     "url": "https://arxiv.org/abs/2612.15352",
     "date": "2026-12-10T05:00:00Z",
@@ -4446,6 +4494,14 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2409.18142v3 Announce Type: replace Abstract: The rapid evolution of Multimodal Large Language Models (MLLMs) has brought substantial advancements in artificial intelligence, significantly enhancing the capability to understand and generate multimodal content. As MLLMs advance toward omni-modal perception, reflective self-improvement, unified synthesis, and autonomous agency, evaluation has…"
+  },
+  {
+    "title": "34% More Verified Resolutions: Optimizing a Chat AI Agent for a Global Sportswear Brand",
+    "url": "https://www.intouchcx.com/insights/chat-ai-agent-optimization-case-study/",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "IntouchCX · 客服团队",
+    "source_id": "intouchcx",
+    "summary": "IntouchCX 每天人工复核至少 40 个客服案例，报告六个月内经核实的解决量增加 34%，对话反复打转的故障减少近三分之二。"
   },
   {
     "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
@@ -5152,6 +5208,14 @@
     "summary": "METR 尝试解释困惑度趋势与 Agent 能力指标为何不同步：模型每个 token 的能力、以及利用更多输出 token 的方式，可能共同影响任务表现。作者用 15 个模型做探索性分析；输出长度只是粗略代理，这份研究笔记没有证明因果关系。"
   },
   {
+    "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+    "url": "https://arxiv.org/abs/2612.09085",
+    "date": "2026-12-05T00:00:00Z",
+    "source": "LifeTrail 团队",
+    "source_id": "arxiv-ai",
+    "summary": "LifeTrail 上，使用智能体检索的 Qwen3.8-Flash 把推理强度调至 xhigh 后，判断是否该打扰的准确率从 35.3% 升至 86.6%，预测下一步行为仍为 21.8%。"
+  },
+  {
     "title": "PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent",
     "url": "https://arxiv.org/abs/2612.08826",
     "date": "2026-12-05T00:00:00Z",
@@ -5310,6 +5374,14 @@
     "source": "Anthropic · Jared Kaplan",
     "source_id": "anthropic-research",
     "summary": "Jared Kaplan 公布 Anthropic 的预训练损失曲线，讨论它为何难以覆盖强化学习带来的能力变化，并建议结合能力、逃避监控与研发提速指标。两家实验室的损失数据口径不同，不能直接比较数值；这是带内部观察的政策主张。"
+  },
+  {
+    "title": "From Adoption to Outcomes: Lessons from Building our AI Agent, Lia (Part 1)",
+    "url": "https://userpilot.com/blog/ai-agent-adoption-discovery-activation/",
+    "date": "2026-12-04T00:00:00Z",
+    "source": "Userpilot · Lia",
+    "source_id": "userpilot",
+    "summary": "Userpilot 给新助手 Lia 做站内提示 A/B，见到两种提示后打开助手的比例分别为 24% 和 29%，团队报告差异未达显著。"
   },
   {
     "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",

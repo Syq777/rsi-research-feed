@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "status": "in_progress",
+  "objective": "12 月 31 日 RSI 每日精选与 RSS 上线核验",
+  "completed": [
+    "同步 main 至 0941753，保留三个历史未跟踪文件。核对完整目录、七领域各 20 个重点源、302 项来源登记和最近四周内容。含今天的七天窗已有 60 条，主动推荐 23、评测安全 7、论文 22。四周共 226 条。沿用 W53 的主动推荐与评测安全重点，补看潜在需求和未触发的样本。",
+    "217 个动态入口全部尝试，另记录 9 项无固定地址。185 项页面或题录可读、23 项需浏览器、8 项受限、1 项部分付费。18,770 条链接记录经七组题名初筛获得 140 条去重线索。时机和干预误判两组初筛为零，单独补检。",
+    "完成七组公开检索及补查，逐一核对八个会议、两刊、团队和作者原文。两会各 1,000 条达到返回上限。比较 52 条去重候选，核原文相关段落 21 条、另读摘要 26 条、仅据题录排除 5 条。十篇入选均读原文，前七期无同文。",
+    "生成《RSI 十条｜用户没再开口，事情办完了吗？》。直接相关 8 条，可迁移 2 条，工业一手 5 条，论文 4 条，系统维护 0 条。笔记区分模拟澄清与真实提示实验，记录已完成、遇阻和仍在等待的判断依据及复测。",
+    "45 项测试全部通过，13 个订阅刷新无报错。本地 check_daily、首页与往期互链、周重点与关键词、十条内容和自检、latest.json、RSS 前十条一致。核对来源表 302 项，226 项为今日状态。"
+  ],
+  "evidence": [
+    "docs/personal-agent.md",
+    "weeks/2026-W53-rsi.json",
+    "research/source-audits/2026-12-02-rsi.json",
+    "research/polls/2026-12-31-rsi.json",
+    "research/recall/2026-12-31-rsi.json",
+    "research/reviews/2026-12-31-rsi.json",
+    "editorial/rsi.json",
+    "editions/rsi/2026-12-31.json",
+    "research/2026-12-31-rsi.md",
+    "public/index.html",
+    "public/issues/2026-12-31.html",
+    "public/feed.xml",
+    "public/latest.json",
+    "public/sources.html",
+    "public/sources.csv"
+  ],
+  "stage": "verified_local",
+  "next": "提交本轮文件，跟踪 GitHub Pages 运行并读取线上期刊、RSS 与下游数据。"
+}

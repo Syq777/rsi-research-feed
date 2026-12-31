@@ -6,6 +6,233 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>两种提示都有人点，干脆不提示会怎样？</title>
+      <link>https://userpilot.com/blog/ai-agent-adoption-discovery-activation/</link>
+      <guid isPermaLink="true">https://userpilot.com/blog/ai-agent-adoption-discovery-activation/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Userpilot 给新助手 Lia 做站内提示 A/B，见到两种提示后打开助手的比例分别为 24% 和 29%，团队报告差异未达显著。
+项目动作：在两种提示之外保留一组不提示的人，从获得使用资格时起，比较七天内首次完成有效对话的比例。
+原文发布：2026-12-04 · Userpilot · Lia
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　线上 A/B
+风险或反例　另一轮才加入不提示组，头十天每边只有二十多名活跃用户，尚不能判断提示本身的收益。
+工业一手　产品复盘
+新增证据　昨日的打车案例只对照整套引导，这次团队分开试了怎么提示和是否提示。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Userpilot · Lia</category>
+      <category>直接相关</category>
+      <category>线上 A/B</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>让查数助手“多问一句”，怎么反而答错了更多题？</title>
+      <link>https://arxiv.org/abs/2612.34785</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.34785</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 211 个由模型扮演用户的分析任务中，不追问答对 53.1%，提示助手找出未定事项后平均问 3.01 次、答对 40.3%，先比较方案再选问题则平均问 2.19 次、答对 69.7%。
+项目动作：把“按下单日还是支付日”分别算一遍，只有口径会改变结论且现有记录查不出答案时，再向用户确认。
+原文发布：2026-12-21 · ClarifyVA 团队
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　评价推送策略、发现用户问题、查漏推与误推
+证据类型　模拟
+风险或反例　模拟用户知道预设答案，真人可能也没想好口径。两套方法还改变了计划生成和更新方式，无法把差异全归给少问了一句。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>ClarifyVA 团队</category>
+      <category>直接相关</category>
+      <category>模拟</category>
+      <category>评价推送策略</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>猜到用户下一步做什么，和知道该不该打扰，差多远？</title>
+      <link>https://arxiv.org/abs/2612.09085</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.09085</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>LifeTrail 上，使用智能体检索的 Qwen3.8-Flash 把推理强度调至 xhigh 后，判断是否该打扰的准确率从 35.3% 升至 86.6%，预测下一步行为仍为 21.8%。
+项目动作：给同一段轨迹留两份答案，一份让用户确认当时愿不愿被提醒，另一份记下后来实际做了什么，分开验收。
+原文发布：2026-12-05 · LifeTrail 团队
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推、发现用户问题
+证据类型　离线实验
+风险或反例　两类题的选项数和标签来源不同，只宜看各自的前后变化。离线答对也不能保证真实推送受欢迎。
+新增证据　此前测试能否查回偏好，今天有同一检索系统在两种不同标签上的推理强度对照。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>LifeTrail 团队</category>
+      <category>直接相关</category>
+      <category>离线实验</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+      <category>发现用户问题</category>
+    </item>
+    <item>
+      <title>只搜了“跑鞋”，够不够推断他要备赛？</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Google Shopping 从购物查询里提炼使用场景，只写商品名、缺乏情境的查询可以标成“未知”，对个人推荐是否更准无量化证据。
+项目动作：让助手在提出购买建议前列出支持具体用途的原话，只有商品名时保留未知，等出现用途或期限再评估。
+原文发布：2026-12-22 · Google Research × Google Shopping
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　挖掘未发现的买点、发现用户问题、评价推送策略
+证据类型　案例复盘
+风险或反例　商家后台验证的是汇总趋势，群体里备赛需求变多，不能说明眼前这位用户在备赛。
+工业一手　工程博客
+新增证据　这次关注没有足够情境时如何保留未知，补上只查历史偏好无法覆盖的新需求。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Google Research × Google Shopping</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>挖掘未发现的买点</category>
+      <category>发现用户问题</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>客户不再回复之前，机器人是不是在绕圈？</title>
+      <link>https://www.intouchcx.com/insights/chat-ai-agent-optimization-case-study/</link>
+      <guid isPermaLink="true">https://www.intouchcx.com/insights/chat-ai-agent-optimization-case-study/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>IntouchCX 每天人工复核至少 40 个客服案例，报告六个月内经核实的解决量增加 34%，对话反复打转的故障减少近三分之二。
+项目动作：每天抽查重复提问后沉默的会话，核对退款或工单状态，分别标出已解决、还在等和需要转人工。
+原文发布：2026-12-09 · IntouchCX · 客服团队
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　发现用户问题、查漏推与误推、评价推送策略
+证据类型　案例复盘
+风险或反例　解决量受总咨询量影响，团队同时改了知识库、转接与退款流程，无法拆出哪一项贡献最大。
+工业一手　产品复盘
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>IntouchCX · 客服团队</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>只看一页就走，先查页面加载了多久</title>
+      <link>https://uxify.com/blog/bfcm-2026-ecommerce-data/</link>
+      <guid isPermaLink="true">https://uxify.com/blog/bfcm-2026-ecommerce-data/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Uxify 分析 27 家网店的访问，加载超过 4 秒的会话中有 72.8% 只看一页就离开，2.5 秒以内的为 42.3%。
+项目动作：把页面加载时间和报错接到候选记录里，优先排查页面没打开的样本，避免用这些记录训练“不感兴趣”标签。
+原文发布：2026-12-18 · Uxify · 电商体验研究
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　发现用户问题、查漏推与误推
+证据类型　案例复盘
+风险或反例　设备、网络、流量来源和原有购买意愿都可能不同，单页离开也可能是用户已找到答案。
+工业一手　工程博客
+新增证据　此前比较通知点击，这次是另一组网店的整月会话，观察用户到达页面后在哪里停下。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Uxify · 电商体验研究</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>一句开场白里能看出多少购买打算？</title>
+      <link>https://scrunch.com/blog/scrunch-scrollback-2026-year-in-prompts-platforms-and-sources-ai-trusts</link>
+      <guid isPermaLink="true">https://scrunch.com/blog/scrunch-scrollback-2026-year-in-prompts-platforms-and-sources-ai-trusts</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Scrunch 抽取英美自愿参与者的 ChatGPT 开场消息，涉及研究或挑选商品的人占比从 2025 年八九月的 13% 升至 2026 年同期的 17%。
+项目动作：按用户分成两组，让一个助手从第一组发现新需求，另一个在没看过的第二组独立标注，再请人核对分歧。
+原文发布：2026-12-16 · Scrunch Labs
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　挖掘未发现的买点、发现用户问题、查漏推与误推
+证据类型　案例复盘
+风险或反例　分母是人，谈过商品不代表想下单。自愿面板也不能代表全部用户，更不能据此决定给谁发消息。
+工业一手　工程博客
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Scrunch Labs</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>挖掘未发现的买点</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>材料已经交了，接下来该催谁？</title>
+      <link>https://www.asapp.com/blog/resolution-doesnt-happen-in-one-conversation</link>
+      <guid isPermaLink="true">https://www.asapp.com/blog/resolution-doesnt-happen-in-one-conversation</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>ASAPP 工程负责人建议按整件事跟踪等待和转交，材料上传后就从等用户切到等审核，能少发多少无用催办仍无量化证据。
+项目动作：让每条待办都记录下一步由谁完成，轮到内部审核就撤掉催用户补交的消息，改为检查审核是否超时。
+原文发布：2026-12-16 · ASAPP · Priya Sawant
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推、发现用户问题
+证据类型　观点
+风险或反例　这是产品设计说明。上传失败或审核退回时，仍要核实缺哪份材料，不能见到上传动作就永久停发。
+新增证据　昨日核对消息有没有送达，这次看任务转交后当前究竟在等谁。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>ASAPP · Priya Sawant</category>
+      <category>直接相关</category>
+      <category>观点</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+      <category>发现用户问题</category>
+    </item>
+    <item>
+      <title>没点开外链的人，也可能已经看懂了</title>
+      <link>https://arxiv.org/abs/2612.44610</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44610</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 367 人的新闻检索实验中，AI 模式下 86.2% 的搜索没有点开外链，传统十条链接界面为 3.3%，研究未发现两组即时写作表现有明确差异。
+项目动作：单独抽查没点击的回答，查看用户后来是否完成原任务或重复求助，再决定哪些样本算漏推。
+原文发布：2026-12-28 · Zero-Click News 团队
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　可迁移
+项目环节　查漏推与误推、发现用户问题
+证据类型　离线实验
+风险或反例　研究只覆盖新闻检索和即时任务，没检出差异也不能证明两种界面等效，更推不出某个人已经满意。
+新增证据　补入可独立评分的检索任务，让“没点”有点击以外的核对依据。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Zero-Click News 团队</category>
+      <category>可迁移</category>
+      <category>离线实验</category>
+      <category>查漏推与误推</category>
+      <category>发现用户问题</category>
+    </item>
+    <item>
+      <title>助手发现问题却没开口，先看看它能找谁</title>
+      <link>https://arxiv.org/abs/2612.18640</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18640</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在预设问题的编程任务中，给助手专门的联络工具时，联系操作者的比例为 68%，只给留言板时为 44%。
+项目动作：固定模型和提示词，分别回放有无明确求助入口的任务，同时检查没有问题时多发了多少条请求。
+原文发布：2026-12-11 · Flag or Proceed 团队
+本期：RSI 十条｜用户没再开口，事情办完了吗？
+关键词：主动追问、沉默信号、需求发现、漏推审计
+相关性　可迁移
+项目环节　查漏推与误推、评价推送策略
+证据类型　离线实验
+风险或反例　实验预置了问题和接收者，联系次数增加不保证人能及时处理，真实业务还需验证误报成本。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 5 条，论文 4 条。</description>
+      <category>Flag or Proceed 团队</category>
+      <category>可迁移</category>
+      <category>离线实验</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
       <title>没收到新手提醒的乘客，三成多也打了第二次车</title>
       <link>https://www.pushwoosh.com/blog/taxi-retention-case-study/</link>
       <guid isPermaLink="true">https://www.pushwoosh.com/blog/taxi-retention-case-study/</guid>
@@ -2589,126 +2816,6 @@
 本期：RSI 十条｜开了更多项目，然后呢？
 关键词：科研产出、目标反馈、经验复用、成果核验</description>
       <category>LlamaIndex</category>
-    </item>
-    <item>
-      <title>GPU 分散在各地，训练和推理怎么接成一张网？</title>
-      <link>https://www.primeintellect.ai/blog/prime-edge</link>
-      <guid isPermaLink="true">https://www.primeintellect.ai/blog/prime-edge</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Prime Edge 通过预热的反向连接，把不同供应商的 GPU 集群接入统一网络，无需为集群开放入站端口。工程文章还讨论大批量数据与交互流量的隔离，以及只在确认请求尚未送达时重试，避免重复执行昂贵任务；未给出独立性能对照。
-为什么读：理解自动训练、评测和推理背后的通信约束，特别是失败恢复如何避免重复计算。
-原文发布：2026-12-07 · Prime Intellect
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>Prime Intellect</category>
-    </item>
-    <item>
-      <title>让 Agent 把任务写成工单，再谈长期自主工作</title>
-      <link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Harrison Chase 从人交给 Agent、Agent 向人求助、Agent 相互交接三种场景讨论工单系统：任务应有完成条件、阻塞原因和可持续保存的状态，不能只留在对话上下文里。文章结合产品实践提出设计观点，并非受控效果实验。
-为什么读：把“让它一直干下去”拆成可交接、可验收、遇到阻塞能恢复的具体工作。
-原文发布：2026-12-06 · LangChain · Harrison Chase
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>LangChain · Harrison Chase</category>
-    </item>
-    <item>
-      <title>训练指标突然变好，任务能力为何没有同样拐点？</title>
-      <link>https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</link>
-      <guid isPermaLink="true">https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>METR 尝试解释困惑度趋势与 Agent 能力指标为何不同步：模型每个 token 的能力、以及利用更多输出 token 的方式，可能共同影响任务表现。作者用 15 个模型做探索性分析；输出长度只是粗略代理，这份研究笔记没有证明因果关系。
-为什么读：判断“进步加速”时，先检查测量的是训练损失、推理过程还是实际任务结果。
-原文发布：2026-12-05 · METR
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>METR</category>
-    </item>
-    <item>
-      <title>模型与工具框架一起改，经验该分给谁？</title>
-      <link>https://arxiv.org/abs/2612.06756</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.06756</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>CoEvo-RSI 同时更新模型与运行框架，根据失败归因和历史干预效果，决定轨迹数据该用于哪一侧。摘要报告在四个基准、40 轮迭代中优于若干分配策略，并延缓停滞；这些结果限于所测系统，不能外推为无限自我改进。
-为什么读：把双向迭代的关键问题说清楚：某次失败究竟应该靠训练模型，还是修改工具与流程解决。
-原文发布：2026-12-04 · arXiv · Agent Learning
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>arXiv · Agent Learning</category>
-    </item>
-    <item>
-      <title>修好一次的经验，怎样才配交给别的 Agent？</title>
-      <link>https://arxiv.org/abs/2612.07455</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.07455</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>S-Code 保持模型权重和 Agent 代码不变，只在修复通过检查后保留经验，经批准后复用；共享技能还需两个独立评估者验证。摘要报告重复任务上成功率和调用效率改善，迁移到不同公开基准时收益减弱，流程越相似越容易受益。
-为什么读：观察经验进入记忆、获得共享资格和迁移到新任务之间的门槛，避免未经验证的教训越积越多。
-原文发布：2026-12-04 · arXiv · Coding Agents
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>arXiv · Coding Agents</category>
-    </item>
-    <item>
-      <title>用“最后有没有被采用”来改进 Agent</title>
-      <link>https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</link>
-      <guid isPermaLink="true">https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>LangChain 用内容制作案例说明如何把发布结果接回运行记录：先补齐“生成后是否真的发布”的反馈，再定位反复修改却未采用的内容。一次修复是保留已认可的场景，只重做需要修改的部分，并把这些情况加入回归评测；这是团队自述的工程实践。
-为什么读：参考如何连接业务结果与失败轨迹，避免改进循环只追逐离线分数。
-原文发布：2026-12-03 · LangChain · LangSmith Engine
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>LangChain · LangSmith Engine</category>
-    </item>
-    <item>
-      <title>亚马逊把九项研发难题交给自动实验室</title>
-      <link>https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems</link>
-      <guid isPermaLink="true">https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Lila 公布与亚马逊的新合作：由亚马逊研究人员确定问题与目标，平台设计并运行物理实验，再用成功和失败的结果选择下一轮实验。首批九个项目包括数据中心冷却液、生物质燃料催化剂和无塑料包装涂层；目前公布的是合作计划，尚无这些项目的验证成果。
-为什么读：看自动科研如何接入企业的实际研发目标，并为后续追踪实验结果留下具体问题。
-原文发布：2026-12-01 · Lila Sciences
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>Lila Sciences</category>
-    </item>
-    <item>
-      <title>机器人学不好，先让 Agent 找出示范数据哪里有问题</title>
-      <link>https://arxiv.org/abs/2612.06252</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.06252</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>编码 Agent 反复生成示范、训练策略、分析失败并修改生成代码，发现停顿过长、策略含混等数据缺陷。作者在九个基准的 25 项任务上测试；其中 11 项单任务的平均成功率从 34.5% 升至 98.0%，这一数字不能外推到全部任务或真实机器人。
-为什么读：把自我改进落到可定位的数据问题上，比较“改训练材料”和“换更强模型”各自能解决什么。
-原文发布：2026-12-03 · arXiv · Robotics
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>arXiv · Robotics</category>
-    </item>
-    <item>
-      <title>证明写出来了，别人接着用得上吗？</title>
-      <link>https://arxiv.org/abs/2612.04372</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04372</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>研究比较 AI 写出的 192 个主要定理、51 个人类项目和 Mathlib，衡量证明是否拆成可复用的定义与引理。在命题长度相近时，样本中的 AI 证明约长 20 倍；“压缩债务”越高，后续复用越少。这是特定数学库的观察结果，并非 AI 科研的普遍结论。
-为什么读：为自动科研补一个产量之外的指标：成果能否被后续工作理解、维护和继续利用。
-原文发布：2026-11-23 · arXiv · Artificial Intelligence
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>arXiv · Artificial Intelligence</category>
-    </item>
-    <item>
-      <title>写代码便宜了，交付为什么还是难？</title>
-      <link>https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</link>
-      <guid isPermaLink="true">https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Ode 的工程负责人谈小团队如何厘清客户需求、筛选项目和约定阶段目标。约 50 分钟处讨论按结果收费的难处：效果要等系统落地才能测量，客户采用情况和中途改变的目标都会影响收益归属。案例与判断来自受访团队。
-为什么读：听工程交付者拆解验收与激励问题，判断模型能力提高后，组织里还剩哪些工作必须有人负责。
-原文发布：2026-12-04 · Latent Space · Ode
-本期：RSI 十条｜做完之后，怎样知道做对了？
-关键词：实验反馈、测试维护、知识复用、研发开放</description>
-      <category>Latent Space · Ode</category>
     </item>
   </channel>
 </rss>
