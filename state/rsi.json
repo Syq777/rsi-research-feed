@@ -760,6 +760,14 @@
     "summary": "arXiv:2106.01686v4 Announce Type: replace Abstract: Conceptual graphs, which is a particular type of Knowledge Graphs, play an essential role in semantic search. Prior conceptual graph construction approaches typically extract high-frequent, coarse-grained, and time-invariant concepts from formal texts. In real applications, however, it is necessary to extract less-frequent, fine-grained, and tim…"
   },
   {
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "url": "https://arxiv.org/abs/2612.49042",
+    "date": "2026-12-30T00:00:00Z",
+    "source": "Zihan Chen 等 · 真人与模拟用户",
+    "source_id": "arxiv-ai",
+    "summary": "研究分析 3,281 人遇到的 21,289 道澄清题，在普通用户这组，确认首选项、给出其他答案、未作答的比例分别为 33%、46%、21%。"
+  },
+  {
     "title": "2026 Interconnects year in review",
     "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
     "date": "2026-12-29T21:40:05Z",
@@ -1616,6 +1624,22 @@
     "summary": "arXiv:2407.17115v3 Announce Type: replace Abstract: Designing effective prompts can empower LLMs to understand user preferences and provide recommendations with intent comprehension and knowledge utilization capabilities. Nevertheless, recent studies predominantly concentrate on task-wise prompting, developing fixed prompt templates shared across all users in a given recommendation task (e.g., ra…"
   },
   {
+    "title": "The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses",
+    "url": "https://arxiv.org/abs/2612.45938",
+    "date": "2026-12-29T00:00:00Z",
+    "source": "Michael Iannelli、Alan Ai",
+    "source_id": "pa-ir",
+    "summary": "在获授权关联网页记录的留出样本中，对话停下至少半小时后，有 41% 在一天内出现了同一任务的搜索，两款模型模拟的比例都超过 90%。"
+  },
+  {
+    "title": "January returns and gift buyers: how I'd handle them in your email flows",
+    "url": "https://community.klaviyo.com/strategic-advice-27/january-returns-and-gift-buyers-how-i-d-handle-them-in-your-email-flows-20064",
+    "date": "2026-12-28T00:00:00Z",
+    "source": "Klaviyo 社区 · 运营者建议",
+    "source_id": "klaviyo-community",
+    "summary": "作者建议在购买后续流程里检查退款，另行处理换货和赠礼，文章对这样能避免多少误推无量化证据。"
+  },
+  {
     "title": "Zero-Click News: How Evolving Search Interfaces Shape News Seeking",
     "url": "https://arxiv.org/abs/2612.44610",
     "date": "2026-12-28T00:00:00Z",
@@ -2176,6 +2200,14 @@
     "summary": "Trophy 分析了 14,652 位首周恰好活跃三天的新用户，只在头三天使用的人，次周活跃率为 28%，最后两天里还用过的人为 52%。"
   },
   {
+    "title": "Lifecycle Marketing for Apps: A Stage-by-Stage Guide",
+    "url": "https://trophy.so/blog/lifecycle-marketing",
+    "date": "2026-12-23T00:00:00Z",
+    "source": "Trophy · 消费应用使用记录",
+    "source_id": "trophy",
+    "summary": "Trophy 跟踪 883,532 名用户，按应用等权平均，月初常客四周后仍符合常客标准的有 41%，另有 42% 已连续 8 至 30 天没有使用。"
+  },
+  {
     "title": "FabOps-RSI — Semiconductor Fab Private Cloud Chaos Testing and Diagnostic Harness Evolution",
     "url": "https://github.com/fiberpine/fabops-rsi/blob/bc8d0ce983664d035c78684eeffb6689a1dbc4f1/README.md",
     "date": "2026-12-23T00:00:00Z",
@@ -2558,6 +2590,14 @@
     "source": "The Cognitive Revolution · Kemal El Moujahid",
     "source_id": "cognitive-revolution",
     "summary": "Kemal El Moujahid 在访谈第 40 分钟讲了一种试法。只告诉模型上一局发生了什么，让它自己想下一局怎么打。有的策略一度很管用，等对手也学会应对，优势就消失了。团队还没公布这组实验的数据。"
+  },
+  {
+    "title": "When should your product send a notification?",
+    "url": "https://userlenz.ai/blog/research-notification-timing/",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "Userlenz 研究团队",
+    "source_id": "userlenz",
+    "summary": "作者建议按推迟处理的后果比较即时通知、摘要和站内更新，哪种方式更能帮人按时办完事，文中无量化证据。"
   },
   {
     "title": "AI Model Portability: How to Build Workflows So You Can Swap the Model",
@@ -2958,6 +2998,14 @@
     "source": "Sulat · JP Caparas",
     "source_id": "sulat",
     "summary": "JP Caparas 重算了 Warp 公开示例里的 11 道题。加了代码评审的流程赢两题、输一题，另外八题打平。每种配置每题只跑一次，把这三题的得失相抵，新流程总共多拿了 0.34 分。"
+  },
+  {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "date": "2026-12-19T00:00:00Z",
+    "source": "Netflix 推荐团队",
+    "source_id": "pa-netflix",
+    "summary": "Netflix 在同一 8B 模型上比较顺序和并行生成，顺序生成的整体排序指标提高 2.0%，用户未看过的片目提高 7.3%，训练后新上架的片目却下降 0.8%。"
   },
   {
     "title": "feat(evolution): add playbook proposal from failed proofs and fix chat stability",
@@ -3654,6 +3702,14 @@
     "source": "arXiv · AMMA",
     "source_id": "arxiv",
     "summary": "AMMA 让一个智能体决定各组能拿到多少试验机会、谁能看到前人的经验、成果算谁的。每轮先写定规则，看到结果后只能改下一轮。在 KuaiRec 推荐任务上，按反馈调整规则的组平均 AUC 为 0.8668，按固定日程调整的组为 0.8499。"
+  },
+  {
+    "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+    "url": "https://arxiv.org/abs/2612.26242",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "Apple Music 搜索团队",
+    "source_id": "pa-apple",
+    "summary": "Apple Music 按本次搜索的相关程度限制历史口味的权重，美国区 14 天线上试验中，胜出方案的整体搜索转化率相对提高 0.259%。"
   },
   {
     "title": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
@@ -4528,6 +4584,22 @@
     "summary": "一家快递公司只在 Viber 未送达时补短信，派送途中等 10 至 15 分钟，到站通知等 1 至 2 小时，减少投递失败的幅度无量化证据。"
   },
   {
+    "title": "How a Per-Minute Car-Sharing Service Brings Riders Back After Their First Trips",
+    "url": "https://www.pushwoosh.com/blog/car-sharing-win-back-case-study/",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Pushwoosh · 北美分时租车客户",
+    "source_id": "pushwoosh",
+    "summary": "一家租车平台让 10% 的可触达用户长期不收营销消息，每条召回流程另设不发组，首周流程组与对照组未见显著差异。"
+  },
+  {
+    "title": "Holiday Gift Buying Exposes a Blind Spot in Retailers' Customer Data",
+    "url": "https://www.prnewswire.com/news-releases/holiday-gift-buying-exposes-a-blind-spot-in-retailers-customer-data-302962700.html",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Data Axle · Dynata 问卷",
+    "source_id": "data-axle",
+    "summary": "在 1,000 名美国成年受访者中，63% 说平台有时会把收礼人的喜好算到自己头上，20% 曾为避免这种影响而用游客身份结账。"
+  },
+  {
     "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
     "url": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
     "date": "2026-12-10T00:00:00Z",
@@ -5246,6 +5318,14 @@
     "source": "arXiv · QScientist",
     "source_id": "arxiv",
     "summary": "QScientist 让 Agent 同时搜索量化策略和 GPU 内核，而非要求一套方案适配所有部署。摘要报告四小时探索后，在匹配下游精度的条件下，两个指定硬件与基线组合分别获得 1.26 倍和 1.23 倍性能；结果为作者自报，本条仅核对原始摘要。"
+  },
+  {
+    "title": "Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance",
+    "url": "https://arxiv.org/abs/2612.12824",
+    "date": "2026-12-08T00:00:00Z",
+    "source": "Yixin Su 等 · SAVE-H",
+    "source_id": "arxiv-ai",
+    "summary": "在三套数据的固定回放中，SAVE-H 把做错后撤销的成本扣掉，与最强外部对照相比，每 100 个决策点最多额外省下 13.6 步。"
   },
   {
     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",

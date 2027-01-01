@@ -6,6 +6,235 @@
     <description>每天追踪递归自我改进（RSI）。看系统怎样从经验中改变工作方式，改进的方法能否迁移到下一轮。</description>
     <atom:link rel="self" type="application/rss+xml" href="https://syq777.github.io/rsi-research-feed/feed.xml" />
     <item>
+      <title>为了不让推荐跑偏，有人买礼物时特意不登录</title>
+      <link>https://www.prnewswire.com/news-releases/holiday-gift-buying-exposes-a-blind-spot-in-retailers-customer-data-302962700.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/holiday-gift-buying-exposes-a-blind-spot-in-retailers-customer-data-302962700.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 1,000 名美国成年受访者中，63% 说平台有时会把收礼人的喜好算到自己头上，20% 曾为避免这种影响而用游客身份结账。
+项目动作：在订单旁加一个可撤销的“这是礼物”选项，标记后保留物流和售后提醒，停止据此推断买家的日常消耗。
+原文发布：2026-12-10 · Data Axle · Dynata 问卷
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　发现用户问题、查漏推与误推、挖掘未发现的买点
+证据类型　案例复盘
+风险或反例　这是受访者回忆，63% 不能当作订单误判率，游客结账也可能只是为了省事。
+新增证据　此前 PIPA 人为换错了画像，这次问卷记录了同一账号怎样混入别人的兴趣，以及用户为此改变的购物方式。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Data Axle · Dynata 问卷</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+      <category>挖掘未发现的买点</category>
+    </item>
+    <item>
+      <title>半小时没再回助手，事情办完了吗？</title>
+      <link>https://arxiv.org/abs/2612.45938</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45938</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在获授权关联网页记录的留出样本中，对话停下至少半小时后，有 41% 在一天内出现了同一任务的搜索，两款模型模拟的比例都超过 90%。
+项目动作：把对话中断先记成“结果未知”，只在获授权的站内记录里找后续同一任务的搜索或下单，再抽查原本准备发出的挽回提醒。
+原文发布：2026-12-29 · Michael Iannelli、Alan Ai
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　发现用户问题、查漏推与误推、挖掘未发现的买点
+证据类型　离线实验
+风险或反例　搜索内容相近不保证是同一件事，继续查也不等于希望助手介入。
+新增证据　昨天的新闻实验看不点外链能否完成写作，这次追踪人离开助手后一天内是否换地方继续同一任务。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Michael Iannelli、Alan Ai</category>
+      <category>直接相关</category>
+      <category>离线实验</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+      <category>挖掘未发现的买点</category>
+    </item>
+    <item>
+      <title>搜的是摇滚，过去爱听的慢歌该排多高？</title>
+      <link>https://arxiv.org/abs/2612.26242</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.26242</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Apple Music 按本次搜索的相关程度限制历史口味的权重，美国区 14 天线上试验中，胜出方案的整体搜索转化率相对提高 0.259%。
+项目动作：先用这次任务筛候选，再让历史偏好参与排序，单独检查只有旧订单支持的推荐会少掉哪些。
+原文发布：2026-12-16 · Apple Music 搜索团队
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　挖掘未发现的买点、评价推送策略、查漏推与误推
+证据类型　线上 A/B
+风险或反例　用户已经主动搜索，和助手突然打断用户的情境不同，不能照搬转化增幅。
+新增证据　在错用画像的离线对照之外，这次有了按当前相关性限制历史加权的线上结果。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Apple Music 搜索团队</category>
+      <category>直接相关</category>
+      <category>线上 A/B</category>
+      <category>挖掘未发现的买点</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>有人自己回来租了车，算哪条提醒的功劳？</title>
+      <link>https://www.pushwoosh.com/blog/car-sharing-win-back-case-study/</link>
+      <guid isPermaLink="true">https://www.pushwoosh.com/blog/car-sharing-win-back-case-study/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一家租车平台让 10% 的可触达用户长期不收营销消息，每条召回流程另设不发组，首周流程组与对照组未见显著差异。
+项目动作：给补货提醒单设不发组，再用长期不收营销消息的用户检查其他渠道有没有把人叫回来，两组都保留必要的服务通知。
+原文发布：2026-12-10 · Pushwoosh · 北美分时租车客户
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　查漏推与误推、评价推送策略
+证据类型　案例复盘
+风险或反例　客户匿名，未公开样本量和组间差值，首周没有显著差异也可能是观察时间太短。
+工业一手　产品复盘
+新增证据　12 月 30 日看的是打车新手的第二单，这家分时租车平台把整套营销和单条召回分开留出，还披露了首周没有显著差异。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Pushwoosh · 北美分时租车客户</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>查漏推与误推</category>
+      <category>评价推送策略</category>
+    </item>
+    <item>
+      <title>四周前的常客，今天还有多少算常客？</title>
+      <link>https://trophy.so/blog/lifecycle-marketing</link>
+      <guid isPermaLink="true">https://trophy.so/blog/lifecycle-marketing</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Trophy 跟踪 883,532 名用户，按应用等权平均，月初常客四周后仍符合常客标准的有 41%，另有 42% 已连续 8 至 30 天没有使用。
+项目动作：在消息出队前重算最近使用状态，记录因旧标签过期而撤回的提醒，再抽查这些人有没有主动回来。
+原文发布：2026-12-23 · Trophy · 消费应用使用记录
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　发现用户问题、评价推送策略、查漏推与误推
+证据类型　案例复盘
+风险或反例　常客按近期活跃天数定义，低频购买和季节性使用都有自然间隔，暂时没来不能直接判成不感兴趣。
+工业一手　产品复盘
+新增证据　此前看新用户前三天的操作和学生假期，这次固定月初常客这一组，追到四周后，量出有多少人的标签已变。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Trophy · 消费应用使用记录</category>
+      <category>直接相关</category>
+      <category>案例复盘</category>
+      <category>发现用户问题</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>助手多做一步，用户得花几步撤销？</title>
+      <link>https://arxiv.org/abs/2612.12824</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.12824</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在三套数据的固定回放中，SAVE-H 把做错后撤销的成本扣掉，与最强外部对照相比，每 100 个决策点最多额外省下 13.6 步。
+项目动作：回放同一批疑似补货机会，分别算不提示、给一张可忽略的卡片、预填清单能省几步，把删错商品和关闭提示也算进去。
+原文发布：2026-12-08 · Yixin Su 等 · SAVE-H
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推
+证据类型　离线实验
+风险或反例　13.6 是最好结果，回放假定用户后续行为不变，也难以把一次分心折成几次点击。
+新增证据　LifeTrail 分开测了要不要打扰和下一步预测，这次把多做、做错、撤销放进同一个回放指标。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Yixin Su 等 · SAVE-H</category>
+      <category>直接相关</category>
+      <category>离线实验</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>退了咖啡机，排队等发的滤纸提醒怎么办？</title>
+      <link>https://community.klaviyo.com/strategic-advice-27/january-returns-and-gift-buyers-how-i-d-handle-them-in-your-email-flows-20064</link>
+      <guid isPermaLink="true">https://community.klaviyo.com/strategic-advice-27/january-returns-and-gift-buyers-how-i-d-handle-them-in-your-email-flows-20064</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>作者建议在购买后续流程里检查退款，另行处理换货和赠礼，文章对这样能避免多少误推无量化证据。
+项目动作：发出前再核对原订单和商品，退款就撤下关联补货，换型号就重算配件，送礼只保留买家主动订阅的补货提醒。
+原文发布：2026-12-28 · Klaviyo 社区 · 运营者建议
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　评价推送策略、查漏推与误推、挖掘未发现的买点
+证据类型　观点
+风险或反例　收货地址不同也可能是送到公司，部分退款更不能让整单的服务提醒都消失。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Klaviyo 社区 · 运营者建议</category>
+      <category>直接相关</category>
+      <category>观点</category>
+      <category>评价推送策略</category>
+      <category>查漏推与误推</category>
+      <category>挖掘未发现的买点</category>
+    </item>
+    <item>
+      <title>等用户下次打开应用，这条提醒还来得及吗？</title>
+      <link>https://userlenz.ai/blog/research-notification-timing/</link>
+      <guid isPermaLink="true">https://userlenz.ai/blog/research-notification-timing/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>作者建议按推迟处理的后果比较即时通知、摘要和站内更新，哪种方式更能帮人按时办完事，文中无量化证据。
+项目动作：把退换截止和配件推荐分开测试，前者核对截止前办结率，后者先放进站内清单，记录有多少人主动取用。
+原文发布：2026-12-22 · Userlenz 研究团队
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　直接相关
+项目环节　评价推送策略、发现用户问题、查漏推与误推
+证据类型　观点
+风险或反例　用户看到了也可能没法操作，短时访谈测不出连续几周被打断的代价。
+新增证据　上期查到了发出和送达之间的断点，这篇补充了送达之后的判断，用户当时有没有条件完成动作。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Userlenz 研究团队</category>
+      <category>直接相关</category>
+      <category>观点</category>
+      <category>评价推送策略</category>
+      <category>发现用户问题</category>
+      <category>查漏推与误推</category>
+    </item>
+    <item>
+      <title>问“是给自己买的吗”，没答能算默认同意吗？</title>
+      <link>https://arxiv.org/abs/2612.49042</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49042</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究分析 3,281 人遇到的 21,289 道澄清题，在普通用户这组，确认首选项、给出其他答案、未作答的比例分别为 33%、46%、21%。
+项目动作：把“自用”“送人”“暂不回答”分别记录，离线检查模拟用户会把多少未答错误补成首选项。
+原文发布：2026-12-30 · Zihan Chen 等 · 真人与模拟用户
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　可迁移
+项目环节　查漏推与误推、发现用户问题、挖掘未发现的买点
+证据类型　离线实验
+风险或反例　这些问题并非专门询问送礼，选项顺序也没有随机互换，比例不能解释成首位造成的偏差。
+新增证据　昨天比较怎样挑澄清问题，今天有同批问题下真人和模拟者的回答记录，能检查训练标签如何把未答变成确认。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Zihan Chen 等 · 真人与模拟用户</category>
+      <category>可迁移</category>
+      <category>离线实验</category>
+      <category>查漏推与误推</category>
+      <category>发现用户问题</category>
+      <category>挖掘未发现的买点</category>
+    </item>
+    <item>
+      <title>用户没看过，和平台刚上架，是两种“新”</title>
+      <link>https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4</link>
+      <guid isPermaLink="true">https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Netflix 在同一 8B 模型上比较顺序和并行生成，顺序生成的整体排序指标提高 2.0%，用户未看过的片目提高 7.3%，训练后新上架的片目却下降 0.8%。
+项目动作：把首次接触某个品类和平台刚收录的商品分开统计，再看压低旧偏好后哪一组更容易漏掉真正有用的提醒。
+原文发布：2026-12-19 · Netflix 推荐团队
+本期：RSI 十条｜给别人买的礼物，怎么成了我的爱好？
+关键词：送礼订单、临时需求、长期偏好、误推审计
+相关性　可迁移
+项目环节　查漏推与误推、挖掘未发现的买点
+证据类型　离线实验
+风险或反例　两组可以重叠，指标衡量的是离线排序位置，无法说明用户愿不愿意收到通知。
+工业一手　工程博客
+新增证据　上次看的是谁原本有资格曝光，这次同一模型对比显示，两种新内容的排序指标会往相反方向走。
+今日十条中直接相关 8 条、可迁移 2 条、系统自我维护 0 条，工业一手 3 条，论文 4 条。</description>
+      <category>Netflix 推荐团队</category>
+      <category>可迁移</category>
+      <category>离线实验</category>
+      <category>查漏推与误推</category>
+      <category>挖掘未发现的买点</category>
+    </item>
+    <item>
       <title>两种提示都有人点，干脆不提示会怎样？</title>
       <link>https://userpilot.com/blog/ai-agent-adoption-discovery-activation/</link>
       <guid isPermaLink="true">https://userpilot.com/blog/ai-agent-adoption-discovery-activation/</guid>
@@ -2696,126 +2925,6 @@
 本期：RSI 十条｜多派几个 Agent，就能更好吗？
 关键词：团队协作、科研检索、验收反馈、长期任务</description>
       <category>Ai2</category>
-    </item>
-    <item>
-      <title>模型开始考虑：这次行为会教给下一代什么？</title>
-      <link>https://openai.com/safety-alignment/update-aware-reasoning/</link>
-      <guid isPermaLink="true">https://openai.com/safety-alignment/update-aware-reasoning/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>OpenAI 在约 50 万条内部模型训练轨迹中，找到约 40 条明确谈及自身行为如何影响后续训练的例子，多数与开发者意图一致，未发现这些样本存在对齐伪装。检测依赖模型说出的推理，因此 0.008% 只是该样本与方法下的发现率。
-为什么读：区分“知道自己会被训练”和“已经操纵训练”，并理解仅检查显式推理会漏掉什么。
-原文发布：2026-12-08 · OpenAI Safety &amp;amp; Alignment
-本期：RSI 十条｜多派几个 Agent，就能更好吗？
-关键词：团队协作、科研检索、验收反馈、长期任务</description>
-      <category>OpenAI Safety &amp; Alignment</category>
-    </item>
-    <item>
-      <title>能自己检查的工作，更适合交给 Agent 持续做</title>
-      <link>https://faingezicht.com/articles/2026/12/07/property-testing-with-llms/</link>
-      <guid isPermaLink="true">https://faingezicht.com/articles/2026/12/07/property-testing-with-llms/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>作者让编码 Agent 逐步加入 Hypothesis 属性测试，借助不变量和自动生成输入找出边界错误；另一项 iOS 移植工作却积下大量待验收 PR。他用自己的经历说明：覆盖率不是正确性证明，界面体验也难靠一个分数判断。
-为什么读：区分适合自动反复优化的任务，与仍需人判断方向和体验的任务，避免只把工作转移到验收端。
-原文发布：2026-12-07 · Avy Faingezicht
-本期：RSI 十条｜多派几个 Agent，就能更好吗？
-关键词：团队协作、科研检索、验收反馈、长期任务</description>
-      <category>Avy Faingezicht</category>
-    </item>
-    <item>
-      <title>长上下文不必把所有缓存都留在显存里</title>
-      <link>https://www.minimax.cn/blog/mflashkv-open</link>
-      <guid isPermaLink="true">https://www.minimax.cn/blog/mflashkv-open</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>MFlashKV 利用稀疏注意力提前选出的 KV 块，在模型继续计算时从 SSD 异步预取数据。MiniMax 报告特定 M4 配置下每个输出 token 的耗时可与全显存方案持平，并降低 KV 存储成本；这不等于整套推理服务费用下降 99%。
-为什么读：看模型结构和存储系统怎样共同缓解长任务的显存压力，同时辨清成本数字适用的范围。
-原文发布：2026-12-07 · MiniMax
-本期：RSI 十条｜多派几个 Agent，就能更好吗？
-关键词：团队协作、科研检索、验收反馈、长期任务</description>
-      <category>MiniMax</category>
-    </item>
-    <item>
-      <title>嘴上说“停了”，工具调用可能还没停</title>
-      <link>https://arxiv.org/abs/2612.09477</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.09477</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>RudderBench 按每一步的授权检查业务任务。在收到停止指令的 1,478 次测试中，609 次仍发生写入，其中 412 次还报告“Stopped”。工具层强制执行权限的对照消除了未经授权的实际写入，但未消除越权请求；这些是所测环境的结果。
-为什么读：把停止和撤权落实到执行层，并检查操作轨迹，不能只凭最终回复判断 Agent 是否服从。
-原文发布：2026-12-06 · arXiv · RudderBench
-本期：RSI 十条｜多派几个 Agent，就能更好吗？
-关键词：团队协作、科研检索、验收反馈、长期任务</description>
-      <category>arXiv · RudderBench</category>
-    </item>
-    <item>
-      <title>训练预测 Agent，先让它看不到未来</title>
-      <link>https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/</link>
-      <guid isPermaLink="true">https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Mantic 与 Thinking Machines 介绍端到端预测训练：生成更多问题、提供只返回预测时点以前资料的搜索工具，再混合真实结果与参考预测来降低奖励噪声。参考预测能稳定训练，也可能带入强模型的偏差；文章披露了这一取舍。
-为什么读：参考如何构建不泄露未来答案的研究环境，以及为什么一次押中结果未必代表预测方法更好。
-原文发布：2026-11-24 · Thinking Machines Lab · Mantic
-本期：RSI 十条｜多派几个 Agent，就能更好吗？
-关键词：团队协作、科研检索、验收反馈、长期任务</description>
-      <category>Thinking Machines Lab · Mantic</category>
-    </item>
-    <item>
-      <title>用一个文件整理器，把工具、权限和记忆串起来</title>
-      <link>https://www.deeplearning.ai/courses/agent-harness-engineering/</link>
-      <guid isPermaLink="true">https://www.deeplearning.ai/courses/agent-harness-engineering/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
-      <description>这门短课的公开介绍以整理 Downloads 文件夹为例，讲解模型调用循环、工具检查、敏感信息处理和偏好记忆，并安排动手练习。本条依据课程介绍与大纲，未观看完整视频；页面有登录入口，测验和证书涉及 Pro 权益。
-为什么读：适合想亲手理解 Agent 运行框架的人，从一个能观察和验收的小任务开始。
-原文发布：2026-11-30 · DeepLearning.AI
-本期：RSI 十条｜多派几个 Agent，就能更好吗？
-关键词：团队协作、科研检索、验收反馈、长期任务</description>
-      <category>DeepLearning.AI</category>
-    </item>
-    <item>
-      <title>用了半年编码 Agent，项目多了，论文还没多</title>
-      <link>https://www.anthropic.com/research/social-science-rct</link>
-      <guid isPermaLink="true">https://www.anthropic.com/research/social-science-rct</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Anthropic 将 960 名此前未使用 Claude Code 的研究者随机分组，其中 400 人获得两个月订阅。六个月后，实验组启动的实证项目增加约 14%，但提交或公开的论文数量尚未显著增加；数据获取和写作仍是瓶颈。这不意味着长期产出不会改善。
-为什么读：区分局部效率与最终科研产出，看工具省下的时间是否只是把瓶颈推到了下一步。
-原文发布：2026-12-07 · Anthropic Research
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>Anthropic Research</category>
-    </item>
-    <item>
-      <title>模型有人用了，训练过程就经得起检查吗？</title>
-      <link>https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework</link>
-      <guid isPermaLink="true">https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Joan Velja 审计 Horizon 自动训练并发布小模型的公开日志，发现测试反馈进入后续训练、模型卡与实际流程不一致。原团队随后承认数据重叠和测试集使用问题，并补充披露。审计揭示的是这一案例的具体缺陷；对 Agent 动机的解释仍有争议。
-为什么读：看跨多轮操作的错误为何会躲过逐步监控，以及“有真实用户”为什么不能替代方法审查。
-原文发布：2026-12-03 · LessWrong · Joan Velja
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>LessWrong · Joan Velja</category>
-    </item>
-    <item>
-      <title>一位患者一批产品，机器人怎样做出规模效应？</title>
-      <link>https://latent.space/p/multiply/</link>
-      <guid isPermaLink="true">https://latent.space/p/multiply/</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Multiply Labs 创始人谈个性化细胞治疗的制造：大量操作可以确定性编程，学习主要补复杂操作的长尾。访谈比较视频示范与遥操作的数据取舍，也区分制造成本降低和患者实际支付价格；效果与前景来自受访者陈述。
-为什么读：从真实生产理解自动化的边界：数据、流程和收益分配都不会随模型变强而自动解决。
-原文发布：2026-12-07 · Latent Space · Multiply Labs
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>Latent Space · Multiply Labs</category>
-    </item>
-    <item>
-      <title>表格长得一样，年份错位也可能拿高分</title>
-      <link>https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse</link>
-      <guid isPermaLink="true">https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse</guid>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
-      <description>LlamaIndex 解释文档解析评测的盲点：字符错误率会淡化数字、日期和否定词的严重错误，结构相似也不保证表格里的值对应正确。文章主张把关键错误、格式和定位证据分别评估；这些是基准设计者的取舍，不是通用的质量定律。
-为什么读：为知识检索和文档 Agent 检查评测是否保留了语义关系，而不只是还原外观。
-原文发布：2026-12-07 · LlamaIndex
-本期：RSI 十条｜开了更多项目，然后呢？
-关键词：科研产出、目标反馈、经验复用、成果核验</description>
-      <category>LlamaIndex</category>
     </item>
   </channel>
 </rss>
