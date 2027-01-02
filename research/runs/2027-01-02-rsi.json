@@ -1,13 +1,14 @@
 {
   "date": "2027-01-02",
-  "status": "in_progress",
+  "status": "completed",
   "objective": "1 月 2 日 RSI 每日精选、RSS 与线上核验",
   "completed": [
     "同步 main 到 fcb155e，保留三个未跟踪的旧文件。近七天窗口内已有 60 条，主动推荐 39 条、评测安全 9 条、论文 23 条。四周共 226 条，沿用 2026-W53 计划。1 月 1 日已做全目录月度复核。",
     "全池轮询 226 项。217 个动态入口有 188 个公开页或列表可读、25 个需浏览器、3 个受限、1 个部分付费。另 9 项无固定地址。18,965 条链接，七组标题初筛分别命中 4、0、23、42、7、0、73 条，去重 135 条。",
     "完成七族检索和补查，检查八个会议、两本会刊、七类 arXiv、工业与 RSI 重点来源。42 个入口另查公开网页或订阅。比较 51 条，其中核对正文 12 条、摘要 26 条、题录或导读排除 13 条。十条入选材料中九条读到正文，一条 UMUAI 研究只见出版方公开摘要。",
     "已生成《点开的人更多了，这版提醒就该留下吗？》。8 条直接相关、2 条可迁移、0 条系统维护、5 条工业一手、4 篇论文。研究笔记给出按当天点击与延迟办结选版的留出验证提案。核对十条原文链接，Contentsquare 命令行超时但公开网页可读，UMUAI 原文限订阅。",
-    "通过 45 项测试。构建刷新 13 条订阅均正常，新增 10 条。check_daily 本地验证通过。另检首页与往期互链、十条的关键词与概要、周重点、302 项来源表（226 项当日检查）、最新结构化数据与 RSS 顺序。"
+    "通过 45 项测试。构建刷新 13 条订阅均正常，新增 10 条。check_daily 本地验证通过。另检首页与往期互链、十条的关键词与概要、周重点、302 项来源表（226 项当日检查）、最新结构化数据与 RSS 顺序。",
+    "提交 9e19921 的构建和 Pages 部署均成功。check_daily --live 确认首页、1 月 2 日期刊、latest.json 和 RSS 十条一致。另核验线上往期互链、关键词、周重点和来源表。"
   ],
   "evidence": [
     "weeks/2026-W53-rsi.json",
@@ -25,6 +26,19 @@
     "public/sources.html",
     "public/sources.csv"
   ],
-  "stage": "verified_local",
-  "next": "推送本轮内容，跟踪对应 Actions、Pages 并核验线上实际页面。"
+  "stage": "published",
+  "next": "北京时间 1 月 3 日全池轮询和七族检索，对照前七期继续核查新证据。",
+  "completed_at": "2027-01-02T00:55:08.192578+00:00",
+  "publication": {
+    "commit": "9e1992189608a9600f916b8dbc9d5e6c4a87d8f8",
+    "workflow_run_id": 53225638602,
+    "workflow_url": "https://github.com/Syq777/rsi-research-feed/actions/runs/53225638602",
+    "conclusion": "success",
+    "site_url": "https://syq777.github.io/rsi-research-feed/",
+    "live_check": {
+      "date": "2027-01-02",
+      "items": 10,
+      "verified": "live"
+    }
+  }
 }
