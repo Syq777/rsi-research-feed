@@ -688,6 +688,14 @@
     "summary": "arXiv:2601.08764v2 Announce Type: replace Abstract: Generative recommendation systems have achieved significant advances by leveraging semantic IDs to represent items. However, existing approaches that tokenize each modality independently face two critical limitations: (1) redundancy across modalities that reduces efficiency, and (2) failure to capture inter-modal interactions that limits item re…"
   },
   {
+    "title": "EchoAlign: Learning Personalized Style from Parts to Whole",
+    "url": "https://arxiv.org/abs/2612.50284",
+    "date": "2026-12-31T00:00:00Z",
+    "source": "Lyucheng Wu 等 · EchoAlign",
+    "source_id": "arxiv-lg",
+    "summary": "在模型和发送频次上限相同的随机试验中，按个人偏好调整推送文风，按发送次数算的点击率相对提高 6.49%。"
+  },
+  {
     "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
     "url": "https://arxiv.org/abs/2612.47016",
     "date": "2026-12-30T05:00:00Z",
@@ -1086,6 +1094,14 @@
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2106.01686v4 Announce Type: replace Abstract: Conceptual graphs, which is a particular type of Knowledge Graphs, play an essential role in semantic search. Prior conceptual graph construction approaches typically extract high-frequent, coarse-grained, and time-invariant concepts from formal texts. In real applications, however, it is necessary to extract less-frequent, fine-grained, and tim…"
+  },
+  {
+    "title": "Next Best Action Marketing for Consumer Apps, With Examples",
+    "url": "https://trophy.so/blog/next-best-action-marketing",
+    "date": "2026-12-30T00:00:00Z",
+    "source": "Trophy · 消费应用数据",
+    "source_id": "trophy",
+    "summary": "Trophy 观察 223,384 名用户，按应用等权平均，过去一周活跃六七天的人三天内有 87% 再次活跃，只活跃一天的人为 21%。"
   },
   {
     "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
@@ -1944,6 +1960,14 @@
     "summary": "arXiv:2407.17115v3 Announce Type: replace Abstract: Designing effective prompts can empower LLMs to understand user preferences and provide recommendations with intent comprehension and knowledge utilization capabilities. Nevertheless, recent studies predominantly concentrate on task-wise prompting, developing fixed prompt templates shared across all users in a given recommendation task (e.g., ra…"
   },
   {
+    "title": "Finishing Is Not Learning: Massive Personalized Learning as a Loop Between Learner, Teacher, and AI",
+    "url": "https://arxiv.org/abs/2612.47352",
+    "date": "2026-12-29T00:00:00Z",
+    "source": "Xianjun Sam Zheng 等 · MPL",
+    "source_id": "pa-hc",
+    "summary": "在相隔至少一天的 330,717 对练习中，上题独立做对和看过答案的学生，下题首次独立做对的比例分别为 74% 和 47%，控制学生与技能差异后相差 8.7 个百分点。"
+  },
+  {
     "title": "The Closed-World Fallacy in User Simulation: What Chat-Only Evaluation Misses",
     "url": "https://arxiv.org/abs/2612.45938",
     "date": "2026-12-29T00:00:00Z",
@@ -2160,6 +2184,14 @@
     "summary": "Multivac-RSI 公开了多层改进的实现。底层每交一次结果就暂停。轮到上层时，它读过分数和操作记录，可以改下一层的技能，也可以放行。整条链只有底层任务拿到分数。"
   },
   {
+    "title": "Why Did You Do That? The Role of Explanations for Proactive Robots",
+    "url": "https://arxiv.org/abs/2612.42122",
+    "date": "2026-12-25T00:00:00Z",
+    "source": "Maithili Patel 等 · 主动机器人研究",
+    "source_id": "pa-hc",
+    "summary": "在家庭机器人视频实验中，参与者对自己理解程度的信心每高 1 分，请求解释的优势比为 0.16，按需解释组的信任更高，实际理解率却未显著提高。"
+  },
+  {
     "title": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation",
     "url": "https://arxiv.org/abs/2612.41843",
     "date": "2026-12-25T00:00:00Z",
@@ -2302,6 +2334,14 @@
     "source": "arXiv · cs.CL",
     "source_id": "arxiv-cl",
     "summary": "arXiv:2510.12784v3 Announce Type: replace-cross Abstract: Recently, remarkable progress has been made in Unified Multimodal Models (UMMs), which integrate vision-language generation and understanding capabilities within a single framework. However, a model's strong visual understanding often fails to transfer to visual generation: it may correctly judge prompt-image alignment while failing to gen…"
+  },
+  {
+    "title": "Your users dropped off? Here’s how to track what they did with Journey Explorer.",
+    "url": "https://contentsquare.com/blog/funnel-drop-off-journey-explorer/",
+    "date": "2026-12-24T00:00:00Z",
+    "source": "Anna Murphy · Contentsquare",
+    "source_id": "contentsquare",
+    "summary": "作者建议沿着用户离开商品页后的路径看他是在比较款式、找尺码还是查配送，文中的示例对挽回效果无量化证据。"
   },
   {
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
@@ -3144,6 +3184,14 @@
     "summary": "Amazon 介绍，Instinct 可以记住用户偏好的商店，等对话涉及购物时再引入商品建议，识别买点的准确率无量化证据。"
   },
   {
+    "title": "How a bootstrapped daily planner app raised monthly renewal from 28% to 35%",
+    "url": "https://meetkiko.com/case-studies/planner-app-win-back-renewal/",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "Kiko · 日程应用客户",
+    "source_id": "kiko",
+    "summary": "日程应用给两组流失用户不同报价，每组 83 人，半价组有 34 人回来，原价组有 30 人，到了下个月，两组分别只有 7 人和 10 人续费。"
+  },
+  {
     "title": "feat(experience): default P0/P1 switches on with opt-out and ablation metrics",
     "url": "https://github.com/pittcat/s2t-memory/commit/1c393d43723d90ee57f171b35253dfc873ede132",
     "date": "2026-12-21T00:00:00Z",
@@ -3680,6 +3728,14 @@
     "summary": "arXiv:2607.13104v2 Announce Type: replace Abstract: Self-improving autonomous agents are moving from research prototypes to deployed systems. The primary goal is controllable evolution, or adaptation, from experience with minimal or even no human input. This survey frames modern self-improving agents as adaptive systems that convert experience into accumulated capability gains. We offer a system-…"
   },
   {
+    "title": "How an Energy Utility App Can Deliver Outage Alerts That Actually Reach Customers",
+    "url": "https://www.pushwoosh.com/blog/energy-utility-outage-alerts-case-study/",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "Pushwoosh · 西欧能源公司",
+    "source_id": "pushwoosh",
+    "summary": "一家能源公司观察四个月发现，74% 的回访用户曾至少两周没打开应用，团队已让账单系统直接向对应账户发送通知。"
+  },
+  {
     "title": "How Databricks runs 700+ software factories on Omnigent",
     "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
     "date": "2026-12-17T00:00:00Z",
@@ -4014,6 +4070,14 @@
     "source": "Meta · RAM",
     "source_id": "meta-ram",
     "summary": "TastyBench 把五个研究方案交给模型挑，再用统一流程实际跑出的分数核对。看 MLE-bench 这组，Opus 5.5 挑中最高分方案的比例是 47.1%，GPT-5.6 Sol 是 41.3%。算所选方案的平均得分，后者以 0.283 略高于前者的 0.274。"
+  },
+  {
+    "title": "AI-driven adaptive learning support through personalized persuasive intervention",
+    "url": "https://doi.org/10.1007/s11257-026-09466-4",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "Fidelia A. Orji 等 · UMUAI",
+    "source_id": "pa-umuai",
+    "summary": "六周编程课研究中，预测到学习动机偏低才发个性化消息的一组，在内在动机、参与感和自主感上的增幅高于定时组，作者报告的偏 η² 为 0.27 至 0.29。"
   },
   {
     "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE",
@@ -4992,6 +5056,14 @@
     "summary": "Lovable 联合创始人 Fabian Hedin 讨论并行 Agent、运行环境分叉和产品试验：编译通过只是近处的反馈，用户是否获得价值要靠更长的观察。他也介绍了为大规模预览节省内存而重写构建工具的经历。内容来自访谈文字稿，工程效果为团队自述。"
   },
   {
+    "title": "Analytics Boosters & Club del Sole",
+    "url": "https://clarity.microsoft.com/case-studies/analytics-boosters-club-del-sole/",
+    "date": "2026-12-10T00:00:00Z",
+    "source": "Microsoft Clarity · Analytics Boosters 与 Club del Sole",
+    "source_id": "ms-clarity",
+    "summary": "度假村团队从手机录屏发现用户点了没反应的搜索区域，重做搜索后，团队报告搜索使用量增加 31%，中途退出减少 25%。"
+  },
+  {
     "title": "Robust best arm identification",
     "url": "https://booking.ai/robust-best-arm-identification-c1ba4a33c0a0",
     "date": "2026-12-10T00:00:00Z",
@@ -5254,6 +5326,14 @@
     "source": "Menlo Ventures",
     "source_id": "menlo",
     "summary": "Menlo 在投资 Exa 的文章中提出：Agent 更需要可直接处理的正文、完整结果集，以及可调节的新鲜度和延迟，而不只是链接排名。文中的商业增长与性能比较来自投资方和公司，不能当成独立搜索评测；需求拆解本身提供了一个产业观察角度。"
+  },
+  {
+    "title": "The State of Subscriber Email, Vol 2: Upsells in the Upcoming-Order Email",
+    "url": "https://magnetmonster.com/blog/upsell-emails-in-the-upcoming-order-email",
+    "date": "2026-12-09T00:00:00Z",
+    "source": "Magnet Monster × Zaymo",
+    "source_id": "zaymo",
+    "summary": "Zaymo 平台排名前 100 的订阅品牌中，标题带品牌名的订单提醒打开次数少 3%，邮件内操作多 22%，取消次数少 10%。"
   },
   {
     "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
