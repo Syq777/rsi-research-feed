@@ -2,7 +2,7 @@
   {
     "title": "Peacodec: Automatic Compressor Discovery with AI",
     "url": "https://arxiv.org/abs/2612.51042",
-    "date": "2027-01-01T05:00:00Z",
+    "date": "2027-01-02T05:00:00Z",
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.51042v1 Announce Type: new Abstract: Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peac…"
@@ -10,7 +10,7 @@
   {
     "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
     "url": "https://arxiv.org/abs/2612.50976",
-    "date": "2027-01-01T05:00:00Z",
+    "date": "2027-01-02T05:00:00Z",
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.50976v1 Announce Type: new Abstract: Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inhe…"
@@ -18,10 +18,258 @@
   {
     "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
     "url": "https://arxiv.org/abs/2612.50975",
-    "date": "2027-01-01T05:00:00Z",
+    "date": "2027-01-02T05:00:00Z",
     "source": "arXiv · cs.AI",
     "source_id": "arxiv-ai",
     "summary": "arXiv:2612.50975v1 Announce Type: cross Abstract: Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performan…"
+  },
+  {
+    "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
+    "url": "https://arxiv.org/abs/2612.50731",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.50731v1 Announce Type: cross Abstract: Leading language models increasingly use sparse mixture-of-experts (MoE) architectures, which can shift the bottleneck from computation to memory, and expert pruning can relieve it at a potential cost to accuracy or generalization. We introduce PURGE, a reconstruction-driven method for joint expert selection that accounts for native rerouting and…"
+  },
+  {
+    "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+    "url": "https://arxiv.org/abs/2612.50713",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.50713v1 Announce Type: cross Abstract: Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a comp…"
+  },
+  {
+    "title": "LaMPlace: Learning to Optimize Cross-Stage Metrics in Macro Placement",
+    "url": "https://arxiv.org/abs/2612.50688",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.50688v1 Announce Type: new Abstract: Machine learning techniques have shown great potential in enhancing macro placement, a critical stage in modern chip design. However, existing methods primarily focus on online optimization of intermediate surrogate metrics that are available at the current placement stage, rather than directly targeting the cross-stage metrics, such as the timing p…"
+  },
+  {
+    "title": "Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers",
+    "url": "https://arxiv.org/abs/2612.50343",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.50343v1 Announce Type: new Abstract: Training-free feature caching accelerates diffusion and flow-matching transformers by predicting skipped macro residuals $O_t = \\mathcal{F}(I_t, \\mathbf{e}_t)$. Because reverse sampling integrates a non-autonomous ODE $\\mathrm{d}x/\\mathrm{d}t = v(x(t), t)$, finite-difference probes show strong explicit time sensitivity and directional opposition acr…"
+  },
+  {
+    "title": "Ontology World Models",
+    "url": "https://arxiv.org/abs/2612.50332",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.50332v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions…"
+  },
+  {
+    "title": "Superhuman AI for real-world multiplayer poker",
+    "url": "https://arxiv.org/abs/2612.50198",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.50198v1 Announce Type: new Abstract: Poker is a popular game and a long-standing artificial intelligence benchmark for imperfect-information games. Earlier systems defeated top professionals at multiplayer poker only at a fixed setting of stacks and rules, whereas real tables vary in both. We introduce AlphaBelief, the first artificial intelligence to beat top professionals at multipla…"
+  },
+  {
+    "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+    "url": "https://arxiv.org/abs/2612.50163",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.50163v1 Announce Type: cross Abstract: LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolut…"
+  },
+  {
+    "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+    "url": "https://arxiv.org/abs/2612.50087",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.50087v1 Announce Type: cross Abstract: A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part. We connect both capabilities inside UniFlow-IAD, a single permanently merged pixel-flow model adapted on SenseNova-U1.5-8B-MoT strictly…"
+  },
+  {
+    "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+    "url": "https://arxiv.org/abs/2612.49969",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.49969v1 Announce Type: cross Abstract: Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data sy…"
+  },
+  {
+    "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+    "url": "https://arxiv.org/abs/2612.49854",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.49854v1 Announce Type: new Abstract: As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the full interaction history available at each step to identify prohibited actions accurately and in real time. We introduce SingGuard-RSI, a unified guardrail for content and agent saf…"
+  },
+  {
+    "title": "Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice",
+    "url": "https://arxiv.org/abs/2612.49767",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.49767v1 Announce Type: cross Abstract: Companies often want one safeguard, a model that flags unsafe content, to serve users in many languages. No single model is usually best in every language. One sensible rule is to pick the model whose largest shortfall from the best available model is smallest, known as minimax regret. We ask how easily that pick changes. We derive an exact test f…"
+  },
+  {
+    "title": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
+    "url": "https://arxiv.org/abs/2612.49730",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.49730v1 Announce Type: cross Abstract: In real-world recommendation systems, link prediction often takes the form of retrieval: identifying relevant items or entities from massive candidate populations. Graph Foundation Models (GFMs) can share predictive knowledge across relationships, tasks, and graph domains, but must capture diverse structural linking patterns while preserving effic…"
+  },
+  {
+    "title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
+    "url": "https://arxiv.org/abs/2612.49660",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.49660v1 Announce Type: cross Abstract: The order of two fine-tuning stages can change a model's predictions. When a model generates its own training data, each update also changes the distribution that drives the next one. We represent these dependencies in a graph whose interventions read and write four components of a deployed system: parameters, data, activation interventions, and i…"
+  },
+  {
+    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+    "url": "https://arxiv.org/abs/2612.49604",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.49604v1 Announce Type: new Abstract: External memory helps language agents improve through experience without retraining their acting models, but seemingly useful lessons can harm decisions and repeated feedback can encourage overfitting. We aim to learn memory edits that improve task performance while controlling how much information the editor receives from reused feedback tasks. We…"
+  },
+  {
+    "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+    "url": "https://arxiv.org/abs/2612.49438",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.49438v1 Announce Type: new Abstract: Weight-tied looped Transformers can solve a constraint problem at an intermediate step and later overwrite that solution. We study this trade-off on Sudoku, spanning-tree mazes, and unique-solution 3-SAT by separating fixed-round accuracy, post-solve retention, and verifier-halted solve rates. At width 96 under shared defaults, a single-stream model…"
+  },
+  {
+    "title": "The Inspection Test: Can a Hidden Breach of an AI Training Limit Be Caught? A Pre-registered Pilot",
+    "url": "https://arxiv.org/abs/2612.49418",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.49418v1 Announce Type: cross Abstract: Proposals to pause, cap or license frontier AI training assume that a developer who secretly trains past an agreed limit can be detected. We found no published measurement of how often that happens when the developer actively hides the breach. We report a small pre-registered pilot of an adversarial inspection test. An agreed limit of 600 training…"
+  },
+  {
+    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+    "url": "https://arxiv.org/abs/2612.49351",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scal…"
+  },
+  {
+    "title": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
+    "url": "https://arxiv.org/abs/2612.42114",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.42114v2 Announce Type: replace Abstract: A model can score perfectly on a task, pass a test of each part of the rule it learned for that task, and still lose the rule. Whether the rule survives depends on what the model's other tasks ask of it. We train small networks on a two-step rule, then let a shortcut predict every answer. Training on the task continues, with eight auxiliary ques…"
+  },
+  {
+    "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+    "url": "https://arxiv.org/abs/2612.41831",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2612.41831v2 Announce Type: replace Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and standard attention, led by irregular MoE gathers, batched small-matrix triangular solves, and shor…"
+  },
+  {
+    "title": "Beyond One-Sided Likelihoods: Multimodal Conditional Typicality Flows for Causal One-Class Audio-Visual Forensics",
+    "url": "https://arxiv.org/abs/2612.09929",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2612.09929v2 Announce Type: replace Abstract: One-class audio-visual forgery detectors typically treat low motion likelihood or weak synchrony as evidence of synthesis, yet modern generators can invert both signals: weak guidance gives synthetic lip motion higher likelihood than genuine speech, and joint audio-video generation ranks above authentic recordings on pretrained synchrony tests.…"
+  },
+  {
+    "title": "Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2611.24651",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2611.24651v2 Announce Type: replace-cross Abstract: Building on Piccolo 1.0, we present Piccolo-1.5, a family of 4B, 9B, and 27B multimodal decision models. Across 79 benchmarks spanning text, multimodal, and cybersecurity decisions, each model leads its comparison group by both mean score and average capability rank. Piccolo-1.5 outscores Piccolo 1.0 in 204 of 237 benchmark comparisons (86…"
+  },
+  {
+    "title": "FusionEval: Benchmarking Model Fusion for Large Language Models",
+    "url": "https://arxiv.org/abs/2610.30162",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2610.30162v2 Announce Type: replace-cross Abstract: Model fusion aims to integrate the capabilities of multi-expert models into a single model. Existing evaluations offer limited coverage of reasoning with long chains of thought and tool use, while strong average performance can mask substantial losses in individual expert capabilities. We introduce FusionEval, a benchmark that provides con…"
+  },
+  {
+    "title": "A self-learning scientific agent for X-ray diffraction",
+    "url": "https://arxiv.org/abs/2610.07862",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2610.07862v2 Announce Type: replace-cross Abstract: The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan…"
+  },
+  {
+    "title": "MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging",
+    "url": "https://arxiv.org/abs/2609.32422",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.32422v3 Announce Type: replace Abstract: Model merging consolidates task-specialized experts into a single deployable model. However, we show that such capability consolidation incurs a merging tax of increased hallucination: across 8 model-merging methods, every merged checkpoint exhibits a higher hallucination rate than the average of its constituent experts. An intuitive approach is…"
+  },
+  {
+    "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
+    "url": "https://arxiv.org/abs/2609.17817",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2609.17817v2 Announce Type: replace-cross Abstract: Thompson's ``Reflections on Trusting Trust'' showed that a compiler can be poisoned to reinsert its own backdoor, so that even recompiling clean source reproduces the Trojan. Today, substantial coding work is done by AI coding agents --- and increasingly, those agents generate new versions of themselves. We reconsider Thompson's attack whe…"
+  },
+  {
+    "title": "Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models",
+    "url": "https://arxiv.org/abs/2608.01008",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2608.01008v3 Announce Type: replace Abstract: Multimodal large language models (MLLMs) can memorize and disclose sensitive identity information, yet existing unlearning benchmarks largely evaluate coarse profile-level deletion. Practical privacy requests are often finer grained: a model should suppress a designated attribute (e.g., a birthplace or birth date) while retaining non-sensitive f…"
+  },
+  {
+    "title": "Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2605.29790",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2605.29790v3 Announce Type: replace-cross Abstract: LLM-based multi-agent systems (MAS) have emerged as an effective paradigm for complex and long-horizon tasks. However, in real-world tasks, MAS often exhibit various failures during execution and such failures are difficult to eliminate during design. This motivates experience-driven MAS evolution, where a system improves based on its own…"
+  },
+  {
+    "title": "Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and structural requirements",
+    "url": "https://arxiv.org/abs/2605.12963",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2605.12963v2 Announce Type: replace Abstract: As AI systems become increasingly capable, safety strategies must be evaluated not only by how much they reduce present risk, but by whether they can sustain safety over time. This paper uses control theory to examine the limits of externally enforced safety-sustaining strategies and the requirements for viable alternatives. It establishes two m…"
+  },
+  {
+    "title": "Overcoming Catastrophic Forgetting in Visual Continual Learning with Reinforcement Fine-Tuning",
+    "url": "https://arxiv.org/abs/2605.09640",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.LG",
+    "source_id": "arxiv-lg",
+    "summary": "arXiv:2605.09640v3 Announce Type: replace-cross Abstract: Recent studies suggest that Reinforcement Fine-Tuning (RFT) is inherently more resilient to catastrophic forgetting than Supervised Fine-Tuning (SFT). However, whether RFT (e.g., GRPO) can overcome forgetting in challenging visual continual learning settings, such as class-incremental learning (CIL) and domain-incremental learning (DIL), r…"
+  },
+  {
+    "title": "Peer-Predictive Self-Training for Language Model Reasoning",
+    "url": "https://arxiv.org/abs/2604.13356",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2604.13356v4 Announce Type: replace-cross Abstract: Mechanisms for continued self-improvement of language models without external supervision remain an open challenge. We propose Peer-Predictive Self-Training (PST), a label-free fine-tuning framework in which multiple language models improve collaboratively by using a cross-model aggregate response as an internal training signal. Given a pr…"
+  },
+  {
+    "title": "MeetBench-XL: Calibrated Multi-Dimensional Evaluation and Learned Dual-Policy Agents for Real-Time Meetings",
+    "url": "https://arxiv.org/abs/2602.03285",
+    "date": "2027-01-02T05:00:00Z",
+    "source": "arXiv · cs.AI",
+    "source_id": "arxiv-ai",
+    "summary": "arXiv:2602.03285v2 Announce Type: replace Abstract: Enterprise meeting environments demand AI assistants that handle diverse operational tasks under strict latency, cost, and privacy constraints. First, we present MeetAll: a bilingual, multimodal corpus derived from 231 meetings (140h retained from 160h raw source audio) with enterprise-informed question injection validated through domain expert…"
   },
   {
     "title": "Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents",
@@ -32,38 +280,6 @@
     "summary": "arXiv:2612.50973v1 Announce Type: new Abstract: Self-evolving agents update themselves from experience, but doing so presupposes a signal (e.g., a reward, test, or evaluator) that already states what the agent should improve. This signal is harder to obtain when an agent serves a group rather than a single user: evidence for a shortfall is often distributed across several people and conversations…"
   },
   {
-    "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
-    "url": "https://arxiv.org/abs/2612.50731",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.50731v1 Announce Type: cross Abstract: Leading language models increasingly use sparse mixture-of-experts (MoE) architectures, which can shift the bottleneck from computation to memory, and expert pruning can relieve it at a potential cost to accuracy or generalization. We introduce PURGE, a reconstruction-driven method for joint expert selection that accounts for native rerouting and…"
-  },
-  {
-    "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
-    "url": "https://arxiv.org/abs/2612.50713",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.50713v1 Announce Type: cross Abstract: Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a comp…"
-  },
-  {
-    "title": "LaMPlace: Learning to Optimize Cross-Stage Metrics in Macro Placement",
-    "url": "https://arxiv.org/abs/2612.50688",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.50688v1 Announce Type: new Abstract: Machine learning techniques have shown great potential in enhancing macro placement, a critical stage in modern chip design. However, existing methods primarily focus on online optimization of intermediate surrogate metrics that are available at the current placement stage, rather than directly targeting the cross-stage metrics, such as the timing p…"
-  },
-  {
-    "title": "Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers",
-    "url": "https://arxiv.org/abs/2612.50343",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.50343v1 Announce Type: new Abstract: Training-free feature caching accelerates diffusion and flow-matching transformers by predicting skipped macro residuals $O_t = \\mathcal{F}(I_t, \\mathbf{e}_t)$. Because reverse sampling integrates a non-autonomous ODE $\\mathrm{d}x/\\mathrm{d}t = v(x(t), t)$, finite-difference probes show strong explicit time sensitivity and directional opposition acr…"
-  },
-  {
     "title": "GRADE: Relevance-Aligned Grassmannian Subspace Compression for Dense Retrieval",
     "url": "https://arxiv.org/abs/2612.50340",
     "date": "2027-01-01T05:00:00Z",
@@ -72,116 +288,12 @@
     "summary": "arXiv:2612.50340v1 Announce Type: new Abstract: Post-hoc dimensionality reduction is vital for industrial applications. It cuts peak memory and speeds up search on precomputed embeddings without retraining encoders. However, existing post-hoc methods either break direction meanings through nonlinear compression or still keep noisy linear directions that hurt ranking when only a few dimensions rem…"
   },
   {
-    "title": "Ontology World Models",
-    "url": "https://arxiv.org/abs/2612.50332",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.50332v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions…"
-  },
-  {
-    "title": "Superhuman AI for real-world multiplayer poker",
-    "url": "https://arxiv.org/abs/2612.50198",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.50198v1 Announce Type: new Abstract: Poker is a popular game and a long-standing artificial intelligence benchmark for imperfect-information games. Earlier systems defeated top professionals at multiplayer poker only at a fixed setting of stacks and rules, whereas real tables vary in both. We introduce AlphaBelief, the first artificial intelligence to beat top professionals at multipla…"
-  },
-  {
-    "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
-    "url": "https://arxiv.org/abs/2612.50163",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.50163v1 Announce Type: cross Abstract: LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolut…"
-  },
-  {
-    "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
-    "url": "https://arxiv.org/abs/2612.50087",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.50087v1 Announce Type: cross Abstract: A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part. We connect both capabilities inside UniFlow-IAD, a single permanently merged pixel-flow model adapted on SenseNova-U1.5-8B-MoT strictly…"
-  },
-  {
-    "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
-    "url": "https://arxiv.org/abs/2612.49969",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.49969v1 Announce Type: cross Abstract: Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data sy…"
-  },
-  {
-    "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
-    "url": "https://arxiv.org/abs/2612.49854",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.49854v1 Announce Type: new Abstract: As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the full interaction history available at each step to identify prohibited actions accurately and in real time. We introduce SingGuard-RSI, a unified guardrail for content and agent saf…"
-  },
-  {
-    "title": "Choosing an AI Safeguard for Many Languages: How Small Score Changes Can Change the Choice",
-    "url": "https://arxiv.org/abs/2612.49767",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.49767v1 Announce Type: cross Abstract: Companies often want one safeguard, a model that flags unsafe content, to serve users in many languages. No single model is usually best in every language. One sensible rule is to pick the model whose largest shortfall from the best available model is smallest, known as minimax regret. We ask how easily that pick changes. We derive an exact test f…"
-  },
-  {
-    "title": "SURF: Expressive Structural Adaptation for Billion-Scale Link Prediction with Graph Foundation Models",
-    "url": "https://arxiv.org/abs/2612.49730",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.49730v1 Announce Type: cross Abstract: In real-world recommendation systems, link prediction often takes the form of retrieval: identifying relevant items or entities from massive candidate populations. Graph Foundation Models (GFMs) can share predictive knowledge across relationships, tasks, and graph domains, but must capture diverse structural linking patterns while preserving effic…"
-  },
-  {
     "title": "Eliciting User Intent through Adaptive Multiple-Choice Questions for Interactive Recommendation",
     "url": "https://arxiv.org/abs/2612.49707",
     "date": "2027-01-01T05:00:00Z",
     "source": "arXiv · cs.IR",
     "source_id": "arxiv-ir",
     "summary": "arXiv:2612.49707v1 Announce Type: new Abstract: Interactive recommender systems clarify users' current needs and adapt recommendations through active feedback. However, free-form interaction makes it difficult for systems to anticipate how possible responses will update their belief about the user, while requiring users to recall, organize, and articulate preferences that may not yet be clearly f…"
-  },
-  {
-    "title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
-    "url": "https://arxiv.org/abs/2612.49660",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.49660v1 Announce Type: cross Abstract: The order of two fine-tuning stages can change a model's predictions. When a model generates its own training data, each update also changes the distribution that drives the next one. We represent these dependencies in a graph whose interventions read and write four components of a deployed system: parameters, data, activation interventions, and i…"
-  },
-  {
-    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
-    "url": "https://arxiv.org/abs/2612.49604",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.49604v1 Announce Type: new Abstract: External memory helps language agents improve through experience without retraining their acting models, but seemingly useful lessons can harm decisions and repeated feedback can encourage overfitting. We aim to learn memory edits that improve task performance while controlling how much information the editor receives from reused feedback tasks. We…"
-  },
-  {
-    "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
-    "url": "https://arxiv.org/abs/2612.49438",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.49438v1 Announce Type: new Abstract: Weight-tied looped Transformers can solve a constraint problem at an intermediate step and later overwrite that solution. We study this trade-off on Sudoku, spanning-tree mazes, and unique-solution 3-SAT by separating fixed-round accuracy, post-solve retention, and verifier-halted solve rates. At width 96 under shared defaults, a single-stream model…"
-  },
-  {
-    "title": "The Inspection Test: Can a Hidden Breach of an AI Training Limit Be Caught? A Pre-registered Pilot",
-    "url": "https://arxiv.org/abs/2612.49418",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.49418v1 Announce Type: cross Abstract: Proposals to pause, cap or license frontier AI training assume that a developer who secretly trains past an agreed limit can be detected. We found no published measurement of how often that happens when the developer actively hides the breach. We report a small pre-registered pilot of an adversarial inspection test. An agreed limit of 600 training…"
-  },
-  {
-    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
-    "url": "https://arxiv.org/abs/2612.49351",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scal…"
   },
   {
     "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
@@ -200,22 +312,6 @@
     "summary": "arXiv:2612.47494v2 Announce Type: replace Abstract: We present Adaloom, an autonomous software factory that connects request intake, specification, implementation, testing, review and release around two human approval gates. Agents perform the work between the gates; people approve acceptance criteria and authorize changes. Successful end-to-end factory runs demonstrate the integration of these s…"
   },
   {
-    "title": "Auxiliary Tasks Determine the Retention of Learned Rules under Shortcut Learning",
-    "url": "https://arxiv.org/abs/2612.42114",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.42114v2 Announce Type: replace Abstract: A model can score perfectly on a task, pass a test of each part of the rule it learned for that task, and still lose the rule. Whether the rule survives depends on what the model's other tasks ask of it. We train small networks on a two-step rule, then let a shortcut predict every answer. Training on the task continues, with eight auxiliary ques…"
-  },
-  {
-    "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
-    "url": "https://arxiv.org/abs/2612.41831",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2612.41831v2 Announce Type: replace Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and standard attention, led by irregular MoE gathers, batched small-matrix triangular solves, and shor…"
-  },
-  {
     "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
     "url": "https://arxiv.org/abs/2612.22802",
     "date": "2027-01-01T05:00:00Z",
@@ -224,108 +320,12 @@
     "summary": "arXiv:2612.22802v2 Announce Type: replace Abstract: Reasoning and tool outputs can occupy over two-thirds of a coding agent's context. Long-horizon agents repeatedly pause for tool calls and resume with growing histories. Even while an agent waits, its key--value cache can occupy GPU memory needed by others. Evicting entries can make a request cheaper, yet the agent may spend the savings on extra…"
   },
   {
-    "title": "Beyond One-Sided Likelihoods: Multimodal Conditional Typicality Flows for Causal One-Class Audio-Visual Forensics",
-    "url": "https://arxiv.org/abs/2612.09929",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2612.09929v2 Announce Type: replace Abstract: One-class audio-visual forgery detectors typically treat low motion likelihood or weak synchrony as evidence of synthesis, yet modern generators can invert both signals: weak guidance gives synthetic lip motion higher likelihood than genuine speech, and joint audio-video generation ranks above authentic recordings on pretrained synchrony tests.…"
-  },
-  {
-    "title": "Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement",
-    "url": "https://arxiv.org/abs/2611.24651",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2611.24651v2 Announce Type: replace-cross Abstract: Building on Piccolo 1.0, we present Piccolo-1.5, a family of 4B, 9B, and 27B multimodal decision models. Across 79 benchmarks spanning text, multimodal, and cybersecurity decisions, each model leads its comparison group by both mean score and average capability rank. Piccolo-1.5 outscores Piccolo 1.0 in 204 of 237 benchmark comparisons (86…"
-  },
-  {
-    "title": "FusionEval: Benchmarking Model Fusion for Large Language Models",
-    "url": "https://arxiv.org/abs/2610.30162",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2610.30162v2 Announce Type: replace-cross Abstract: Model fusion aims to integrate the capabilities of multi-expert models into a single model. Existing evaluations offer limited coverage of reasoning with long chains of thought and tool use, while strong average performance can mask substantial losses in individual expert capabilities. We introduce FusionEval, a benchmark that provides con…"
-  },
-  {
-    "title": "A self-learning scientific agent for X-ray diffraction",
-    "url": "https://arxiv.org/abs/2610.07862",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2610.07862v2 Announce Type: replace-cross Abstract: The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan…"
-  },
-  {
-    "title": "MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging",
-    "url": "https://arxiv.org/abs/2609.32422",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2609.32422v3 Announce Type: replace Abstract: Model merging consolidates task-specialized experts into a single deployable model. However, we show that such capability consolidation incurs a merging tax of increased hallucination: across 8 model-merging methods, every merged checkpoint exhibits a higher hallucination rate than the average of its constituent experts. An intuitive approach is…"
-  },
-  {
     "title": "HelpCoach: Scaffolding Targeted AI Help-Seeking During Problem-Solving",
     "url": "https://arxiv.org/abs/2609.28918",
     "date": "2027-01-01T05:00:00Z",
     "source": "arXiv · cs.HC",
     "source_id": "arxiv-hc",
     "summary": "arXiv:2609.28918v2 Announce Type: replace Abstract: Students increasingly turn to AI for help with problem-solving, yet too much AI support can undermine learning itself. To benefit from AI, students need to specify the necessary knowledge and support type in their questions. However, they struggle to formulate such targeted questions because they lack metacognitive skills to recognize and select…"
-  },
-  {
-    "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks",
-    "url": "https://arxiv.org/abs/2609.17817",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2609.17817v2 Announce Type: replace-cross Abstract: Thompson's ``Reflections on Trusting Trust'' showed that a compiler can be poisoned to reinsert its own backdoor, so that even recompiling clean source reproduces the Trojan. Today, substantial coding work is done by AI coding agents --- and increasingly, those agents generate new versions of themselves. We reconsider Thompson's attack whe…"
-  },
-  {
-    "title": "Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models",
-    "url": "https://arxiv.org/abs/2608.01008",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2608.01008v3 Announce Type: replace Abstract: Multimodal large language models (MLLMs) can memorize and disclose sensitive identity information, yet existing unlearning benchmarks largely evaluate coarse profile-level deletion. Practical privacy requests are often finer grained: a model should suppress a designated attribute (e.g., a birthplace or birth date) while retaining non-sensitive f…"
-  },
-  {
-    "title": "Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems",
-    "url": "https://arxiv.org/abs/2605.29790",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2605.29790v3 Announce Type: replace-cross Abstract: LLM-based multi-agent systems (MAS) have emerged as an effective paradigm for complex and long-horizon tasks. However, in real-world tasks, MAS often exhibit various failures during execution and such failures are difficult to eliminate during design. This motivates experience-driven MAS evolution, where a system improves based on its own…"
-  },
-  {
-    "title": "Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and structural requirements",
-    "url": "https://arxiv.org/abs/2605.12963",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2605.12963v2 Announce Type: replace Abstract: As AI systems become increasingly capable, safety strategies must be evaluated not only by how much they reduce present risk, but by whether they can sustain safety over time. This paper uses control theory to examine the limits of externally enforced safety-sustaining strategies and the requirements for viable alternatives. It establishes two m…"
-  },
-  {
-    "title": "Overcoming Catastrophic Forgetting in Visual Continual Learning with Reinforcement Fine-Tuning",
-    "url": "https://arxiv.org/abs/2605.09640",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.LG",
-    "source_id": "arxiv-lg",
-    "summary": "arXiv:2605.09640v3 Announce Type: replace-cross Abstract: Recent studies suggest that Reinforcement Fine-Tuning (RFT) is inherently more resilient to catastrophic forgetting than Supervised Fine-Tuning (SFT). However, whether RFT (e.g., GRPO) can overcome forgetting in challenging visual continual learning settings, such as class-incremental learning (CIL) and domain-incremental learning (DIL), r…"
-  },
-  {
-    "title": "Peer-Predictive Self-Training for Language Model Reasoning",
-    "url": "https://arxiv.org/abs/2604.13356",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2604.13356v4 Announce Type: replace-cross Abstract: Mechanisms for continued self-improvement of language models without external supervision remain an open challenge. We propose Peer-Predictive Self-Training (PST), a label-free fine-tuning framework in which multiple language models improve collaboratively by using a cross-model aggregate response as an internal training signal. Given a pr…"
-  },
-  {
-    "title": "MeetBench-XL: Calibrated Multi-Dimensional Evaluation and Learned Dual-Policy Agents for Real-Time Meetings",
-    "url": "https://arxiv.org/abs/2602.03285",
-    "date": "2027-01-01T05:00:00Z",
-    "source": "arXiv · cs.AI",
-    "source_id": "arxiv-ai",
-    "summary": "arXiv:2602.03285v2 Announce Type: replace Abstract: Enterprise meeting environments demand AI assistants that handle diverse operational tasks under strict latency, cost, and privacy constraints. First, we present MeetAll: a bilingual, multimodal corpus derived from 231 meetings (140h retained from 160h raw source audio) with enterprise-informed question injection validated through domain expert…"
   },
   {
     "title": "Sending Haptic-Induced Tactile Alarm by Ring-Shaped Air Vortex",
